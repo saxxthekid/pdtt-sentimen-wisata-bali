@@ -1,0 +1,32 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard Sentimen Wisata Bali</title><link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script></head><body>
+<header><b>Sentimen Wisata Bali</b><a href="/">Prediksi ulasan</a><a href="/dashboard.html">Dashboard</a></header>
+<main><h1>Dashboard Dinas Pariwisata</h1>
+<div class="grid"><div class="card"><div class="big" id="tot">-</div><div class="mut">total ulasan</div></div>
+<div class="card"><div class="big" id="neg">-</div><div class="mut">ulasan negatif</div></div></div>
+<div class="card"><h2>Rekomendasi: objek yang perlu dievaluasi (3 bulan terakhir)</h2><div class="wrap"><table id="rek"></table></div></div>
+<div class="grid"><div class="card"><h2>Proporsi sentimen per objek</h2><canvas id="c1"></canvas></div>
+<div class="card"><h2>Tren bulanan</h2><canvas id="c2"></canvas></div>
+<div class="card"><h2>Aspek keluhan terbanyak</h2><canvas id="c3"></canvas></div>
+<div class="card"><h2>Kata dominan pada keluhan</h2><div id="cloud"></div></div></div>
+<p id="err" class="mut"></p></main>
+<script>
+const C={positif:'#2e9e6b',netral:'#9aa5b1',negatif:'#d64545'},S=['positif','netral','negatif'];
+const sum=(a,f)=>a.filter(f).reduce((x,y)=>x+y.n,0);
+(async()=>{try{
+const [s,r]=await Promise.all(['/api/stats','/api/recommendations'].map(u=>fetch(u).then(x=>{if(!x.ok)throw 0;return x.json()})));
+tot.textContent=sum(s.per_objek,()=>1);neg.textContent=sum(s.per_objek,d=>d.sentimen==='negatif');
+const objs=[...new Set(s.per_objek.map(d=>d.objek))];
+new Chart(c1,{type:'bar',data:{labels:objs,datasets:S.map(k=>({label:k,backgroundColor:C[k],data:objs.map(o=>sum(s.per_objek,d=>d.objek===o&&d.sentimen===k))}))},options:{scales:{x:{stacked:true},y:{stacked:true}}}});
+const bl=[...new Set(s.tren.map(d=>d.bulan))];
+new Chart(c2,{type:'line',data:{labels:bl,datasets:S.map(k=>({label:k,borderColor:C[k],data:bl.map(b=>sum(s.tren,d=>d.bulan===b&&d.sentimen===k))}))}});
+const as=[...new Set(s.aspek.map(d=>d.aspek))];
+new Chart(c3,{type:'bar',data:{labels:as,datasets:[{label:'keluhan',backgroundColor:C.negatif,data:as.map(a=>sum(s.aspek,d=>d.aspek===a))}]},options:{indexAxis:'y'}});
+const mx=s.kata.length?s.kata[0][1]:1;
+s.kata.forEach(([w,n])=>{const e=document.createElement('span');e.textContent=w;e.style.fontSize=(0.9+1.6*n/mx)+'rem';cloud.append(e)});
+const hd=['Objek','Kabupaten','Ulasan','% negatif','Prioritas','Aspek dominan','Saran'];
+rek.innerHTML='<tr>'+hd.map(x=>'<th>'+x+'</th>').join('')+'</tr>';
+r.forEach(d=>{const tr=rek.insertRow();[d.objek,d.kabupaten,d.n,d.persen_negatif+'%',d.prioritas,d.aspek_dominan.join(', ')||'-',d.saran].forEach(v=>tr.insertCell().textContent=v)});
+}catch(e){err.textContent='Data belum bisa dimuat. Pastikan MongoDB terhubung dan python seed.py sudah dijalankan.'}})();
+</script></body></html>

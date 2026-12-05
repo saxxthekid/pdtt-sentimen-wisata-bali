@@ -1,0 +1,421 @@
+id,objek,kabupaten,tanggal,rating,ulasan,sentimen
+1,Ubud Monkey Forest,Gianyar,2026-02-07,5,recommended banget buat keluarga dan tempatnya indah dan bersih,positif
+2,Tanah Lot,Tabanan,2026-05-04,1,gak nyaman terlalu ramai,negatif
+3,Danau Beratan,Tabanan,2026-10-23,1,parkirnya mahal dan penuh dan pelayanan petugas ramah jalan menuju lokasi rusak dan macet,negatif
+4,Danau Beratan,Tabanan,2026-02-22,3,kami datang sekitar jam 4 sore tapi ada area parkir dan toilet,netral
+5,Tanah Lot,Tabanan,2026-11-13,4,fotonya cantik cantik,positif
+6,Pantai Sanur,Denpasar,2026-10-27,5,sangat puas berkunjung kesini dan recommended banget buat keluarga,positif
+7,Pantai Sanur,Denpasar,2026-09-26,4,recommended banget buat keluarga fotonya cantik cantik,positif
+8,Tanah Lot,Tabanan,2026-03-19,4,pemandangannya bagus bgt tapi sunset nya keren,positif
+9,Ubud Monkey Forest,Gianyar,2026-10-24,5,"tempatnya indah dan bersih, pengelolaannya rapi",positif
+10,Pantai Sanur,Denpasar,2026-11-28,4,fotonya cantik cantik tapi sangat puas berkunjung kesini,positif
+11,Tanah Lot,Tabanan,2026-11-09,5,fotonya cantik cantik,positif
+12,Tanah Lot,Tabanan,2026-05-07,2,"kecewa tempatnya kotor dan fotonya cantik cantik, akses sempit dan jauh",negatif
+13,Danau Beratan,Tabanan,2026-07-14,3,kami datang sekitar jam 4 sore dan tiket masuk dibayar di loket,netral
+14,Pantai Kuta,Badung,2026-09-06,1,banyak sampah berserakan tapi pelayanan petugas ramah,negatif
+15,Danau Beratan,Tabanan,2026-08-22,4,"pengelolaannya rapi, sunset nya keren",positif
+16,Pura Besakih,Karangasem,2026-02-01,3,toilet kotor dan bau,negatif
+17,Pura Besakih,Karangasem,2026-02-22,3,ada area parkir dan toilet buka dari jam 8 pagi sampai sore,netral
+18,Ubud Monkey Forest,Gianyar,2026-11-11,4,pelayanan petugas ramah tapi sangat puas berkunjung kesini,positif
+19,Pura Besakih,Karangasem,2026-09-03,3,"banyak sampah berserakan, toilet kotor dan bau dan recommended banget buat keluarga",negatif
+20,Danau Beratan,Tabanan,2026-03-17,2,gak nyaman terlalu ramai tapi tempatnya indah dan bersih,negatif
+21,Pantai Kuta,Badung,2026-11-22,2,jalan menuju lokasi rusak dan macet,negatif
+22,Pura Besakih,Karangasem,2026-09-23,4,pemandangannya bagus bgt tapi recommended banget buat keluarga,positif
+23,Pura Besakih,Karangasem,2026-08-17,3,kami datang sekitar jam 4 sore lokasinya di dekat jalan utama,netral
+24,Pantai Kuta,Badung,2026-06-22,2,akses sempit dan jauh,negatif
+25,Danau Beratan,Tabanan,2026-11-26,5,tempatnya indah dan bersih,positif
+26,Pura Besakih,Karangasem,2026-04-02,4,"recommended banget buat keluarga, tempatnya indah dan bersih",positif
+27,Pura Besakih,Karangasem,2026-03-29,4,pemandangannya bagus bgt,positif
+28,Pantai Kuta,Badung,2026-11-10,3,ada area parkir dan toilet dan datang bareng keluarga hari minggu,netral
+29,Danau Beratan,Tabanan,2026-11-29,4,pengelolaannya rapi,positif
+30,Pantai Sanur,Denpasar,2026-04-19,5,sangat puas berkunjung kesini,positif
+31,Pantai Kuta,Badung,2026-05-13,2,"harga tiket mahal tidak sebanding, parkirnya mahal dan penuh",negatif
+32,Pantai Sanur,Denpasar,2026-09-14,5,pengelolaannya rapi,positif
+33,Pantai Kuta,Badung,2026-04-04,3,buka dari jam 8 pagi sampai sore dan ada area parkir dan toilet,netral
+34,Pantai Kuta,Badung,2026-10-12,1,ada pungli dari juru parkir,negatif
+35,Danau Beratan,Tabanan,2026-05-08,4,sangat puas berkunjung kesini,positif
+36,Tanah Lot,Tabanan,2026-10-15,5,tempatnya indah dan bersih,positif
+37,Pura Besakih,Karangasem,2026-05-22,5,fotonya cantik cantik tapi pengelolaannya rapi,positif
+38,Danau Beratan,Tabanan,2026-03-12,4,tempatnya indah dan bersih tapi sunset nya keren,positif
+39,Tanah Lot,Tabanan,2026-04-19,5,tempatnya indah dan bersih tapi sangat puas berkunjung kesini,positif
+40,Pantai Kuta,Badung,2026-04-23,3,kecewa tempatnya kotor,negatif
+41,Pantai Kuta,Badung,2026-08-09,4,sunset nya keren dan recommended banget buat keluarga,positif
+42,Ubud Monkey Forest,Gianyar,2026-01-10,3,"lokasinya di dekat jalan utama, ada area parkir dan toilet",netral
+43,Pantai Sanur,Denpasar,2026-09-20,2,toilet kotor dan bau,negatif
+44,Pantai Kuta,Badung,2026-05-16,4,pemandangannya bagus bgt dan pelayanan petugas ramah,positif
+45,Pura Besakih,Karangasem,2026-07-27,5,pengelolaannya rapi,positif
+46,Danau Beratan,Tabanan,2026-02-15,5,pemandangannya bagus bgt pelayanan petugas ramah,positif
+47,Ubud Monkey Forest,Gianyar,2026-05-14,5,suasananya nyaman dan sejuk,positif
+48,Tanah Lot,Tabanan,2026-01-06,3,gak nyaman terlalu ramai dan kecewa tempatnya kotor,negatif
+49,Tanah Lot,Tabanan,2026-03-24,4,pelayanan petugas ramah tapi pemandangannya bagus bgt,positif
+50,Pantai Sanur,Denpasar,2026-08-17,3,ada area parkir dan toilet tapi tiket masuk dibayar di loket,netral
+51,Tanah Lot,Tabanan,2026-01-10,4,pengelolaannya rapi dan suasananya nyaman dan sejuk,positif
+52,Pura Besakih,Karangasem,2026-12-03,3,gak nyaman terlalu ramai dan kecewa tempatnya kotor,negatif
+53,Pantai Kuta,Badung,2026-07-27,2,sangat puas berkunjung kesini parkirnya mahal dan penuh harga tiket mahal tidak sebanding,negatif
+54,Pantai Sanur,Denpasar,2026-11-03,5,sangat puas berkunjung kesini,positif
+55,Tanah Lot,Tabanan,2026-08-17,3,buka dari jam 8 pagi sampai sore tapi lokasinya di dekat jalan utama,netral
+56,Danau Beratan,Tabanan,2026-04-22,3,tiket masuk dibayar di loket tapi lokasinya di dekat jalan utama,netral
+57,Pura Besakih,Karangasem,2026-05-08,2,"tempatnya indah dan bersih, toilet kotor dan bau",negatif
+58,Danau Beratan,Tabanan,2026-06-05,2,toilet kotor dan bau,negatif
+59,Danau Beratan,Tabanan,2026-06-16,4,fotonya cantik cantik dan pelayanan petugas ramah,positif
+60,Tanah Lot,Tabanan,2026-09-16,5,pengelolaannya rapi,positif
+61,Danau Beratan,Tabanan,2026-02-13,4,pemandangannya bagus bgt,positif
+62,Pantai Kuta,Badung,2026-08-20,3,buka dari jam 8 pagi sampai sore dan ada area parkir dan toilet,netral
+63,Pura Besakih,Karangasem,2026-09-15,3,"buka dari jam 8 pagi sampai sore, ada area parkir dan toilet",netral
+64,Ubud Monkey Forest,Gianyar,2026-04-16,5,fotonya cantik cantik,positif
+65,Pura Besakih,Karangasem,2026-05-28,4,suasananya nyaman dan sejuk,positif
+66,Tanah Lot,Tabanan,2026-11-30,5,"pelayanan petugas ramah, sangat puas berkunjung kesini",positif
+67,Tanah Lot,Tabanan,2026-04-22,3,kami datang sekitar jam 4 sore tapi datang bareng keluarga hari minggu,netral
+68,Pura Besakih,Karangasem,2026-06-09,4,fotonya cantik cantik,positif
+69,Tanah Lot,Tabanan,2026-05-18,3,tempatnya indah dan bersih tapi gak nyaman terlalu ramai dan jalan menuju lokasi rusak dan macet,negatif
+70,Danau Beratan,Tabanan,2026-02-27,5,"recommended banget buat keluarga, suasananya nyaman dan sejuk",positif
+71,Pura Besakih,Karangasem,2026-08-19,3,banyak sampah berserakan tapi harga tiket mahal tidak sebanding,negatif
+72,Tanah Lot,Tabanan,2026-06-23,4,suasananya nyaman dan sejuk tapi tempatnya indah dan bersih,positif
+73,Ubud Monkey Forest,Gianyar,2026-10-29,5,recommended banget buat keluarga,positif
+74,Pura Besakih,Karangasem,2026-02-22,4,sangat puas berkunjung kesini,positif
+75,Pantai Sanur,Denpasar,2026-08-12,4,"recommended banget buat keluarga, suasananya nyaman dan sejuk",positif
+76,Tanah Lot,Tabanan,2026-10-11,5,"tempatnya indah dan bersih, suasananya nyaman dan sejuk",positif
+77,Pura Besakih,Karangasem,2026-09-06,4,pengelolaannya rapi,positif
+78,Pantai Kuta,Badung,2026-05-25,2,gak nyaman terlalu ramai tapi banyak sampah berserakan,negatif
+79,Pura Besakih,Karangasem,2026-03-27,5,"tempatnya indah dan bersih, pelayanan petugas ramah",positif
+80,Danau Beratan,Tabanan,2026-08-07,3,tempatnya indah dan bersih tapi gak nyaman terlalu ramai,negatif
+81,Danau Beratan,Tabanan,2026-05-13,2,parkirnya mahal dan penuh,negatif
+82,Pura Besakih,Karangasem,2026-07-12,5,recommended banget buat keluarga tapi pemandangannya bagus bgt,positif
+83,Danau Beratan,Tabanan,2026-02-17,4,"suasananya nyaman dan sejuk, sunset nya keren",positif
+84,Pura Besakih,Karangasem,2026-01-17,4,pengelolaannya rapi fotonya cantik cantik,positif
+85,Pura Besakih,Karangasem,2026-08-18,5,tempatnya indah dan bersih,positif
+86,Pantai Kuta,Badung,2026-11-28,1,parkirnya mahal dan penuh tapi pelayanan petugas ramah dan toilet kotor dan bau,negatif
+87,Pantai Sanur,Denpasar,2026-02-27,3,toilet kotor dan bau tapi suasananya nyaman dan sejuk,negatif
+88,Pantai Kuta,Badung,2026-10-03,4,fotonya cantik cantik dan sangat puas berkunjung kesini,positif
+89,Pura Besakih,Karangasem,2026-01-15,5,pemandangannya bagus bgt dan sangat puas berkunjung kesini,positif
+90,Pura Besakih,Karangasem,2026-02-11,5,suasananya nyaman dan sejuk dan sunset nya keren,positif
+91,Pura Besakih,Karangasem,2026-07-05,3,parkirnya mahal dan penuh dan jalan menuju lokasi rusak dan macet,negatif
+92,Pura Besakih,Karangasem,2026-04-29,5,suasananya nyaman dan sejuk sangat puas berkunjung kesini,positif
+93,Danau Beratan,Tabanan,2026-09-06,4,pemandangannya bagus bgt pelayanan petugas ramah,positif
+94,Pantai Kuta,Badung,2026-08-01,2,parkirnya mahal dan penuh fotonya cantik cantik,negatif
+95,Tanah Lot,Tabanan,2026-04-05,5,fotonya cantik cantik tapi pengelolaannya rapi,positif
+96,Pantai Sanur,Denpasar,2026-08-15,5,tempatnya indah dan bersih,positif
+97,Tanah Lot,Tabanan,2026-08-04,2,gak nyaman terlalu ramai,negatif
+98,Pantai Kuta,Badung,2026-02-14,3,akses sempit dan jauh dan pengelolaannya rapi,negatif
+99,Ubud Monkey Forest,Gianyar,2026-11-20,5,"sunset nya keren, suasananya nyaman dan sejuk",positif
+100,Tanah Lot,Tabanan,2026-04-10,3,kami datang sekitar jam 4 sore tapi buka dari jam 8 pagi sampai sore,netral
+101,Ubud Monkey Forest,Gianyar,2026-05-15,3,kami datang sekitar jam 4 sore tapi lokasinya di dekat jalan utama,netral
+102,Tanah Lot,Tabanan,2026-01-13,5,tempatnya indah dan bersih,positif
+103,Pura Besakih,Karangasem,2026-05-09,5,fotonya cantik cantik dan pelayanan petugas ramah,positif
+104,Tanah Lot,Tabanan,2026-03-19,5,"suasananya nyaman dan sejuk, recommended banget buat keluarga",positif
+105,Ubud Monkey Forest,Gianyar,2026-09-20,5,sunset nya keren,positif
+106,Pantai Kuta,Badung,2026-09-04,1,kecewa tempatnya kotor tapi harga tiket mahal tidak sebanding,negatif
+107,Danau Beratan,Tabanan,2026-09-13,3,jalan menuju lokasi rusak dan macet harga tiket mahal tidak sebanding tapi fotonya cantik cantik,negatif
+108,Ubud Monkey Forest,Gianyar,2026-05-11,3,"lokasinya di dekat jalan utama, kami datang sekitar jam 4 sore",netral
+109,Pantai Kuta,Badung,2026-05-25,2,sangat puas berkunjung kesini dan ada pungli dari juru parkir,negatif
+110,Pantai Sanur,Denpasar,2026-01-19,5,pemandangannya bagus bgt,positif
+111,Pura Besakih,Karangasem,2026-07-11,4,sangat puas berkunjung kesini,positif
+112,Pantai Kuta,Badung,2026-02-08,2,gak nyaman terlalu ramai harga tiket mahal tidak sebanding,negatif
+113,Tanah Lot,Tabanan,2026-04-22,5,recommended banget buat keluarga,positif
+114,Ubud Monkey Forest,Gianyar,2026-01-20,2,parkirnya mahal dan penuh,negatif
+115,Pura Besakih,Karangasem,2026-02-09,4,pemandangannya bagus bgt,positif
+116,Pura Besakih,Karangasem,2026-02-21,4,pelayanan petugas ramah dan pengelolaannya rapi,positif
+117,Pura Besakih,Karangasem,2026-06-07,5,"pemandangannya bagus bgt, sangat puas berkunjung kesini",positif
+118,Pura Besakih,Karangasem,2026-07-20,2,"parkirnya mahal dan penuh, jalan menuju lokasi rusak dan macet",negatif
+119,Tanah Lot,Tabanan,2026-08-24,5,pelayanan petugas ramah,positif
+120,Tanah Lot,Tabanan,2026-02-15,3,harga tiket mahal tidak sebanding sangat puas berkunjung kesini gak nyaman terlalu ramai,negatif
+121,Pura Besakih,Karangasem,2026-03-06,4,fotonya cantik cantik,positif
+122,Ubud Monkey Forest,Gianyar,2026-02-14,3,jalan menuju lokasi rusak dan macet,negatif
+123,Danau Beratan,Tabanan,2026-10-17,5,pemandangannya bagus bgt,positif
+124,Pura Besakih,Karangasem,2026-07-03,4,pelayanan petugas ramah,positif
+125,Pantai Kuta,Badung,2026-10-15,4,"recommended banget buat keluarga, pemandangannya bagus bgt",positif
+126,Danau Beratan,Tabanan,2026-11-29,5,"sangat puas berkunjung kesini, suasananya nyaman dan sejuk",positif
+127,Pantai Sanur,Denpasar,2026-04-02,3,"buka dari jam 8 pagi sampai sore, kami datang sekitar jam 4 sore",netral
+128,Pantai Kuta,Badung,2026-04-02,3,"kecewa tempatnya kotor recommended banget buat keluarga, toilet kotor dan bau",negatif
+129,Danau Beratan,Tabanan,2026-11-22,4,tempatnya indah dan bersih,positif
+130,Pantai Sanur,Denpasar,2026-01-28,3,datang bareng keluarga hari minggu ada area parkir dan toilet,netral
+131,Tanah Lot,Tabanan,2026-04-10,5,fotonya cantik cantik,positif
+132,Ubud Monkey Forest,Gianyar,2026-02-03,4,sangat puas berkunjung kesini tapi pelayanan petugas ramah,positif
+133,Pura Besakih,Karangasem,2026-04-17,3,"jalan menuju lokasi rusak dan macet, pemandangannya bagus bgt dan gak nyaman terlalu ramai",negatif
+134,Pantai Sanur,Denpasar,2026-07-12,5,sangat puas berkunjung kesini,positif
+135,Tanah Lot,Tabanan,2026-08-20,4,"pengelolaannya rapi, tempatnya indah dan bersih",positif
+136,Pantai Sanur,Denpasar,2026-07-08,5,pelayanan petugas ramah recommended banget buat keluarga,positif
+137,Pura Besakih,Karangasem,2026-06-01,3,ada area parkir dan toilet tapi lokasinya di dekat jalan utama,netral
+138,Pantai Sanur,Denpasar,2026-03-18,2,gak nyaman terlalu ramai dan kecewa tempatnya kotor,negatif
+139,Pura Besakih,Karangasem,2026-01-12,3,buka dari jam 8 pagi sampai sore tapi kami datang sekitar jam 4 sore,netral
+140,Tanah Lot,Tabanan,2026-07-31,5,pelayanan petugas ramah tapi sangat puas berkunjung kesini,positif
+141,Danau Beratan,Tabanan,2026-01-08,4,pelayanan petugas ramah,positif
+142,Pura Besakih,Karangasem,2026-12-07,2,banyak sampah berserakan tapi kecewa tempatnya kotor,negatif
+143,Danau Beratan,Tabanan,2026-05-08,5,pemandangannya bagus bgt,positif
+144,Tanah Lot,Tabanan,2026-04-06,3,tempatnya indah dan bersih dan harga tiket mahal tidak sebanding,negatif
+145,Pantai Kuta,Badung,2026-11-10,3,"sangat puas berkunjung kesini, gak nyaman terlalu ramai",negatif
+146,Pantai Sanur,Denpasar,2026-08-27,5,fotonya cantik cantik,positif
+147,Pantai Kuta,Badung,2026-04-29,2,sangat puas berkunjung kesini tapi toilet kotor dan bau,negatif
+148,Pantai Sanur,Denpasar,2026-06-01,5,tempatnya indah dan bersih dan suasananya nyaman dan sejuk,positif
+149,Ubud Monkey Forest,Gianyar,2026-03-23,5,recommended banget buat keluarga tapi suasananya nyaman dan sejuk,positif
+150,Danau Beratan,Tabanan,2026-08-30,3,parkirnya mahal dan penuh,negatif
+151,Pantai Sanur,Denpasar,2026-07-20,2,pemandangannya bagus bgt harga tiket mahal tidak sebanding,negatif
+152,Danau Beratan,Tabanan,2026-01-15,5,pemandangannya bagus bgt,positif
+153,Pantai Kuta,Badung,2026-02-04,5,pemandangannya bagus bgt dan tempatnya indah dan bersih,positif
+154,Danau Beratan,Tabanan,2026-02-24,4,suasananya nyaman dan sejuk,positif
+155,Pantai Kuta,Badung,2026-11-20,1,"akses sempit dan jauh tapi suasananya nyaman dan sejuk, toilet kotor dan bau",negatif
+156,Ubud Monkey Forest,Gianyar,2026-01-25,2,"akses sempit dan jauh, ada pungli dari juru parkir",negatif
+157,Tanah Lot,Tabanan,2026-08-29,3,buka dari jam 8 pagi sampai sore kami datang sekitar jam 4 sore,netral
+158,Danau Beratan,Tabanan,2026-01-01,4,sangat puas berkunjung kesini suasananya nyaman dan sejuk,positif
+159,Ubud Monkey Forest,Gianyar,2026-09-11,5,sangat puas berkunjung kesini tapi recommended banget buat keluarga,positif
+160,Pantai Kuta,Badung,2026-03-26,4,tempatnya indah dan bersih,positif
+161,Pura Besakih,Karangasem,2026-11-18,5,"recommended banget buat keluarga, tempatnya indah dan bersih",positif
+162,Pantai Sanur,Denpasar,2026-07-10,1,"pengelolaannya rapi, banyak sampah berserakan",negatif
+163,Pantai Sanur,Denpasar,2026-09-30,2,ada pungli dari juru parkir,negatif
+164,Danau Beratan,Tabanan,2026-03-28,2,banyak sampah berserakan tapi akses sempit dan jauh,negatif
+165,Pura Besakih,Karangasem,2026-09-17,5,sangat puas berkunjung kesini,positif
+166,Ubud Monkey Forest,Gianyar,2026-03-21,5,recommended banget buat keluarga,positif
+167,Danau Beratan,Tabanan,2026-06-17,4,sangat puas berkunjung kesini,positif
+168,Pantai Sanur,Denpasar,2026-04-11,4,pelayanan petugas ramah tapi pengelolaannya rapi,positif
+169,Pura Besakih,Karangasem,2026-05-24,3,tiket masuk dibayar di loket datang bareng keluarga hari minggu,netral
+170,Tanah Lot,Tabanan,2026-09-14,3,kami datang sekitar jam 4 sore lokasinya di dekat jalan utama,netral
+171,Pantai Kuta,Badung,2026-01-03,3,kecewa tempatnya kotor,negatif
+172,Danau Beratan,Tabanan,2026-12-01,5,"pelayanan petugas ramah, suasananya nyaman dan sejuk",positif
+173,Pura Besakih,Karangasem,2026-08-03,5,sunset nya keren,positif
+174,Pantai Sanur,Denpasar,2026-08-05,4,fotonya cantik cantik dan pemandangannya bagus bgt,positif
+175,Pantai Sanur,Denpasar,2026-09-08,3,buka dari jam 8 pagi sampai sore dan kami datang sekitar jam 4 sore,netral
+176,Pantai Kuta,Badung,2026-02-21,4,fotonya cantik cantik suasananya nyaman dan sejuk,positif
+177,Pantai Sanur,Denpasar,2026-07-30,5,"suasananya nyaman dan sejuk, fotonya cantik cantik",positif
+178,Danau Beratan,Tabanan,2026-11-23,4,sangat puas berkunjung kesini,positif
+179,Ubud Monkey Forest,Gianyar,2026-02-08,4,sunset nya keren recommended banget buat keluarga,positif
+180,Pantai Kuta,Badung,2026-07-20,2,"harga tiket mahal tidak sebanding, jalan menuju lokasi rusak dan macet dan tempatnya indah dan bersih",negatif
+181,Pantai Kuta,Badung,2026-08-28,3,gak nyaman terlalu ramai tapi harga tiket mahal tidak sebanding,negatif
+182,Pantai Kuta,Badung,2026-08-07,2,akses sempit dan jauh dan sangat puas berkunjung kesini,negatif
+183,Pantai Sanur,Denpasar,2026-08-08,3,ada area parkir dan toilet dan buka dari jam 8 pagi sampai sore,netral
+184,Ubud Monkey Forest,Gianyar,2026-10-17,4,recommended banget buat keluarga pelayanan petugas ramah,positif
+185,Pantai Kuta,Badung,2026-05-09,5,pelayanan petugas ramah dan tempatnya indah dan bersih,positif
+186,Pura Besakih,Karangasem,2026-07-26,4,pelayanan petugas ramah dan tempatnya indah dan bersih,positif
+187,Pura Besakih,Karangasem,2026-08-13,5,"tempatnya indah dan bersih, pengelolaannya rapi",positif
+188,Pantai Kuta,Badung,2026-10-13,5,fotonya cantik cantik,positif
+189,Pura Besakih,Karangasem,2026-05-07,5,pemandangannya bagus bgt tapi pelayanan petugas ramah,positif
+190,Pura Besakih,Karangasem,2026-08-27,5,pengelolaannya rapi dan sunset nya keren,positif
+191,Pantai Sanur,Denpasar,2026-01-11,3,ada area parkir dan toilet buka dari jam 8 pagi sampai sore,netral
+192,Danau Beratan,Tabanan,2026-04-20,4,sunset nya keren pelayanan petugas ramah,positif
+193,Pantai Sanur,Denpasar,2026-05-26,3,datang bareng keluarga hari minggu tapi lokasinya di dekat jalan utama,netral
+194,Danau Beratan,Tabanan,2026-07-01,2,kecewa tempatnya kotor tapi ada pungli dari juru parkir,negatif
+195,Pantai Kuta,Badung,2026-04-09,4,pelayanan petugas ramah sangat puas berkunjung kesini,positif
+196,Pura Besakih,Karangasem,2026-07-24,5,pemandangannya bagus bgt dan tempatnya indah dan bersih,positif
+197,Pura Besakih,Karangasem,2026-09-14,5,pelayanan petugas ramah dan sunset nya keren,positif
+198,Tanah Lot,Tabanan,2026-02-21,5,pelayanan petugas ramah pemandangannya bagus bgt,positif
+199,Pantai Sanur,Denpasar,2026-10-15,2,banyak sampah berserakan harga tiket mahal tidak sebanding,negatif
+200,Pura Besakih,Karangasem,2026-09-12,5,"pemandangannya bagus bgt, pengelolaannya rapi",positif
+201,Danau Beratan,Tabanan,2026-02-04,5,sunset nya keren,positif
+202,Danau Beratan,Tabanan,2026-09-01,5,"tempatnya indah dan bersih, pengelolaannya rapi",positif
+203,Pantai Kuta,Badung,2026-08-07,5,pemandangannya bagus bgt,positif
+204,Pantai Sanur,Denpasar,2026-03-04,4,fotonya cantik cantik,positif
+205,Tanah Lot,Tabanan,2026-08-19,2,parkirnya mahal dan penuh,negatif
+206,Pantai Sanur,Denpasar,2026-05-31,4,pengelolaannya rapi tapi fotonya cantik cantik,positif
+207,Tanah Lot,Tabanan,2026-01-08,4,tempatnya indah dan bersih tapi sunset nya keren,positif
+208,Pantai Sanur,Denpasar,2026-06-11,5,pengelolaannya rapi dan fotonya cantik cantik,positif
+209,Tanah Lot,Tabanan,2026-11-19,3,"datang bareng keluarga hari minggu, kami datang sekitar jam 4 sore",netral
+210,Ubud Monkey Forest,Gianyar,2026-05-30,5,recommended banget buat keluarga dan pemandangannya bagus bgt,positif
+211,Danau Beratan,Tabanan,2026-05-07,5,"pengelolaannya rapi, sunset nya keren",positif
+212,Ubud Monkey Forest,Gianyar,2026-05-18,5,pelayanan petugas ramah dan pemandangannya bagus bgt,positif
+213,Danau Beratan,Tabanan,2026-06-27,3,gak nyaman terlalu ramai,negatif
+214,Pura Besakih,Karangasem,2026-06-08,3,"ada area parkir dan toilet, buka dari jam 8 pagi sampai sore",netral
+215,Pantai Sanur,Denpasar,2026-07-17,1,gak nyaman terlalu ramai toilet kotor dan bau,negatif
+216,Pantai Kuta,Badung,2026-09-25,2,jalan menuju lokasi rusak dan macet tapi suasananya nyaman dan sejuk tapi akses sempit dan jauh,negatif
+217,Danau Beratan,Tabanan,2026-05-07,5,fotonya cantik cantik,positif
+218,Ubud Monkey Forest,Gianyar,2026-02-11,5,recommended banget buat keluarga,positif
+219,Danau Beratan,Tabanan,2026-02-18,1,jalan menuju lokasi rusak dan macet,negatif
+220,Danau Beratan,Tabanan,2026-05-14,5,sunset nya keren dan tempatnya indah dan bersih,positif
+221,Ubud Monkey Forest,Gianyar,2026-04-03,5,pemandangannya bagus bgt tempatnya indah dan bersih,positif
+222,Danau Beratan,Tabanan,2026-09-07,3,buka dari jam 8 pagi sampai sore ada area parkir dan toilet,netral
+223,Pantai Sanur,Denpasar,2026-10-17,5,tempatnya indah dan bersih,positif
+224,Pantai Sanur,Denpasar,2026-03-23,4,pengelolaannya rapi suasananya nyaman dan sejuk,positif
+225,Ubud Monkey Forest,Gianyar,2026-01-25,4,fotonya cantik cantik pengelolaannya rapi,positif
+226,Pantai Kuta,Badung,2026-06-02,2,"sangat puas berkunjung kesini tapi toilet kotor dan bau, akses sempit dan jauh",negatif
+227,Pura Besakih,Karangasem,2026-01-07,3,tiket masuk dibayar di loket dan datang bareng keluarga hari minggu,netral
+228,Pantai Kuta,Badung,2026-03-13,2,"kecewa tempatnya kotor, toilet kotor dan bau",negatif
+229,Ubud Monkey Forest,Gianyar,2026-03-01,3,lokasinya di dekat jalan utama tapi kami datang sekitar jam 4 sore,netral
+230,Pantai Kuta,Badung,2026-10-11,4,fotonya cantik cantik,positif
+231,Pantai Kuta,Badung,2026-03-21,2,banyak sampah berserakan,negatif
+232,Ubud Monkey Forest,Gianyar,2026-09-09,3,"buka dari jam 8 pagi sampai sore, lokasinya di dekat jalan utama",netral
+233,Tanah Lot,Tabanan,2026-11-20,1,gak nyaman terlalu ramai,negatif
+234,Ubud Monkey Forest,Gianyar,2026-08-10,2,sangat puas berkunjung kesini jalan menuju lokasi rusak dan macet tapi gak nyaman terlalu ramai,negatif
+235,Pantai Kuta,Badung,2026-09-17,4,pengelolaannya rapi pelayanan petugas ramah,positif
+236,Danau Beratan,Tabanan,2026-01-21,3,datang bareng keluarga hari minggu dan tiket masuk dibayar di loket,netral
+237,Pantai Kuta,Badung,2026-03-31,5,tempatnya indah dan bersih,positif
+238,Tanah Lot,Tabanan,2026-05-21,5,suasananya nyaman dan sejuk,positif
+239,Pantai Kuta,Badung,2026-10-26,3,tiket masuk dibayar di loket lokasinya di dekat jalan utama,netral
+240,Pantai Sanur,Denpasar,2026-09-23,5,recommended banget buat keluarga sangat puas berkunjung kesini,positif
+241,Tanah Lot,Tabanan,2026-12-07,3,tiket masuk dibayar di loket tapi lokasinya di dekat jalan utama,netral
+242,Tanah Lot,Tabanan,2026-07-02,1,gak nyaman terlalu ramai suasananya nyaman dan sejuk tapi toilet kotor dan bau,negatif
+243,Tanah Lot,Tabanan,2026-09-20,5,pengelolaannya rapi,positif
+244,Danau Beratan,Tabanan,2026-04-25,1,sangat puas berkunjung kesini harga tiket mahal tidak sebanding,negatif
+245,Tanah Lot,Tabanan,2026-05-14,5,fotonya cantik cantik,positif
+246,Danau Beratan,Tabanan,2026-06-29,1,"harga tiket mahal tidak sebanding, tempatnya indah dan bersih",negatif
+247,Danau Beratan,Tabanan,2026-03-04,5,sunset nya keren,positif
+248,Pantai Kuta,Badung,2026-03-17,3,"kami datang sekitar jam 4 sore, ada area parkir dan toilet",netral
+249,Pantai Kuta,Badung,2026-08-04,4,pengelolaannya rapi pemandangannya bagus bgt,positif
+250,Ubud Monkey Forest,Gianyar,2026-08-12,3,ada area parkir dan toilet lokasinya di dekat jalan utama,netral
+251,Ubud Monkey Forest,Gianyar,2026-05-08,5,recommended banget buat keluarga dan pemandangannya bagus bgt,positif
+252,Tanah Lot,Tabanan,2026-04-26,1,kecewa tempatnya kotor,negatif
+253,Pura Besakih,Karangasem,2026-11-25,4,pengelolaannya rapi sangat puas berkunjung kesini,positif
+254,Ubud Monkey Forest,Gianyar,2026-05-02,3,recommended banget buat keluarga banyak sampah berserakan,negatif
+255,Tanah Lot,Tabanan,2026-02-13,5,pengelolaannya rapi pelayanan petugas ramah,positif
+256,Danau Beratan,Tabanan,2026-10-23,3,"banyak sampah berserakan, jalan menuju lokasi rusak dan macet",negatif
+257,Danau Beratan,Tabanan,2026-04-14,4,"recommended banget buat keluarga, fotonya cantik cantik",positif
+258,Pura Besakih,Karangasem,2026-06-20,4,suasananya nyaman dan sejuk,positif
+259,Danau Beratan,Tabanan,2026-01-07,5,pelayanan petugas ramah tapi suasananya nyaman dan sejuk,positif
+260,Pura Besakih,Karangasem,2026-01-30,3,tiket masuk dibayar di loket tapi buka dari jam 8 pagi sampai sore,netral
+261,Pura Besakih,Karangasem,2026-08-14,5,"suasananya nyaman dan sejuk, tempatnya indah dan bersih",positif
+262,Ubud Monkey Forest,Gianyar,2026-11-12,4,sangat puas berkunjung kesini tapi tempatnya indah dan bersih,positif
+263,Pantai Sanur,Denpasar,2026-07-31,5,pemandangannya bagus bgt,positif
+264,Pura Besakih,Karangasem,2026-09-12,5,pelayanan petugas ramah sunset nya keren,positif
+265,Pura Besakih,Karangasem,2026-05-28,5,"recommended banget buat keluarga, sangat puas berkunjung kesini",positif
+266,Danau Beratan,Tabanan,2026-01-04,5,fotonya cantik cantik tapi sunset nya keren,positif
+267,Pantai Kuta,Badung,2026-10-22,3,ada area parkir dan toilet datang bareng keluarga hari minggu,netral
+268,Ubud Monkey Forest,Gianyar,2026-06-16,3,datang bareng keluarga hari minggu tiket masuk dibayar di loket,netral
+269,Tanah Lot,Tabanan,2026-10-02,2,"gak nyaman terlalu ramai, kecewa tempatnya kotor",negatif
+270,Pura Besakih,Karangasem,2026-08-20,5,tempatnya indah dan bersih,positif
+271,Danau Beratan,Tabanan,2026-09-14,2,"gak nyaman terlalu ramai, harga tiket mahal tidak sebanding",negatif
+272,Pura Besakih,Karangasem,2026-09-29,5,tempatnya indah dan bersih tapi pelayanan petugas ramah,positif
+273,Ubud Monkey Forest,Gianyar,2026-02-26,5,sangat puas berkunjung kesini dan recommended banget buat keluarga,positif
+274,Danau Beratan,Tabanan,2026-09-16,3,datang bareng keluarga hari minggu tiket masuk dibayar di loket,netral
+275,Pantai Sanur,Denpasar,2026-10-19,4,sunset nya keren pemandangannya bagus bgt,positif
+276,Ubud Monkey Forest,Gianyar,2026-06-05,5,pemandangannya bagus bgt dan tempatnya indah dan bersih,positif
+277,Pantai Kuta,Badung,2026-11-28,2,jalan menuju lokasi rusak dan macet,negatif
+278,Tanah Lot,Tabanan,2026-01-15,1,"toilet kotor dan bau, pengelolaannya rapi",negatif
+279,Danau Beratan,Tabanan,2026-10-24,4,pelayanan petugas ramah tapi suasananya nyaman dan sejuk,positif
+280,Pantai Kuta,Badung,2026-10-26,1,sunset nya keren ada pungli dari juru parkir,negatif
+281,Pantai Kuta,Badung,2026-08-14,5,suasananya nyaman dan sejuk,positif
+282,Pantai Kuta,Badung,2026-06-11,2,akses sempit dan jauh sangat puas berkunjung kesini,negatif
+283,Pantai Kuta,Badung,2026-07-31,5,fotonya cantik cantik dan sunset nya keren,positif
+284,Tanah Lot,Tabanan,2026-04-06,3,banyak sampah berserakan,negatif
+285,Ubud Monkey Forest,Gianyar,2026-06-21,3,toilet kotor dan bau dan gak nyaman terlalu ramai,negatif
+286,Pura Besakih,Karangasem,2026-05-02,3,datang bareng keluarga hari minggu buka dari jam 8 pagi sampai sore,netral
+287,Ubud Monkey Forest,Gianyar,2026-02-17,4,sangat puas berkunjung kesini,positif
+288,Danau Beratan,Tabanan,2026-08-28,4,pelayanan petugas ramah,positif
+289,Ubud Monkey Forest,Gianyar,2026-07-12,5,suasananya nyaman dan sejuk dan sangat puas berkunjung kesini,positif
+290,Pantai Kuta,Badung,2026-05-14,5,"recommended banget buat keluarga, fotonya cantik cantik",positif
+291,Danau Beratan,Tabanan,2026-09-20,4,pengelolaannya rapi,positif
+292,Ubud Monkey Forest,Gianyar,2026-12-03,5,"sangat puas berkunjung kesini, pelayanan petugas ramah",positif
+293,Pantai Sanur,Denpasar,2026-06-14,2,toilet kotor dan bau dan recommended banget buat keluarga,negatif
+294,Tanah Lot,Tabanan,2026-05-28,4,sunset nya keren,positif
+295,Ubud Monkey Forest,Gianyar,2026-05-22,5,pemandangannya bagus bgt,positif
+296,Ubud Monkey Forest,Gianyar,2026-07-31,5,fotonya cantik cantik,positif
+297,Pantai Kuta,Badung,2026-11-18,5,pelayanan petugas ramah,positif
+298,Ubud Monkey Forest,Gianyar,2026-01-21,2,parkirnya mahal dan penuh dan harga tiket mahal tidak sebanding,negatif
+299,Pura Besakih,Karangasem,2026-11-19,5,pelayanan petugas ramah tapi suasananya nyaman dan sejuk,positif
+300,Pura Besakih,Karangasem,2026-01-01,5,sangat puas berkunjung kesini,positif
+301,Tanah Lot,Tabanan,2026-05-06,5,tempatnya indah dan bersih dan pemandangannya bagus bgt,positif
+302,Ubud Monkey Forest,Gianyar,2026-07-21,4,sangat puas berkunjung kesini tapi suasananya nyaman dan sejuk,positif
+303,Pura Besakih,Karangasem,2026-09-18,5,suasananya nyaman dan sejuk,positif
+304,Pura Besakih,Karangasem,2026-04-07,4,pengelolaannya rapi,positif
+305,Ubud Monkey Forest,Gianyar,2026-10-06,2,recommended banget buat keluarga dan jalan menuju lokasi rusak dan macet tapi parkirnya mahal dan penuh,negatif
+306,Pantai Kuta,Badung,2026-09-05,3,fotonya cantik cantik tapi jalan menuju lokasi rusak dan macet,negatif
+307,Pantai Sanur,Denpasar,2026-10-28,2,ada pungli dari juru parkir,negatif
+308,Tanah Lot,Tabanan,2026-11-03,4,suasananya nyaman dan sejuk tapi sunset nya keren,positif
+309,Tanah Lot,Tabanan,2026-01-31,3,kami datang sekitar jam 4 sore lokasinya di dekat jalan utama,netral
+310,Pantai Sanur,Denpasar,2026-06-16,3,datang bareng keluarga hari minggu tapi kami datang sekitar jam 4 sore,netral
+311,Pantai Kuta,Badung,2026-08-28,3,datang bareng keluarga hari minggu tapi buka dari jam 8 pagi sampai sore,netral
+312,Tanah Lot,Tabanan,2026-04-08,5,recommended banget buat keluarga pemandangannya bagus bgt,positif
+313,Pantai Sanur,Denpasar,2026-12-01,2,"pemandangannya bagus bgt, toilet kotor dan bau",negatif
+314,Pantai Kuta,Badung,2026-02-22,2,recommended banget buat keluarga tapi ada pungli dari juru parkir dan kecewa tempatnya kotor,negatif
+315,Danau Beratan,Tabanan,2026-01-30,5,tempatnya indah dan bersih,positif
+316,Danau Beratan,Tabanan,2026-01-26,5,fotonya cantik cantik,positif
+317,Pura Besakih,Karangasem,2026-11-05,4,pelayanan petugas ramah dan tempatnya indah dan bersih,positif
+318,Pantai Kuta,Badung,2026-01-21,1,"jalan menuju lokasi rusak dan macet, recommended banget buat keluarga dan akses sempit dan jauh",negatif
+319,Ubud Monkey Forest,Gianyar,2026-06-23,3,"pelayanan petugas ramah, akses sempit dan jauh",negatif
+320,Ubud Monkey Forest,Gianyar,2026-10-18,2,"akses sempit dan jauh, recommended banget buat keluarga",negatif
+321,Danau Beratan,Tabanan,2026-11-08,4,tempatnya indah dan bersih tapi pemandangannya bagus bgt,positif
+322,Danau Beratan,Tabanan,2026-12-03,5,pelayanan petugas ramah sangat puas berkunjung kesini,positif
+323,Pantai Kuta,Badung,2026-02-13,3,ada pungli dari juru parkir,negatif
+324,Pura Besakih,Karangasem,2026-07-22,4,suasananya nyaman dan sejuk dan tempatnya indah dan bersih,positif
+325,Danau Beratan,Tabanan,2026-11-29,4,suasananya nyaman dan sejuk,positif
+326,Danau Beratan,Tabanan,2026-04-27,5,suasananya nyaman dan sejuk fotonya cantik cantik,positif
+327,Pura Besakih,Karangasem,2026-09-15,5,"tempatnya indah dan bersih, pengelolaannya rapi",positif
+328,Pantai Sanur,Denpasar,2026-10-16,3,buka dari jam 8 pagi sampai sore tapi datang bareng keluarga hari minggu,netral
+329,Danau Beratan,Tabanan,2026-07-10,1,parkirnya mahal dan penuh,negatif
+330,Pantai Kuta,Badung,2026-08-07,2,jalan menuju lokasi rusak dan macet,negatif
+331,Pantai Sanur,Denpasar,2026-06-24,4,sangat puas berkunjung kesini dan pemandangannya bagus bgt,positif
+332,Ubud Monkey Forest,Gianyar,2026-09-08,5,recommended banget buat keluarga,positif
+333,Tanah Lot,Tabanan,2026-01-18,3,kami datang sekitar jam 4 sore tapi tiket masuk dibayar di loket,netral
+334,Pantai Kuta,Badung,2026-02-28,4,fotonya cantik cantik,positif
+335,Tanah Lot,Tabanan,2026-03-18,2,kecewa tempatnya kotor tapi harga tiket mahal tidak sebanding,negatif
+336,Pura Besakih,Karangasem,2026-09-07,2,"sunset nya keren, parkirnya mahal dan penuh, gak nyaman terlalu ramai",negatif
+337,Pantai Kuta,Badung,2026-07-04,5,pengelolaannya rapi dan suasananya nyaman dan sejuk,positif
+338,Danau Beratan,Tabanan,2026-07-04,4,"fotonya cantik cantik, recommended banget buat keluarga",positif
+339,Ubud Monkey Forest,Gianyar,2026-06-20,3,"buka dari jam 8 pagi sampai sore, tiket masuk dibayar di loket",netral
+340,Danau Beratan,Tabanan,2026-05-20,2,banyak sampah berserakan tapi toilet kotor dan bau,negatif
+341,Danau Beratan,Tabanan,2026-01-18,5,tempatnya indah dan bersih suasananya nyaman dan sejuk,positif
+342,Ubud Monkey Forest,Gianyar,2026-02-06,4,pengelolaannya rapi tapi recommended banget buat keluarga,positif
+343,Danau Beratan,Tabanan,2026-06-22,5,recommended banget buat keluarga dan fotonya cantik cantik,positif
+344,Pantai Kuta,Badung,2026-04-16,4,fotonya cantik cantik,positif
+345,Pura Besakih,Karangasem,2026-03-28,5,tempatnya indah dan bersih tapi pelayanan petugas ramah,positif
+346,Ubud Monkey Forest,Gianyar,2026-02-07,5,tempatnya indah dan bersih,positif
+347,Danau Beratan,Tabanan,2026-08-28,2,kecewa tempatnya kotor dan toilet kotor dan bau,negatif
+348,Ubud Monkey Forest,Gianyar,2026-03-26,5,suasananya nyaman dan sejuk dan sangat puas berkunjung kesini,positif
+349,Tanah Lot,Tabanan,2026-09-14,3,buka dari jam 8 pagi sampai sore dan kami datang sekitar jam 4 sore,netral
+350,Pantai Sanur,Denpasar,2026-02-10,1,ada pungli dari juru parkir,negatif
+351,Tanah Lot,Tabanan,2026-11-24,1,"parkirnya mahal dan penuh, jalan menuju lokasi rusak dan macet tapi pemandangannya bagus bgt",negatif
+352,Pantai Kuta,Badung,2026-02-14,1,kecewa tempatnya kotor tapi fotonya cantik cantik tapi akses sempit dan jauh,negatif
+353,Tanah Lot,Tabanan,2026-03-22,3,kami datang sekitar jam 4 sore dan buka dari jam 8 pagi sampai sore,netral
+354,Pantai Kuta,Badung,2026-07-05,3,lokasinya di dekat jalan utama tapi datang bareng keluarga hari minggu,netral
+355,Pantai Kuta,Badung,2026-01-17,5,sangat puas berkunjung kesini tapi fotonya cantik cantik,positif
+356,Danau Beratan,Tabanan,2026-05-10,5,pengelolaannya rapi,positif
+357,Pura Besakih,Karangasem,2026-11-18,2,kecewa tempatnya kotor,negatif
+358,Tanah Lot,Tabanan,2026-03-04,5,pengelolaannya rapi,positif
+359,Danau Beratan,Tabanan,2026-11-07,2,gak nyaman terlalu ramai harga tiket mahal tidak sebanding,negatif
+360,Ubud Monkey Forest,Gianyar,2026-09-13,4,recommended banget buat keluarga,positif
+361,Pura Besakih,Karangasem,2026-02-25,5,pemandangannya bagus bgt tapi tempatnya indah dan bersih,positif
+362,Tanah Lot,Tabanan,2026-07-12,3,parkirnya mahal dan penuh dan sangat puas berkunjung kesini,negatif
+363,Pantai Kuta,Badung,2026-11-26,3,banyak sampah berserakan dan pelayanan petugas ramah tapi akses sempit dan jauh,negatif
+364,Ubud Monkey Forest,Gianyar,2026-05-08,3,ada pungli dari juru parkir,negatif
+365,Danau Beratan,Tabanan,2026-04-18,4,recommended banget buat keluarga dan pemandangannya bagus bgt,positif
+366,Pura Besakih,Karangasem,2026-02-27,5,pemandangannya bagus bgt,positif
+367,Pantai Kuta,Badung,2026-02-19,4,fotonya cantik cantik,positif
+368,Pantai Sanur,Denpasar,2026-11-25,3,kami datang sekitar jam 4 sore datang bareng keluarga hari minggu,netral
+369,Danau Beratan,Tabanan,2026-01-20,1,gak nyaman terlalu ramai,negatif
+370,Danau Beratan,Tabanan,2026-01-25,4,"pengelolaannya rapi, tempatnya indah dan bersih",positif
+371,Pantai Kuta,Badung,2026-04-25,3,ada area parkir dan toilet kami datang sekitar jam 4 sore,netral
+372,Danau Beratan,Tabanan,2026-06-28,3,kami datang sekitar jam 4 sore tapi tiket masuk dibayar di loket,netral
+373,Pantai Sanur,Denpasar,2026-02-05,2,jalan menuju lokasi rusak dan macet,negatif
+374,Pura Besakih,Karangasem,2026-01-06,5,pemandangannya bagus bgt tapi fotonya cantik cantik,positif
+375,Pantai Sanur,Denpasar,2026-07-24,3,"datang bareng keluarga hari minggu, lokasinya di dekat jalan utama",netral
+376,Pantai Kuta,Badung,2026-03-15,3,jalan menuju lokasi rusak dan macet,negatif
+377,Ubud Monkey Forest,Gianyar,2026-05-04,5,tempatnya indah dan bersih,positif
+378,Tanah Lot,Tabanan,2026-07-27,4,pengelolaannya rapi tapi recommended banget buat keluarga,positif
+379,Pura Besakih,Karangasem,2026-11-28,4,pengelolaannya rapi dan recommended banget buat keluarga,positif
+380,Pantai Sanur,Denpasar,2026-02-02,5,pengelolaannya rapi sangat puas berkunjung kesini,positif
+381,Pantai Sanur,Denpasar,2026-11-10,5,"sangat puas berkunjung kesini, fotonya cantik cantik",positif
+382,Danau Beratan,Tabanan,2026-09-28,1,gak nyaman terlalu ramai dan jalan menuju lokasi rusak dan macet,negatif
+383,Pantai Sanur,Denpasar,2026-04-01,3,ada pungli dari juru parkir,negatif
+384,Pura Besakih,Karangasem,2026-07-12,2,ada pungli dari juru parkir,negatif
+385,Danau Beratan,Tabanan,2026-05-21,5,"fotonya cantik cantik, sangat puas berkunjung kesini",positif
+386,Pantai Sanur,Denpasar,2026-01-04,4,pelayanan petugas ramah dan recommended banget buat keluarga,positif
+387,Danau Beratan,Tabanan,2026-05-10,3,ada area parkir dan toilet buka dari jam 8 pagi sampai sore,netral
+388,Danau Beratan,Tabanan,2026-06-06,3,kami datang sekitar jam 4 sore tapi ada area parkir dan toilet,netral
+389,Ubud Monkey Forest,Gianyar,2026-09-26,3,datang bareng keluarga hari minggu dan kami datang sekitar jam 4 sore,netral
+390,Pantai Kuta,Badung,2026-01-23,2,kecewa tempatnya kotor tapi sangat puas berkunjung kesini tapi ada pungli dari juru parkir,negatif
+391,Pantai Kuta,Badung,2026-11-13,2,ada pungli dari juru parkir suasananya nyaman dan sejuk,negatif
+392,Tanah Lot,Tabanan,2026-09-27,5,"pemandangannya bagus bgt, fotonya cantik cantik",positif
+393,Pura Besakih,Karangasem,2026-08-31,5,tempatnya indah dan bersih,positif
+394,Pura Besakih,Karangasem,2026-04-29,4,sunset nya keren tapi suasananya nyaman dan sejuk,positif
+395,Danau Beratan,Tabanan,2026-03-02,3,tiket masuk dibayar di loket buka dari jam 8 pagi sampai sore,netral
+396,Tanah Lot,Tabanan,2026-01-29,3,"kami datang sekitar jam 4 sore, tiket masuk dibayar di loket",netral
+397,Tanah Lot,Tabanan,2026-10-26,5,sunset nya keren,positif
+398,Tanah Lot,Tabanan,2026-06-21,4,pengelolaannya rapi,positif
+399,Tanah Lot,Tabanan,2026-09-24,2,"toilet kotor dan bau, ada pungli dari juru parkir",negatif
+400,Danau Beratan,Tabanan,2026-06-07,5,suasananya nyaman dan sejuk tapi sunset nya keren,positif
+401,Ubud Monkey Forest,Gianyar,2026-10-02,3,"kami datang sekitar jam 4 sore, lokasinya di dekat jalan utama",netral
+402,Pantai Sanur,Denpasar,2026-04-13,5,pengelolaannya rapi pemandangannya bagus bgt,positif
+403,Danau Beratan,Tabanan,2026-01-19,2,"jalan menuju lokasi rusak dan macet, akses sempit dan jauh, suasananya nyaman dan sejuk",negatif
+404,Pantai Kuta,Badung,2026-08-11,4,pemandangannya bagus bgt tempatnya indah dan bersih,positif
+405,Danau Beratan,Tabanan,2026-09-13,4,sangat puas berkunjung kesini,positif
+406,Pantai Kuta,Badung,2026-04-16,3,ada area parkir dan toilet buka dari jam 8 pagi sampai sore,netral
+407,Pantai Kuta,Badung,2026-04-25,4,sangat puas berkunjung kesini dan fotonya cantik cantik,positif
+408,Tanah Lot,Tabanan,2026-03-23,4,sangat puas berkunjung kesini dan suasananya nyaman dan sejuk,positif
+409,Ubud Monkey Forest,Gianyar,2026-03-19,5,sunset nya keren tapi suasananya nyaman dan sejuk,positif
+410,Pura Besakih,Karangasem,2026-12-02,3,"buka dari jam 8 pagi sampai sore, ada area parkir dan toilet",netral
+411,Pantai Kuta,Badung,2026-07-25,5,pemandangannya bagus bgt,positif
+412,Ubud Monkey Forest,Gianyar,2026-05-29,1,ada pungli dari juru parkir parkirnya mahal dan penuh,negatif
+413,Pantai Kuta,Badung,2026-04-14,1,akses sempit dan jauh suasananya nyaman dan sejuk,negatif
+414,Danau Beratan,Tabanan,2026-04-10,4,sangat puas berkunjung kesini,positif
+415,Tanah Lot,Tabanan,2026-09-04,3,ada pungli dari juru parkir,negatif
+416,Pantai Kuta,Badung,2026-10-14,1,"toilet kotor dan bau, gak nyaman terlalu ramai",negatif
+417,Tanah Lot,Tabanan,2026-07-31,1,kecewa tempatnya kotor,negatif
+418,Ubud Monkey Forest,Gianyar,2026-07-04,2,toilet kotor dan bau dan fotonya cantik cantik,negatif
+419,Ubud Monkey Forest,Gianyar,2026-03-20,1,toilet kotor dan bau tapi suasananya nyaman dan sejuk tapi banyak sampah berserakan,negatif
+420,Pantai Kuta,Badung,2026-03-07,2,gak nyaman terlalu ramai,negatif
