@@ -1,421 +1,500 @@
 id,objek,kabupaten,tanggal,rating,ulasan,sentimen
-1,Ubud Monkey Forest,Gianyar,2026-02-07,5,recommended banget buat keluarga dan tempatnya indah dan bersih,positif
-2,Tanah Lot,Tabanan,2026-05-04,1,gak nyaman terlalu ramai,negatif
-3,Danau Beratan,Tabanan,2026-10-23,1,parkirnya mahal dan penuh dan pelayanan petugas ramah jalan menuju lokasi rusak dan macet,negatif
-4,Danau Beratan,Tabanan,2026-02-22,3,kami datang sekitar jam 4 sore tapi ada area parkir dan toilet,netral
-5,Tanah Lot,Tabanan,2026-11-13,4,fotonya cantik cantik,positif
-6,Pantai Sanur,Denpasar,2026-10-27,5,sangat puas berkunjung kesini dan recommended banget buat keluarga,positif
-7,Pantai Sanur,Denpasar,2026-09-26,4,recommended banget buat keluarga fotonya cantik cantik,positif
-8,Tanah Lot,Tabanan,2026-03-19,4,pemandangannya bagus bgt tapi sunset nya keren,positif
-9,Ubud Monkey Forest,Gianyar,2026-10-24,5,"tempatnya indah dan bersih, pengelolaannya rapi",positif
-10,Pantai Sanur,Denpasar,2026-11-28,4,fotonya cantik cantik tapi sangat puas berkunjung kesini,positif
-11,Tanah Lot,Tabanan,2026-11-09,5,fotonya cantik cantik,positif
-12,Tanah Lot,Tabanan,2026-05-07,2,"kecewa tempatnya kotor dan fotonya cantik cantik, akses sempit dan jauh",negatif
-13,Danau Beratan,Tabanan,2026-07-14,3,kami datang sekitar jam 4 sore dan tiket masuk dibayar di loket,netral
-14,Pantai Kuta,Badung,2026-09-06,1,banyak sampah berserakan tapi pelayanan petugas ramah,negatif
-15,Danau Beratan,Tabanan,2026-08-22,4,"pengelolaannya rapi, sunset nya keren",positif
-16,Pura Besakih,Karangasem,2026-02-01,3,toilet kotor dan bau,negatif
-17,Pura Besakih,Karangasem,2026-02-22,3,ada area parkir dan toilet buka dari jam 8 pagi sampai sore,netral
-18,Ubud Monkey Forest,Gianyar,2026-11-11,4,pelayanan petugas ramah tapi sangat puas berkunjung kesini,positif
-19,Pura Besakih,Karangasem,2026-09-03,3,"banyak sampah berserakan, toilet kotor dan bau dan recommended banget buat keluarga",negatif
-20,Danau Beratan,Tabanan,2026-03-17,2,gak nyaman terlalu ramai tapi tempatnya indah dan bersih,negatif
-21,Pantai Kuta,Badung,2026-11-22,2,jalan menuju lokasi rusak dan macet,negatif
-22,Pura Besakih,Karangasem,2026-09-23,4,pemandangannya bagus bgt tapi recommended banget buat keluarga,positif
-23,Pura Besakih,Karangasem,2026-08-17,3,kami datang sekitar jam 4 sore lokasinya di dekat jalan utama,netral
-24,Pantai Kuta,Badung,2026-06-22,2,akses sempit dan jauh,negatif
-25,Danau Beratan,Tabanan,2026-11-26,5,tempatnya indah dan bersih,positif
-26,Pura Besakih,Karangasem,2026-04-02,4,"recommended banget buat keluarga, tempatnya indah dan bersih",positif
-27,Pura Besakih,Karangasem,2026-03-29,4,pemandangannya bagus bgt,positif
-28,Pantai Kuta,Badung,2026-11-10,3,ada area parkir dan toilet dan datang bareng keluarga hari minggu,netral
-29,Danau Beratan,Tabanan,2026-11-29,4,pengelolaannya rapi,positif
-30,Pantai Sanur,Denpasar,2026-04-19,5,sangat puas berkunjung kesini,positif
-31,Pantai Kuta,Badung,2026-05-13,2,"harga tiket mahal tidak sebanding, parkirnya mahal dan penuh",negatif
-32,Pantai Sanur,Denpasar,2026-09-14,5,pengelolaannya rapi,positif
-33,Pantai Kuta,Badung,2026-04-04,3,buka dari jam 8 pagi sampai sore dan ada area parkir dan toilet,netral
-34,Pantai Kuta,Badung,2026-10-12,1,ada pungli dari juru parkir,negatif
-35,Danau Beratan,Tabanan,2026-05-08,4,sangat puas berkunjung kesini,positif
-36,Tanah Lot,Tabanan,2026-10-15,5,tempatnya indah dan bersih,positif
-37,Pura Besakih,Karangasem,2026-05-22,5,fotonya cantik cantik tapi pengelolaannya rapi,positif
-38,Danau Beratan,Tabanan,2026-03-12,4,tempatnya indah dan bersih tapi sunset nya keren,positif
-39,Tanah Lot,Tabanan,2026-04-19,5,tempatnya indah dan bersih tapi sangat puas berkunjung kesini,positif
-40,Pantai Kuta,Badung,2026-04-23,3,kecewa tempatnya kotor,negatif
-41,Pantai Kuta,Badung,2026-08-09,4,sunset nya keren dan recommended banget buat keluarga,positif
-42,Ubud Monkey Forest,Gianyar,2026-01-10,3,"lokasinya di dekat jalan utama, ada area parkir dan toilet",netral
-43,Pantai Sanur,Denpasar,2026-09-20,2,toilet kotor dan bau,negatif
-44,Pantai Kuta,Badung,2026-05-16,4,pemandangannya bagus bgt dan pelayanan petugas ramah,positif
-45,Pura Besakih,Karangasem,2026-07-27,5,pengelolaannya rapi,positif
-46,Danau Beratan,Tabanan,2026-02-15,5,pemandangannya bagus bgt pelayanan petugas ramah,positif
-47,Ubud Monkey Forest,Gianyar,2026-05-14,5,suasananya nyaman dan sejuk,positif
-48,Tanah Lot,Tabanan,2026-01-06,3,gak nyaman terlalu ramai dan kecewa tempatnya kotor,negatif
-49,Tanah Lot,Tabanan,2026-03-24,4,pelayanan petugas ramah tapi pemandangannya bagus bgt,positif
-50,Pantai Sanur,Denpasar,2026-08-17,3,ada area parkir dan toilet tapi tiket masuk dibayar di loket,netral
-51,Tanah Lot,Tabanan,2026-01-10,4,pengelolaannya rapi dan suasananya nyaman dan sejuk,positif
-52,Pura Besakih,Karangasem,2026-12-03,3,gak nyaman terlalu ramai dan kecewa tempatnya kotor,negatif
-53,Pantai Kuta,Badung,2026-07-27,2,sangat puas berkunjung kesini parkirnya mahal dan penuh harga tiket mahal tidak sebanding,negatif
-54,Pantai Sanur,Denpasar,2026-11-03,5,sangat puas berkunjung kesini,positif
-55,Tanah Lot,Tabanan,2026-08-17,3,buka dari jam 8 pagi sampai sore tapi lokasinya di dekat jalan utama,netral
-56,Danau Beratan,Tabanan,2026-04-22,3,tiket masuk dibayar di loket tapi lokasinya di dekat jalan utama,netral
-57,Pura Besakih,Karangasem,2026-05-08,2,"tempatnya indah dan bersih, toilet kotor dan bau",negatif
-58,Danau Beratan,Tabanan,2026-06-05,2,toilet kotor dan bau,negatif
-59,Danau Beratan,Tabanan,2026-06-16,4,fotonya cantik cantik dan pelayanan petugas ramah,positif
-60,Tanah Lot,Tabanan,2026-09-16,5,pengelolaannya rapi,positif
-61,Danau Beratan,Tabanan,2026-02-13,4,pemandangannya bagus bgt,positif
-62,Pantai Kuta,Badung,2026-08-20,3,buka dari jam 8 pagi sampai sore dan ada area parkir dan toilet,netral
-63,Pura Besakih,Karangasem,2026-09-15,3,"buka dari jam 8 pagi sampai sore, ada area parkir dan toilet",netral
-64,Ubud Monkey Forest,Gianyar,2026-04-16,5,fotonya cantik cantik,positif
-65,Pura Besakih,Karangasem,2026-05-28,4,suasananya nyaman dan sejuk,positif
-66,Tanah Lot,Tabanan,2026-11-30,5,"pelayanan petugas ramah, sangat puas berkunjung kesini",positif
-67,Tanah Lot,Tabanan,2026-04-22,3,kami datang sekitar jam 4 sore tapi datang bareng keluarga hari minggu,netral
-68,Pura Besakih,Karangasem,2026-06-09,4,fotonya cantik cantik,positif
-69,Tanah Lot,Tabanan,2026-05-18,3,tempatnya indah dan bersih tapi gak nyaman terlalu ramai dan jalan menuju lokasi rusak dan macet,negatif
-70,Danau Beratan,Tabanan,2026-02-27,5,"recommended banget buat keluarga, suasananya nyaman dan sejuk",positif
-71,Pura Besakih,Karangasem,2026-08-19,3,banyak sampah berserakan tapi harga tiket mahal tidak sebanding,negatif
-72,Tanah Lot,Tabanan,2026-06-23,4,suasananya nyaman dan sejuk tapi tempatnya indah dan bersih,positif
-73,Ubud Monkey Forest,Gianyar,2026-10-29,5,recommended banget buat keluarga,positif
-74,Pura Besakih,Karangasem,2026-02-22,4,sangat puas berkunjung kesini,positif
-75,Pantai Sanur,Denpasar,2026-08-12,4,"recommended banget buat keluarga, suasananya nyaman dan sejuk",positif
-76,Tanah Lot,Tabanan,2026-10-11,5,"tempatnya indah dan bersih, suasananya nyaman dan sejuk",positif
-77,Pura Besakih,Karangasem,2026-09-06,4,pengelolaannya rapi,positif
-78,Pantai Kuta,Badung,2026-05-25,2,gak nyaman terlalu ramai tapi banyak sampah berserakan,negatif
-79,Pura Besakih,Karangasem,2026-03-27,5,"tempatnya indah dan bersih, pelayanan petugas ramah",positif
-80,Danau Beratan,Tabanan,2026-08-07,3,tempatnya indah dan bersih tapi gak nyaman terlalu ramai,negatif
-81,Danau Beratan,Tabanan,2026-05-13,2,parkirnya mahal dan penuh,negatif
-82,Pura Besakih,Karangasem,2026-07-12,5,recommended banget buat keluarga tapi pemandangannya bagus bgt,positif
-83,Danau Beratan,Tabanan,2026-02-17,4,"suasananya nyaman dan sejuk, sunset nya keren",positif
-84,Pura Besakih,Karangasem,2026-01-17,4,pengelolaannya rapi fotonya cantik cantik,positif
-85,Pura Besakih,Karangasem,2026-08-18,5,tempatnya indah dan bersih,positif
-86,Pantai Kuta,Badung,2026-11-28,1,parkirnya mahal dan penuh tapi pelayanan petugas ramah dan toilet kotor dan bau,negatif
-87,Pantai Sanur,Denpasar,2026-02-27,3,toilet kotor dan bau tapi suasananya nyaman dan sejuk,negatif
-88,Pantai Kuta,Badung,2026-10-03,4,fotonya cantik cantik dan sangat puas berkunjung kesini,positif
-89,Pura Besakih,Karangasem,2026-01-15,5,pemandangannya bagus bgt dan sangat puas berkunjung kesini,positif
-90,Pura Besakih,Karangasem,2026-02-11,5,suasananya nyaman dan sejuk dan sunset nya keren,positif
-91,Pura Besakih,Karangasem,2026-07-05,3,parkirnya mahal dan penuh dan jalan menuju lokasi rusak dan macet,negatif
-92,Pura Besakih,Karangasem,2026-04-29,5,suasananya nyaman dan sejuk sangat puas berkunjung kesini,positif
-93,Danau Beratan,Tabanan,2026-09-06,4,pemandangannya bagus bgt pelayanan petugas ramah,positif
-94,Pantai Kuta,Badung,2026-08-01,2,parkirnya mahal dan penuh fotonya cantik cantik,negatif
-95,Tanah Lot,Tabanan,2026-04-05,5,fotonya cantik cantik tapi pengelolaannya rapi,positif
-96,Pantai Sanur,Denpasar,2026-08-15,5,tempatnya indah dan bersih,positif
-97,Tanah Lot,Tabanan,2026-08-04,2,gak nyaman terlalu ramai,negatif
-98,Pantai Kuta,Badung,2026-02-14,3,akses sempit dan jauh dan pengelolaannya rapi,negatif
-99,Ubud Monkey Forest,Gianyar,2026-11-20,5,"sunset nya keren, suasananya nyaman dan sejuk",positif
-100,Tanah Lot,Tabanan,2026-04-10,3,kami datang sekitar jam 4 sore tapi buka dari jam 8 pagi sampai sore,netral
-101,Ubud Monkey Forest,Gianyar,2026-05-15,3,kami datang sekitar jam 4 sore tapi lokasinya di dekat jalan utama,netral
-102,Tanah Lot,Tabanan,2026-01-13,5,tempatnya indah dan bersih,positif
-103,Pura Besakih,Karangasem,2026-05-09,5,fotonya cantik cantik dan pelayanan petugas ramah,positif
-104,Tanah Lot,Tabanan,2026-03-19,5,"suasananya nyaman dan sejuk, recommended banget buat keluarga",positif
-105,Ubud Monkey Forest,Gianyar,2026-09-20,5,sunset nya keren,positif
-106,Pantai Kuta,Badung,2026-09-04,1,kecewa tempatnya kotor tapi harga tiket mahal tidak sebanding,negatif
-107,Danau Beratan,Tabanan,2026-09-13,3,jalan menuju lokasi rusak dan macet harga tiket mahal tidak sebanding tapi fotonya cantik cantik,negatif
-108,Ubud Monkey Forest,Gianyar,2026-05-11,3,"lokasinya di dekat jalan utama, kami datang sekitar jam 4 sore",netral
-109,Pantai Kuta,Badung,2026-05-25,2,sangat puas berkunjung kesini dan ada pungli dari juru parkir,negatif
-110,Pantai Sanur,Denpasar,2026-01-19,5,pemandangannya bagus bgt,positif
-111,Pura Besakih,Karangasem,2026-07-11,4,sangat puas berkunjung kesini,positif
-112,Pantai Kuta,Badung,2026-02-08,2,gak nyaman terlalu ramai harga tiket mahal tidak sebanding,negatif
-113,Tanah Lot,Tabanan,2026-04-22,5,recommended banget buat keluarga,positif
-114,Ubud Monkey Forest,Gianyar,2026-01-20,2,parkirnya mahal dan penuh,negatif
-115,Pura Besakih,Karangasem,2026-02-09,4,pemandangannya bagus bgt,positif
-116,Pura Besakih,Karangasem,2026-02-21,4,pelayanan petugas ramah dan pengelolaannya rapi,positif
-117,Pura Besakih,Karangasem,2026-06-07,5,"pemandangannya bagus bgt, sangat puas berkunjung kesini",positif
-118,Pura Besakih,Karangasem,2026-07-20,2,"parkirnya mahal dan penuh, jalan menuju lokasi rusak dan macet",negatif
-119,Tanah Lot,Tabanan,2026-08-24,5,pelayanan petugas ramah,positif
-120,Tanah Lot,Tabanan,2026-02-15,3,harga tiket mahal tidak sebanding sangat puas berkunjung kesini gak nyaman terlalu ramai,negatif
-121,Pura Besakih,Karangasem,2026-03-06,4,fotonya cantik cantik,positif
-122,Ubud Monkey Forest,Gianyar,2026-02-14,3,jalan menuju lokasi rusak dan macet,negatif
-123,Danau Beratan,Tabanan,2026-10-17,5,pemandangannya bagus bgt,positif
-124,Pura Besakih,Karangasem,2026-07-03,4,pelayanan petugas ramah,positif
-125,Pantai Kuta,Badung,2026-10-15,4,"recommended banget buat keluarga, pemandangannya bagus bgt",positif
-126,Danau Beratan,Tabanan,2026-11-29,5,"sangat puas berkunjung kesini, suasananya nyaman dan sejuk",positif
-127,Pantai Sanur,Denpasar,2026-04-02,3,"buka dari jam 8 pagi sampai sore, kami datang sekitar jam 4 sore",netral
-128,Pantai Kuta,Badung,2026-04-02,3,"kecewa tempatnya kotor recommended banget buat keluarga, toilet kotor dan bau",negatif
-129,Danau Beratan,Tabanan,2026-11-22,4,tempatnya indah dan bersih,positif
-130,Pantai Sanur,Denpasar,2026-01-28,3,datang bareng keluarga hari minggu ada area parkir dan toilet,netral
-131,Tanah Lot,Tabanan,2026-04-10,5,fotonya cantik cantik,positif
-132,Ubud Monkey Forest,Gianyar,2026-02-03,4,sangat puas berkunjung kesini tapi pelayanan petugas ramah,positif
-133,Pura Besakih,Karangasem,2026-04-17,3,"jalan menuju lokasi rusak dan macet, pemandangannya bagus bgt dan gak nyaman terlalu ramai",negatif
-134,Pantai Sanur,Denpasar,2026-07-12,5,sangat puas berkunjung kesini,positif
-135,Tanah Lot,Tabanan,2026-08-20,4,"pengelolaannya rapi, tempatnya indah dan bersih",positif
-136,Pantai Sanur,Denpasar,2026-07-08,5,pelayanan petugas ramah recommended banget buat keluarga,positif
-137,Pura Besakih,Karangasem,2026-06-01,3,ada area parkir dan toilet tapi lokasinya di dekat jalan utama,netral
-138,Pantai Sanur,Denpasar,2026-03-18,2,gak nyaman terlalu ramai dan kecewa tempatnya kotor,negatif
-139,Pura Besakih,Karangasem,2026-01-12,3,buka dari jam 8 pagi sampai sore tapi kami datang sekitar jam 4 sore,netral
-140,Tanah Lot,Tabanan,2026-07-31,5,pelayanan petugas ramah tapi sangat puas berkunjung kesini,positif
-141,Danau Beratan,Tabanan,2026-01-08,4,pelayanan petugas ramah,positif
-142,Pura Besakih,Karangasem,2026-12-07,2,banyak sampah berserakan tapi kecewa tempatnya kotor,negatif
-143,Danau Beratan,Tabanan,2026-05-08,5,pemandangannya bagus bgt,positif
-144,Tanah Lot,Tabanan,2026-04-06,3,tempatnya indah dan bersih dan harga tiket mahal tidak sebanding,negatif
-145,Pantai Kuta,Badung,2026-11-10,3,"sangat puas berkunjung kesini, gak nyaman terlalu ramai",negatif
-146,Pantai Sanur,Denpasar,2026-08-27,5,fotonya cantik cantik,positif
-147,Pantai Kuta,Badung,2026-04-29,2,sangat puas berkunjung kesini tapi toilet kotor dan bau,negatif
-148,Pantai Sanur,Denpasar,2026-06-01,5,tempatnya indah dan bersih dan suasananya nyaman dan sejuk,positif
-149,Ubud Monkey Forest,Gianyar,2026-03-23,5,recommended banget buat keluarga tapi suasananya nyaman dan sejuk,positif
-150,Danau Beratan,Tabanan,2026-08-30,3,parkirnya mahal dan penuh,negatif
-151,Pantai Sanur,Denpasar,2026-07-20,2,pemandangannya bagus bgt harga tiket mahal tidak sebanding,negatif
-152,Danau Beratan,Tabanan,2026-01-15,5,pemandangannya bagus bgt,positif
-153,Pantai Kuta,Badung,2026-02-04,5,pemandangannya bagus bgt dan tempatnya indah dan bersih,positif
-154,Danau Beratan,Tabanan,2026-02-24,4,suasananya nyaman dan sejuk,positif
-155,Pantai Kuta,Badung,2026-11-20,1,"akses sempit dan jauh tapi suasananya nyaman dan sejuk, toilet kotor dan bau",negatif
-156,Ubud Monkey Forest,Gianyar,2026-01-25,2,"akses sempit dan jauh, ada pungli dari juru parkir",negatif
-157,Tanah Lot,Tabanan,2026-08-29,3,buka dari jam 8 pagi sampai sore kami datang sekitar jam 4 sore,netral
-158,Danau Beratan,Tabanan,2026-01-01,4,sangat puas berkunjung kesini suasananya nyaman dan sejuk,positif
-159,Ubud Monkey Forest,Gianyar,2026-09-11,5,sangat puas berkunjung kesini tapi recommended banget buat keluarga,positif
-160,Pantai Kuta,Badung,2026-03-26,4,tempatnya indah dan bersih,positif
-161,Pura Besakih,Karangasem,2026-11-18,5,"recommended banget buat keluarga, tempatnya indah dan bersih",positif
-162,Pantai Sanur,Denpasar,2026-07-10,1,"pengelolaannya rapi, banyak sampah berserakan",negatif
-163,Pantai Sanur,Denpasar,2026-09-30,2,ada pungli dari juru parkir,negatif
-164,Danau Beratan,Tabanan,2026-03-28,2,banyak sampah berserakan tapi akses sempit dan jauh,negatif
-165,Pura Besakih,Karangasem,2026-09-17,5,sangat puas berkunjung kesini,positif
-166,Ubud Monkey Forest,Gianyar,2026-03-21,5,recommended banget buat keluarga,positif
-167,Danau Beratan,Tabanan,2026-06-17,4,sangat puas berkunjung kesini,positif
-168,Pantai Sanur,Denpasar,2026-04-11,4,pelayanan petugas ramah tapi pengelolaannya rapi,positif
-169,Pura Besakih,Karangasem,2026-05-24,3,tiket masuk dibayar di loket datang bareng keluarga hari minggu,netral
-170,Tanah Lot,Tabanan,2026-09-14,3,kami datang sekitar jam 4 sore lokasinya di dekat jalan utama,netral
-171,Pantai Kuta,Badung,2026-01-03,3,kecewa tempatnya kotor,negatif
-172,Danau Beratan,Tabanan,2026-12-01,5,"pelayanan petugas ramah, suasananya nyaman dan sejuk",positif
-173,Pura Besakih,Karangasem,2026-08-03,5,sunset nya keren,positif
-174,Pantai Sanur,Denpasar,2026-08-05,4,fotonya cantik cantik dan pemandangannya bagus bgt,positif
-175,Pantai Sanur,Denpasar,2026-09-08,3,buka dari jam 8 pagi sampai sore dan kami datang sekitar jam 4 sore,netral
-176,Pantai Kuta,Badung,2026-02-21,4,fotonya cantik cantik suasananya nyaman dan sejuk,positif
-177,Pantai Sanur,Denpasar,2026-07-30,5,"suasananya nyaman dan sejuk, fotonya cantik cantik",positif
-178,Danau Beratan,Tabanan,2026-11-23,4,sangat puas berkunjung kesini,positif
-179,Ubud Monkey Forest,Gianyar,2026-02-08,4,sunset nya keren recommended banget buat keluarga,positif
-180,Pantai Kuta,Badung,2026-07-20,2,"harga tiket mahal tidak sebanding, jalan menuju lokasi rusak dan macet dan tempatnya indah dan bersih",negatif
-181,Pantai Kuta,Badung,2026-08-28,3,gak nyaman terlalu ramai tapi harga tiket mahal tidak sebanding,negatif
-182,Pantai Kuta,Badung,2026-08-07,2,akses sempit dan jauh dan sangat puas berkunjung kesini,negatif
-183,Pantai Sanur,Denpasar,2026-08-08,3,ada area parkir dan toilet dan buka dari jam 8 pagi sampai sore,netral
-184,Ubud Monkey Forest,Gianyar,2026-10-17,4,recommended banget buat keluarga pelayanan petugas ramah,positif
-185,Pantai Kuta,Badung,2026-05-09,5,pelayanan petugas ramah dan tempatnya indah dan bersih,positif
-186,Pura Besakih,Karangasem,2026-07-26,4,pelayanan petugas ramah dan tempatnya indah dan bersih,positif
-187,Pura Besakih,Karangasem,2026-08-13,5,"tempatnya indah dan bersih, pengelolaannya rapi",positif
-188,Pantai Kuta,Badung,2026-10-13,5,fotonya cantik cantik,positif
-189,Pura Besakih,Karangasem,2026-05-07,5,pemandangannya bagus bgt tapi pelayanan petugas ramah,positif
-190,Pura Besakih,Karangasem,2026-08-27,5,pengelolaannya rapi dan sunset nya keren,positif
-191,Pantai Sanur,Denpasar,2026-01-11,3,ada area parkir dan toilet buka dari jam 8 pagi sampai sore,netral
-192,Danau Beratan,Tabanan,2026-04-20,4,sunset nya keren pelayanan petugas ramah,positif
-193,Pantai Sanur,Denpasar,2026-05-26,3,datang bareng keluarga hari minggu tapi lokasinya di dekat jalan utama,netral
-194,Danau Beratan,Tabanan,2026-07-01,2,kecewa tempatnya kotor tapi ada pungli dari juru parkir,negatif
-195,Pantai Kuta,Badung,2026-04-09,4,pelayanan petugas ramah sangat puas berkunjung kesini,positif
-196,Pura Besakih,Karangasem,2026-07-24,5,pemandangannya bagus bgt dan tempatnya indah dan bersih,positif
-197,Pura Besakih,Karangasem,2026-09-14,5,pelayanan petugas ramah dan sunset nya keren,positif
-198,Tanah Lot,Tabanan,2026-02-21,5,pelayanan petugas ramah pemandangannya bagus bgt,positif
-199,Pantai Sanur,Denpasar,2026-10-15,2,banyak sampah berserakan harga tiket mahal tidak sebanding,negatif
-200,Pura Besakih,Karangasem,2026-09-12,5,"pemandangannya bagus bgt, pengelolaannya rapi",positif
-201,Danau Beratan,Tabanan,2026-02-04,5,sunset nya keren,positif
-202,Danau Beratan,Tabanan,2026-09-01,5,"tempatnya indah dan bersih, pengelolaannya rapi",positif
-203,Pantai Kuta,Badung,2026-08-07,5,pemandangannya bagus bgt,positif
-204,Pantai Sanur,Denpasar,2026-03-04,4,fotonya cantik cantik,positif
-205,Tanah Lot,Tabanan,2026-08-19,2,parkirnya mahal dan penuh,negatif
-206,Pantai Sanur,Denpasar,2026-05-31,4,pengelolaannya rapi tapi fotonya cantik cantik,positif
-207,Tanah Lot,Tabanan,2026-01-08,4,tempatnya indah dan bersih tapi sunset nya keren,positif
-208,Pantai Sanur,Denpasar,2026-06-11,5,pengelolaannya rapi dan fotonya cantik cantik,positif
-209,Tanah Lot,Tabanan,2026-11-19,3,"datang bareng keluarga hari minggu, kami datang sekitar jam 4 sore",netral
-210,Ubud Monkey Forest,Gianyar,2026-05-30,5,recommended banget buat keluarga dan pemandangannya bagus bgt,positif
-211,Danau Beratan,Tabanan,2026-05-07,5,"pengelolaannya rapi, sunset nya keren",positif
-212,Ubud Monkey Forest,Gianyar,2026-05-18,5,pelayanan petugas ramah dan pemandangannya bagus bgt,positif
-213,Danau Beratan,Tabanan,2026-06-27,3,gak nyaman terlalu ramai,negatif
-214,Pura Besakih,Karangasem,2026-06-08,3,"ada area parkir dan toilet, buka dari jam 8 pagi sampai sore",netral
-215,Pantai Sanur,Denpasar,2026-07-17,1,gak nyaman terlalu ramai toilet kotor dan bau,negatif
-216,Pantai Kuta,Badung,2026-09-25,2,jalan menuju lokasi rusak dan macet tapi suasananya nyaman dan sejuk tapi akses sempit dan jauh,negatif
-217,Danau Beratan,Tabanan,2026-05-07,5,fotonya cantik cantik,positif
-218,Ubud Monkey Forest,Gianyar,2026-02-11,5,recommended banget buat keluarga,positif
-219,Danau Beratan,Tabanan,2026-02-18,1,jalan menuju lokasi rusak dan macet,negatif
-220,Danau Beratan,Tabanan,2026-05-14,5,sunset nya keren dan tempatnya indah dan bersih,positif
-221,Ubud Monkey Forest,Gianyar,2026-04-03,5,pemandangannya bagus bgt tempatnya indah dan bersih,positif
-222,Danau Beratan,Tabanan,2026-09-07,3,buka dari jam 8 pagi sampai sore ada area parkir dan toilet,netral
-223,Pantai Sanur,Denpasar,2026-10-17,5,tempatnya indah dan bersih,positif
-224,Pantai Sanur,Denpasar,2026-03-23,4,pengelolaannya rapi suasananya nyaman dan sejuk,positif
-225,Ubud Monkey Forest,Gianyar,2026-01-25,4,fotonya cantik cantik pengelolaannya rapi,positif
-226,Pantai Kuta,Badung,2026-06-02,2,"sangat puas berkunjung kesini tapi toilet kotor dan bau, akses sempit dan jauh",negatif
-227,Pura Besakih,Karangasem,2026-01-07,3,tiket masuk dibayar di loket dan datang bareng keluarga hari minggu,netral
-228,Pantai Kuta,Badung,2026-03-13,2,"kecewa tempatnya kotor, toilet kotor dan bau",negatif
-229,Ubud Monkey Forest,Gianyar,2026-03-01,3,lokasinya di dekat jalan utama tapi kami datang sekitar jam 4 sore,netral
-230,Pantai Kuta,Badung,2026-10-11,4,fotonya cantik cantik,positif
-231,Pantai Kuta,Badung,2026-03-21,2,banyak sampah berserakan,negatif
-232,Ubud Monkey Forest,Gianyar,2026-09-09,3,"buka dari jam 8 pagi sampai sore, lokasinya di dekat jalan utama",netral
-233,Tanah Lot,Tabanan,2026-11-20,1,gak nyaman terlalu ramai,negatif
-234,Ubud Monkey Forest,Gianyar,2026-08-10,2,sangat puas berkunjung kesini jalan menuju lokasi rusak dan macet tapi gak nyaman terlalu ramai,negatif
-235,Pantai Kuta,Badung,2026-09-17,4,pengelolaannya rapi pelayanan petugas ramah,positif
-236,Danau Beratan,Tabanan,2026-01-21,3,datang bareng keluarga hari minggu dan tiket masuk dibayar di loket,netral
-237,Pantai Kuta,Badung,2026-03-31,5,tempatnya indah dan bersih,positif
-238,Tanah Lot,Tabanan,2026-05-21,5,suasananya nyaman dan sejuk,positif
-239,Pantai Kuta,Badung,2026-10-26,3,tiket masuk dibayar di loket lokasinya di dekat jalan utama,netral
-240,Pantai Sanur,Denpasar,2026-09-23,5,recommended banget buat keluarga sangat puas berkunjung kesini,positif
-241,Tanah Lot,Tabanan,2026-12-07,3,tiket masuk dibayar di loket tapi lokasinya di dekat jalan utama,netral
-242,Tanah Lot,Tabanan,2026-07-02,1,gak nyaman terlalu ramai suasananya nyaman dan sejuk tapi toilet kotor dan bau,negatif
-243,Tanah Lot,Tabanan,2026-09-20,5,pengelolaannya rapi,positif
-244,Danau Beratan,Tabanan,2026-04-25,1,sangat puas berkunjung kesini harga tiket mahal tidak sebanding,negatif
-245,Tanah Lot,Tabanan,2026-05-14,5,fotonya cantik cantik,positif
-246,Danau Beratan,Tabanan,2026-06-29,1,"harga tiket mahal tidak sebanding, tempatnya indah dan bersih",negatif
-247,Danau Beratan,Tabanan,2026-03-04,5,sunset nya keren,positif
-248,Pantai Kuta,Badung,2026-03-17,3,"kami datang sekitar jam 4 sore, ada area parkir dan toilet",netral
-249,Pantai Kuta,Badung,2026-08-04,4,pengelolaannya rapi pemandangannya bagus bgt,positif
-250,Ubud Monkey Forest,Gianyar,2026-08-12,3,ada area parkir dan toilet lokasinya di dekat jalan utama,netral
-251,Ubud Monkey Forest,Gianyar,2026-05-08,5,recommended banget buat keluarga dan pemandangannya bagus bgt,positif
-252,Tanah Lot,Tabanan,2026-04-26,1,kecewa tempatnya kotor,negatif
-253,Pura Besakih,Karangasem,2026-11-25,4,pengelolaannya rapi sangat puas berkunjung kesini,positif
-254,Ubud Monkey Forest,Gianyar,2026-05-02,3,recommended banget buat keluarga banyak sampah berserakan,negatif
-255,Tanah Lot,Tabanan,2026-02-13,5,pengelolaannya rapi pelayanan petugas ramah,positif
-256,Danau Beratan,Tabanan,2026-10-23,3,"banyak sampah berserakan, jalan menuju lokasi rusak dan macet",negatif
-257,Danau Beratan,Tabanan,2026-04-14,4,"recommended banget buat keluarga, fotonya cantik cantik",positif
-258,Pura Besakih,Karangasem,2026-06-20,4,suasananya nyaman dan sejuk,positif
-259,Danau Beratan,Tabanan,2026-01-07,5,pelayanan petugas ramah tapi suasananya nyaman dan sejuk,positif
-260,Pura Besakih,Karangasem,2026-01-30,3,tiket masuk dibayar di loket tapi buka dari jam 8 pagi sampai sore,netral
-261,Pura Besakih,Karangasem,2026-08-14,5,"suasananya nyaman dan sejuk, tempatnya indah dan bersih",positif
-262,Ubud Monkey Forest,Gianyar,2026-11-12,4,sangat puas berkunjung kesini tapi tempatnya indah dan bersih,positif
-263,Pantai Sanur,Denpasar,2026-07-31,5,pemandangannya bagus bgt,positif
-264,Pura Besakih,Karangasem,2026-09-12,5,pelayanan petugas ramah sunset nya keren,positif
-265,Pura Besakih,Karangasem,2026-05-28,5,"recommended banget buat keluarga, sangat puas berkunjung kesini",positif
-266,Danau Beratan,Tabanan,2026-01-04,5,fotonya cantik cantik tapi sunset nya keren,positif
-267,Pantai Kuta,Badung,2026-10-22,3,ada area parkir dan toilet datang bareng keluarga hari minggu,netral
-268,Ubud Monkey Forest,Gianyar,2026-06-16,3,datang bareng keluarga hari minggu tiket masuk dibayar di loket,netral
-269,Tanah Lot,Tabanan,2026-10-02,2,"gak nyaman terlalu ramai, kecewa tempatnya kotor",negatif
-270,Pura Besakih,Karangasem,2026-08-20,5,tempatnya indah dan bersih,positif
-271,Danau Beratan,Tabanan,2026-09-14,2,"gak nyaman terlalu ramai, harga tiket mahal tidak sebanding",negatif
-272,Pura Besakih,Karangasem,2026-09-29,5,tempatnya indah dan bersih tapi pelayanan petugas ramah,positif
-273,Ubud Monkey Forest,Gianyar,2026-02-26,5,sangat puas berkunjung kesini dan recommended banget buat keluarga,positif
-274,Danau Beratan,Tabanan,2026-09-16,3,datang bareng keluarga hari minggu tiket masuk dibayar di loket,netral
-275,Pantai Sanur,Denpasar,2026-10-19,4,sunset nya keren pemandangannya bagus bgt,positif
-276,Ubud Monkey Forest,Gianyar,2026-06-05,5,pemandangannya bagus bgt dan tempatnya indah dan bersih,positif
-277,Pantai Kuta,Badung,2026-11-28,2,jalan menuju lokasi rusak dan macet,negatif
-278,Tanah Lot,Tabanan,2026-01-15,1,"toilet kotor dan bau, pengelolaannya rapi",negatif
-279,Danau Beratan,Tabanan,2026-10-24,4,pelayanan petugas ramah tapi suasananya nyaman dan sejuk,positif
-280,Pantai Kuta,Badung,2026-10-26,1,sunset nya keren ada pungli dari juru parkir,negatif
-281,Pantai Kuta,Badung,2026-08-14,5,suasananya nyaman dan sejuk,positif
-282,Pantai Kuta,Badung,2026-06-11,2,akses sempit dan jauh sangat puas berkunjung kesini,negatif
-283,Pantai Kuta,Badung,2026-07-31,5,fotonya cantik cantik dan sunset nya keren,positif
-284,Tanah Lot,Tabanan,2026-04-06,3,banyak sampah berserakan,negatif
-285,Ubud Monkey Forest,Gianyar,2026-06-21,3,toilet kotor dan bau dan gak nyaman terlalu ramai,negatif
-286,Pura Besakih,Karangasem,2026-05-02,3,datang bareng keluarga hari minggu buka dari jam 8 pagi sampai sore,netral
-287,Ubud Monkey Forest,Gianyar,2026-02-17,4,sangat puas berkunjung kesini,positif
-288,Danau Beratan,Tabanan,2026-08-28,4,pelayanan petugas ramah,positif
-289,Ubud Monkey Forest,Gianyar,2026-07-12,5,suasananya nyaman dan sejuk dan sangat puas berkunjung kesini,positif
-290,Pantai Kuta,Badung,2026-05-14,5,"recommended banget buat keluarga, fotonya cantik cantik",positif
-291,Danau Beratan,Tabanan,2026-09-20,4,pengelolaannya rapi,positif
-292,Ubud Monkey Forest,Gianyar,2026-12-03,5,"sangat puas berkunjung kesini, pelayanan petugas ramah",positif
-293,Pantai Sanur,Denpasar,2026-06-14,2,toilet kotor dan bau dan recommended banget buat keluarga,negatif
-294,Tanah Lot,Tabanan,2026-05-28,4,sunset nya keren,positif
-295,Ubud Monkey Forest,Gianyar,2026-05-22,5,pemandangannya bagus bgt,positif
-296,Ubud Monkey Forest,Gianyar,2026-07-31,5,fotonya cantik cantik,positif
-297,Pantai Kuta,Badung,2026-11-18,5,pelayanan petugas ramah,positif
-298,Ubud Monkey Forest,Gianyar,2026-01-21,2,parkirnya mahal dan penuh dan harga tiket mahal tidak sebanding,negatif
-299,Pura Besakih,Karangasem,2026-11-19,5,pelayanan petugas ramah tapi suasananya nyaman dan sejuk,positif
-300,Pura Besakih,Karangasem,2026-01-01,5,sangat puas berkunjung kesini,positif
-301,Tanah Lot,Tabanan,2026-05-06,5,tempatnya indah dan bersih dan pemandangannya bagus bgt,positif
-302,Ubud Monkey Forest,Gianyar,2026-07-21,4,sangat puas berkunjung kesini tapi suasananya nyaman dan sejuk,positif
-303,Pura Besakih,Karangasem,2026-09-18,5,suasananya nyaman dan sejuk,positif
-304,Pura Besakih,Karangasem,2026-04-07,4,pengelolaannya rapi,positif
-305,Ubud Monkey Forest,Gianyar,2026-10-06,2,recommended banget buat keluarga dan jalan menuju lokasi rusak dan macet tapi parkirnya mahal dan penuh,negatif
-306,Pantai Kuta,Badung,2026-09-05,3,fotonya cantik cantik tapi jalan menuju lokasi rusak dan macet,negatif
-307,Pantai Sanur,Denpasar,2026-10-28,2,ada pungli dari juru parkir,negatif
-308,Tanah Lot,Tabanan,2026-11-03,4,suasananya nyaman dan sejuk tapi sunset nya keren,positif
-309,Tanah Lot,Tabanan,2026-01-31,3,kami datang sekitar jam 4 sore lokasinya di dekat jalan utama,netral
-310,Pantai Sanur,Denpasar,2026-06-16,3,datang bareng keluarga hari minggu tapi kami datang sekitar jam 4 sore,netral
-311,Pantai Kuta,Badung,2026-08-28,3,datang bareng keluarga hari minggu tapi buka dari jam 8 pagi sampai sore,netral
-312,Tanah Lot,Tabanan,2026-04-08,5,recommended banget buat keluarga pemandangannya bagus bgt,positif
-313,Pantai Sanur,Denpasar,2026-12-01,2,"pemandangannya bagus bgt, toilet kotor dan bau",negatif
-314,Pantai Kuta,Badung,2026-02-22,2,recommended banget buat keluarga tapi ada pungli dari juru parkir dan kecewa tempatnya kotor,negatif
-315,Danau Beratan,Tabanan,2026-01-30,5,tempatnya indah dan bersih,positif
-316,Danau Beratan,Tabanan,2026-01-26,5,fotonya cantik cantik,positif
-317,Pura Besakih,Karangasem,2026-11-05,4,pelayanan petugas ramah dan tempatnya indah dan bersih,positif
-318,Pantai Kuta,Badung,2026-01-21,1,"jalan menuju lokasi rusak dan macet, recommended banget buat keluarga dan akses sempit dan jauh",negatif
-319,Ubud Monkey Forest,Gianyar,2026-06-23,3,"pelayanan petugas ramah, akses sempit dan jauh",negatif
-320,Ubud Monkey Forest,Gianyar,2026-10-18,2,"akses sempit dan jauh, recommended banget buat keluarga",negatif
-321,Danau Beratan,Tabanan,2026-11-08,4,tempatnya indah dan bersih tapi pemandangannya bagus bgt,positif
-322,Danau Beratan,Tabanan,2026-12-03,5,pelayanan petugas ramah sangat puas berkunjung kesini,positif
-323,Pantai Kuta,Badung,2026-02-13,3,ada pungli dari juru parkir,negatif
-324,Pura Besakih,Karangasem,2026-07-22,4,suasananya nyaman dan sejuk dan tempatnya indah dan bersih,positif
-325,Danau Beratan,Tabanan,2026-11-29,4,suasananya nyaman dan sejuk,positif
-326,Danau Beratan,Tabanan,2026-04-27,5,suasananya nyaman dan sejuk fotonya cantik cantik,positif
-327,Pura Besakih,Karangasem,2026-09-15,5,"tempatnya indah dan bersih, pengelolaannya rapi",positif
-328,Pantai Sanur,Denpasar,2026-10-16,3,buka dari jam 8 pagi sampai sore tapi datang bareng keluarga hari minggu,netral
-329,Danau Beratan,Tabanan,2026-07-10,1,parkirnya mahal dan penuh,negatif
-330,Pantai Kuta,Badung,2026-08-07,2,jalan menuju lokasi rusak dan macet,negatif
-331,Pantai Sanur,Denpasar,2026-06-24,4,sangat puas berkunjung kesini dan pemandangannya bagus bgt,positif
-332,Ubud Monkey Forest,Gianyar,2026-09-08,5,recommended banget buat keluarga,positif
-333,Tanah Lot,Tabanan,2026-01-18,3,kami datang sekitar jam 4 sore tapi tiket masuk dibayar di loket,netral
-334,Pantai Kuta,Badung,2026-02-28,4,fotonya cantik cantik,positif
-335,Tanah Lot,Tabanan,2026-03-18,2,kecewa tempatnya kotor tapi harga tiket mahal tidak sebanding,negatif
-336,Pura Besakih,Karangasem,2026-09-07,2,"sunset nya keren, parkirnya mahal dan penuh, gak nyaman terlalu ramai",negatif
-337,Pantai Kuta,Badung,2026-07-04,5,pengelolaannya rapi dan suasananya nyaman dan sejuk,positif
-338,Danau Beratan,Tabanan,2026-07-04,4,"fotonya cantik cantik, recommended banget buat keluarga",positif
-339,Ubud Monkey Forest,Gianyar,2026-06-20,3,"buka dari jam 8 pagi sampai sore, tiket masuk dibayar di loket",netral
-340,Danau Beratan,Tabanan,2026-05-20,2,banyak sampah berserakan tapi toilet kotor dan bau,negatif
-341,Danau Beratan,Tabanan,2026-01-18,5,tempatnya indah dan bersih suasananya nyaman dan sejuk,positif
-342,Ubud Monkey Forest,Gianyar,2026-02-06,4,pengelolaannya rapi tapi recommended banget buat keluarga,positif
-343,Danau Beratan,Tabanan,2026-06-22,5,recommended banget buat keluarga dan fotonya cantik cantik,positif
-344,Pantai Kuta,Badung,2026-04-16,4,fotonya cantik cantik,positif
-345,Pura Besakih,Karangasem,2026-03-28,5,tempatnya indah dan bersih tapi pelayanan petugas ramah,positif
-346,Ubud Monkey Forest,Gianyar,2026-02-07,5,tempatnya indah dan bersih,positif
-347,Danau Beratan,Tabanan,2026-08-28,2,kecewa tempatnya kotor dan toilet kotor dan bau,negatif
-348,Ubud Monkey Forest,Gianyar,2026-03-26,5,suasananya nyaman dan sejuk dan sangat puas berkunjung kesini,positif
-349,Tanah Lot,Tabanan,2026-09-14,3,buka dari jam 8 pagi sampai sore dan kami datang sekitar jam 4 sore,netral
-350,Pantai Sanur,Denpasar,2026-02-10,1,ada pungli dari juru parkir,negatif
-351,Tanah Lot,Tabanan,2026-11-24,1,"parkirnya mahal dan penuh, jalan menuju lokasi rusak dan macet tapi pemandangannya bagus bgt",negatif
-352,Pantai Kuta,Badung,2026-02-14,1,kecewa tempatnya kotor tapi fotonya cantik cantik tapi akses sempit dan jauh,negatif
-353,Tanah Lot,Tabanan,2026-03-22,3,kami datang sekitar jam 4 sore dan buka dari jam 8 pagi sampai sore,netral
-354,Pantai Kuta,Badung,2026-07-05,3,lokasinya di dekat jalan utama tapi datang bareng keluarga hari minggu,netral
-355,Pantai Kuta,Badung,2026-01-17,5,sangat puas berkunjung kesini tapi fotonya cantik cantik,positif
-356,Danau Beratan,Tabanan,2026-05-10,5,pengelolaannya rapi,positif
-357,Pura Besakih,Karangasem,2026-11-18,2,kecewa tempatnya kotor,negatif
-358,Tanah Lot,Tabanan,2026-03-04,5,pengelolaannya rapi,positif
-359,Danau Beratan,Tabanan,2026-11-07,2,gak nyaman terlalu ramai harga tiket mahal tidak sebanding,negatif
-360,Ubud Monkey Forest,Gianyar,2026-09-13,4,recommended banget buat keluarga,positif
-361,Pura Besakih,Karangasem,2026-02-25,5,pemandangannya bagus bgt tapi tempatnya indah dan bersih,positif
-362,Tanah Lot,Tabanan,2026-07-12,3,parkirnya mahal dan penuh dan sangat puas berkunjung kesini,negatif
-363,Pantai Kuta,Badung,2026-11-26,3,banyak sampah berserakan dan pelayanan petugas ramah tapi akses sempit dan jauh,negatif
-364,Ubud Monkey Forest,Gianyar,2026-05-08,3,ada pungli dari juru parkir,negatif
-365,Danau Beratan,Tabanan,2026-04-18,4,recommended banget buat keluarga dan pemandangannya bagus bgt,positif
-366,Pura Besakih,Karangasem,2026-02-27,5,pemandangannya bagus bgt,positif
-367,Pantai Kuta,Badung,2026-02-19,4,fotonya cantik cantik,positif
-368,Pantai Sanur,Denpasar,2026-11-25,3,kami datang sekitar jam 4 sore datang bareng keluarga hari minggu,netral
-369,Danau Beratan,Tabanan,2026-01-20,1,gak nyaman terlalu ramai,negatif
-370,Danau Beratan,Tabanan,2026-01-25,4,"pengelolaannya rapi, tempatnya indah dan bersih",positif
-371,Pantai Kuta,Badung,2026-04-25,3,ada area parkir dan toilet kami datang sekitar jam 4 sore,netral
-372,Danau Beratan,Tabanan,2026-06-28,3,kami datang sekitar jam 4 sore tapi tiket masuk dibayar di loket,netral
-373,Pantai Sanur,Denpasar,2026-02-05,2,jalan menuju lokasi rusak dan macet,negatif
-374,Pura Besakih,Karangasem,2026-01-06,5,pemandangannya bagus bgt tapi fotonya cantik cantik,positif
-375,Pantai Sanur,Denpasar,2026-07-24,3,"datang bareng keluarga hari minggu, lokasinya di dekat jalan utama",netral
-376,Pantai Kuta,Badung,2026-03-15,3,jalan menuju lokasi rusak dan macet,negatif
-377,Ubud Monkey Forest,Gianyar,2026-05-04,5,tempatnya indah dan bersih,positif
-378,Tanah Lot,Tabanan,2026-07-27,4,pengelolaannya rapi tapi recommended banget buat keluarga,positif
-379,Pura Besakih,Karangasem,2026-11-28,4,pengelolaannya rapi dan recommended banget buat keluarga,positif
-380,Pantai Sanur,Denpasar,2026-02-02,5,pengelolaannya rapi sangat puas berkunjung kesini,positif
-381,Pantai Sanur,Denpasar,2026-11-10,5,"sangat puas berkunjung kesini, fotonya cantik cantik",positif
-382,Danau Beratan,Tabanan,2026-09-28,1,gak nyaman terlalu ramai dan jalan menuju lokasi rusak dan macet,negatif
-383,Pantai Sanur,Denpasar,2026-04-01,3,ada pungli dari juru parkir,negatif
-384,Pura Besakih,Karangasem,2026-07-12,2,ada pungli dari juru parkir,negatif
-385,Danau Beratan,Tabanan,2026-05-21,5,"fotonya cantik cantik, sangat puas berkunjung kesini",positif
-386,Pantai Sanur,Denpasar,2026-01-04,4,pelayanan petugas ramah dan recommended banget buat keluarga,positif
-387,Danau Beratan,Tabanan,2026-05-10,3,ada area parkir dan toilet buka dari jam 8 pagi sampai sore,netral
-388,Danau Beratan,Tabanan,2026-06-06,3,kami datang sekitar jam 4 sore tapi ada area parkir dan toilet,netral
-389,Ubud Monkey Forest,Gianyar,2026-09-26,3,datang bareng keluarga hari minggu dan kami datang sekitar jam 4 sore,netral
-390,Pantai Kuta,Badung,2026-01-23,2,kecewa tempatnya kotor tapi sangat puas berkunjung kesini tapi ada pungli dari juru parkir,negatif
-391,Pantai Kuta,Badung,2026-11-13,2,ada pungli dari juru parkir suasananya nyaman dan sejuk,negatif
-392,Tanah Lot,Tabanan,2026-09-27,5,"pemandangannya bagus bgt, fotonya cantik cantik",positif
-393,Pura Besakih,Karangasem,2026-08-31,5,tempatnya indah dan bersih,positif
-394,Pura Besakih,Karangasem,2026-04-29,4,sunset nya keren tapi suasananya nyaman dan sejuk,positif
-395,Danau Beratan,Tabanan,2026-03-02,3,tiket masuk dibayar di loket buka dari jam 8 pagi sampai sore,netral
-396,Tanah Lot,Tabanan,2026-01-29,3,"kami datang sekitar jam 4 sore, tiket masuk dibayar di loket",netral
-397,Tanah Lot,Tabanan,2026-10-26,5,sunset nya keren,positif
-398,Tanah Lot,Tabanan,2026-06-21,4,pengelolaannya rapi,positif
-399,Tanah Lot,Tabanan,2026-09-24,2,"toilet kotor dan bau, ada pungli dari juru parkir",negatif
-400,Danau Beratan,Tabanan,2026-06-07,5,suasananya nyaman dan sejuk tapi sunset nya keren,positif
-401,Ubud Monkey Forest,Gianyar,2026-10-02,3,"kami datang sekitar jam 4 sore, lokasinya di dekat jalan utama",netral
-402,Pantai Sanur,Denpasar,2026-04-13,5,pengelolaannya rapi pemandangannya bagus bgt,positif
-403,Danau Beratan,Tabanan,2026-01-19,2,"jalan menuju lokasi rusak dan macet, akses sempit dan jauh, suasananya nyaman dan sejuk",negatif
-404,Pantai Kuta,Badung,2026-08-11,4,pemandangannya bagus bgt tempatnya indah dan bersih,positif
-405,Danau Beratan,Tabanan,2026-09-13,4,sangat puas berkunjung kesini,positif
-406,Pantai Kuta,Badung,2026-04-16,3,ada area parkir dan toilet buka dari jam 8 pagi sampai sore,netral
-407,Pantai Kuta,Badung,2026-04-25,4,sangat puas berkunjung kesini dan fotonya cantik cantik,positif
-408,Tanah Lot,Tabanan,2026-03-23,4,sangat puas berkunjung kesini dan suasananya nyaman dan sejuk,positif
-409,Ubud Monkey Forest,Gianyar,2026-03-19,5,sunset nya keren tapi suasananya nyaman dan sejuk,positif
-410,Pura Besakih,Karangasem,2026-12-02,3,"buka dari jam 8 pagi sampai sore, ada area parkir dan toilet",netral
-411,Pantai Kuta,Badung,2026-07-25,5,pemandangannya bagus bgt,positif
-412,Ubud Monkey Forest,Gianyar,2026-05-29,1,ada pungli dari juru parkir parkirnya mahal dan penuh,negatif
-413,Pantai Kuta,Badung,2026-04-14,1,akses sempit dan jauh suasananya nyaman dan sejuk,negatif
-414,Danau Beratan,Tabanan,2026-04-10,4,sangat puas berkunjung kesini,positif
-415,Tanah Lot,Tabanan,2026-09-04,3,ada pungli dari juru parkir,negatif
-416,Pantai Kuta,Badung,2026-10-14,1,"toilet kotor dan bau, gak nyaman terlalu ramai",negatif
-417,Tanah Lot,Tabanan,2026-07-31,1,kecewa tempatnya kotor,negatif
-418,Ubud Monkey Forest,Gianyar,2026-07-04,2,toilet kotor dan bau dan fotonya cantik cantik,negatif
-419,Ubud Monkey Forest,Gianyar,2026-03-20,1,toilet kotor dan bau tapi suasananya nyaman dan sejuk tapi banyak sampah berserakan,negatif
-420,Pantai Kuta,Badung,2026-03-07,2,gak nyaman terlalu ramai,negatif
+1,Tanah Lot,Tabanan,2026-04-26,5,Tempat yang sangat ikonik dan menakjubkan! Pemandangan laut dan kuil di formasi batuan benar-benar memukau.,positif
+2,Pantai Kuta,Badung,2026-01-26,4,"Pantai paling terkenal di Bali 
+Pemandangan matahari terbenamnya indah 
+Area sekitarnya memiliki banyak toko dan tempat hiburan",positif
+3,Pantai Kuta,Badung,2026-09-21,3,"Pantai Kuta telah berubah dengan adanya pembangunan tembok laut. Pantai ini sekarang dipenuhi dengan kursi-kursi dan payung-payung serta orang-orang yang ingin menjual minuman, sarung, gelang, dan lain-lain.",netral
+4,Pura Besakih,Karangasem,2026-04-11,4,"Kemarin berkesempatan mengunjungi Pura Besakih. Walaupun cuaca saat itu gerimis dan berkabut, justru suasananya terasa semakin magis dan indah. Kabut yang menyelimuti pura, udara sejuk, dan suasana yang tenang membuat pengalaman ini terasa berbeda dari yang dibayangkan.",positif
+5,Danau Beratan,Tabanan,2026-08-26,5,"Danau Beratan Bali adalah salah satu destinasi wisata alam yang terkenal di kawasan Bedugul, Bali. Tempat ini memiliki pemandangan danau yang indah dengan udara sejuk dan suasana yang menenangkan. Salah satu daya tarik utamanya adalah Pura Ulun Danu Beratan yang terlihat cantik di tepi danau.",positif
+6,Tanah Lot,Tabanan,2026-10-12,1,"Harganya sangat mahal untuk apa adanya. Lebih mirip kebun binatang dan pasar loak daripada kuil. Seharusnya mereka mengatur cara hewan digunakan untuk menghasilkan keuntungan bagi beberapa orang. Kami melihat berbagai macam hewan: ular, iguana, luwak, kelelawar.",negatif
+7,Pantai Kuta,Badung,2026-08-19,3,"pantainya kotor, masa main surfing banyak sampah plastik :( sedih pdhl ombaknya bagus buat open tourist yg mau belajar",netral
+8,Pantai Kuta,Badung,2026-10-11,1,"Pantainya kotor, tidak terawat, dengan batu-batu besar yang menjorok keluar dan berbahaya.
+Penuh sesak dengan toko-toko, kafe, dan pedagang kaki lima yang mengganggu wisatawan, satu-satunya keindahan adalah pemandangan matahari terbenam yang damai bersama dengan pesawat yang lepas landas di latar belakang.",negatif
+9,Pantai Kuta,Badung,2026-10-08,5,"Salah satu pantai yg sering di kunjungi wisatawan, g pernah sepi pengunjung. Biasanya habis mantai trus cari makan sekitaran situ",positif
+10,Pantai Kuta,Badung,2026-01-05,2,"Pantai KUMUH, JOROK... cm mau wisatawan dateng doank.. pantainy luas tp gk di rawat. Sama aja bohong..
+Hr ini 22 maret 2026.. sangat ironis dgn kejayaan masa lalu.. klo bali jd SEPI SANGAT WAJARRRR... layak utk sepi.. biar berbenah. Contoh itu desa penglipuran, ramai sekali pengunjung ny.. mata nyaman utk memandang..",negatif
+11,Pantai Kuta,Badung,2026-05-12,1,"Saya tidak berlebihan jika mengatakan bahwa ini adalah salah satu pantai terkotor yang pernah saya kunjungi. Kualitas airnya sangat buruk, dan saya tidak merekomendasikannya untuk berenang. Namun, pantai ini mungkin masih cocok untuk berjalan-jalan atau menikmati pemandangan garis pantai.",negatif
+12,Pantai Kuta,Badung,2026-04-27,5,"Pantai Kuta selalu berhasil memukau! Pemandangan matahari terbenamnya benar-benar menakjubkan, dan kami beruntung mendapatkan cuaca yang sangat bagus.",positif
+13,Pantai Kuta,Badung,2026-08-16,5,"Pantai Kuta, Bali
+Pantai Kuta adalah salah satu destinasi pantai paling terkenal dan semarak di Bali, terletak di pantai barat daya pulau, hanya beberapa menit dari Bandara Internasional Ngurah Rai. Dikenal dengan hamparan pasir keemasan yang panjang dan ombak yang kuat, Kuta telah berkembang dari desa nelayan yang tenang menjadi pusat pariwisata yang ramai, menawarkan sesuatu untuk setiap jenis wisatawan.
+Pantai ini sangat populer di kalangan peselancar, pemula, dan pencari sinar matahari. Ombak yang lembut hingga sedang menjadikannya tempat yang ideal untuk pelajaran selancar, dan beberapa sekolah selancar berjejer di sepanjang pantai.",positif
+14,Pantai Kuta,Badung,2026-02-15,3,"Pantai yang sangat bagus—mungkin agak kotor di beberapa tempat, tetapi secara keseluruhan oke.",netral
+15,Tanah Lot,Tabanan,2026-12-05,5,"Sebuah kuil yang sangat layak dikunjungi, paling baik dilihat saat air surut. Ini memungkinkan Anda untuk mendekat ke bebatuan. Seluruh situs terawat dengan sangat baik.",positif
+16,Tanah Lot,Tabanan,2026-12-05,4,"Tiket masuk 30 ribu per orang untuk dewasa. Terdapat musala dan bayar wudhu 2 ribu, lahan parkir luas, banyak tenant jualan makanan halal dan nonhalal, jualan suvenir dan berbagai macam lainnya, ada jasa fotografer, dan setiap sore jam 18.15 ada hiburan tari Kecak dan tiketnya harga 100 ribu per orang.",netral
+17,Tanah Lot,Tabanan,2026-12-05,1,Kondisi toilet di area ini sangat buruk. Toiletnya jomplok dan tidak ada tisu toilet. Kamu harus membersihkan diri dengan tangan. Aku menahan diri dan pulang tanpa sempat melihat matahari terbenam.,negatif
+18,Tanah Lot,Tabanan,2026-05-15,5,"Terletak di dekat Seminyak di pantai barat Bali, Tanah Lot adalah pura laut yang menakjubkan dan terasa benar-benar magis. Selama kunjungan sore kami, air pasang mencegah kami mencapai pura itu sendiri, tetapi pemandangannya tetap spektakuler. Tebing-tebingnya dipenuhi dengan berbagai restoran dan bar, menjadikannya tempat yang ideal untuk menikmati makanan atau minuman sambil menikmati pemandangan laut. Ini adalah tujuan wisata populer, dan meskipun cukup ramai, suasananya sangat meriah. Kami mendengar pemandangan matahari terbenamnya legendaris, yang menjelaskan keramaian di malam hari. Meskipun kami melewatkan golden hour kali ini, saya pasti akan kembali untuk menyaksikan matahari terbenam dari sisi tebing!",positif
+19,Tanah Lot,Tabanan,2026-12-05,4,"Destinasi wisata yang wajib dikunjungi kalau lagi di Bali. Pemandangan oke banget. Ada karang di tepian pantai, ada gua tempat tinggalnya ular suci, dan ada pura juga di atas karang tinggi yang dibawahnya langsung laut. Penasaran? Langsung datang aja ke sana.",positif
+20,Tanah Lot,Tabanan,2026-06-15,5,"Sangat recommended, tanahnya berbentuk bebatuan keras unik, banyak pedagang di sekitar, harga terjangkau, bisa parkir mobil, sepeda motor, bus, dan lain-lain. Banyak toilet, view banyak, sangat bagus, nice. Banyak pura peribadatan, ada ular suci juga.",positif
+21,Tanah Lot,Tabanan,2026-12-05,1,"Penipuan. Tidak ada indikasi tentang pasang surut air laut, mereka tetap menyuruh Anda membayar tiket untuk apa tanpa mempertimbangkan apa pun. Jika laut tidak bisa diseberangi, pada dasarnya tidak ada yang bisa dilakukan selain melihat tebing dan berusaha menghindari penipuan di toko-toko di kuil. Selain itu, menurut umpan balik lainnya, kuil itu sendiri tidak terbuka untuk semua orang (menurut saya memang seharusnya begitu). Saya tidak akan kembali ke sana.",negatif
+22,Tanah Lot,Tabanan,2026-12-05,4,Tanah Lot Bali adalah destinasi wisata tingkat dunia yang keindahan alamnya selalu dikagumi oleh para wisatawan dari dalam maupun dari luar negeri. Sangat menakjubkan.,positif
+23,Tanah Lot,Tabanan,2026-11-21,5,"Menurut saya, Tanah Lot adalah salah satu tempat wisata yang sangat bagus dan menarik di Bali. Di sana kita bisa melihat pura yang berada di atas batu besar di tengah laut. Pemandangannya sangat indah, apalagi saat sore hari ketika matahari mulai terbenam. Banyak wisatawan datang untuk menikmati keindahan laut dan berfoto. Selain itu, kita juga bisa melihat budaya dan tradisi masyarakat Bali. Suasana di Tanah Lot menurut saya sangat cocok untuk berlibur bersama keluarga atau teman. Tempatnya memiliki pemandangan yang membuat pengunjung merasa kagum. Saya merasa Tanah Lot menjadi salah satu tempat wisata yang wajib dikunjungi jika pergi ke Bali karena keindahan alam dan keunikan puranya.",positif
+24,Tanah Lot,Tabanan,2026-12-05,4,"Pemandangan matahari terbenamnya benar-benar indah! Saya pergi ke sana bertepatan dengan waktu matahari terbenam. Ada banyak orang di pantai tepat di pintu masuk, tetapi jika Anda pergi ke kanan, Anda akan menemukan tempat yang sepi di mana Anda dapat menyaksikan matahari tenggelam ke laut.",positif
+25,Tanah Lot,Tabanan,2026-10-15,5,"Ini adalah kuil yang sangat indah. Dalam perjalanan dari tempat parkir ke pintu masuk kuil, Anda akan menemukan banyak toko yang menjual pakaian dan suvenir. Ada beberapa hal yang bisa dilihat di pintu masuk. Anda bisa berjalan ke kanan untuk mengagumi pemandangan; ada juga restoran yang indah di sana tempat Anda bisa bersantap sambil matahari terbenam. Daya tarik utama terletak di sisi seberang: kuil yang dibangun di atas formasi batuan di dalam air. Sangat layak untuk dikunjungi.",positif
+26,Tanah Lot,Tabanan,2026-10-15,1,"Hati-hati saat datang ke sini. Mereka memblokir semua transportasi Gojek dan Grab. Hanya taksi lokal yang mereka kenakan harga sangat tinggi. Mereka tidak memberi Anda pilihan lain. Sangat buruk. Saya memilih untuk berjalan lebih jauh sampai keluar dari zona untuk memesan Grab. Selain itu, tidak ada Grab bike atau Gojek bike di zona tersebut. Jaringan seluler di sana juga sangat lemah. Saya sarankan untuk menghindari pergi ke sana kecuali Anda memiliki pengemudi sendiri. Pengalaman buruk. Tidak heran bisnis-bisnis di sana kosong atau tidak ada yang datang untuk membeli.",negatif
+27,Tanah Lot,Tabanan,2026-12-05,1,"Pemandangannya bagus, tapi tidak lebih baik dari banyak tempat lain. Tidak ada tempat makan yang ingin kami kunjungi. Tiket masuk ke kuil dikenakan biaya meskipun air laut sedang pasang dan kita bisa sampai ke sana.",negatif
+28,Tanah Lot,Tabanan,2026-10-15,5,"Ini adalah salah satu tempat terindah yang pernah saya kunjungi. Suasananya luar biasa, dan sangat menyenangkan menyaksikan matahari terbenam di sore hari.",positif
+29,Tanah Lot,Tabanan,2026-12-05,3,"Satu dari sekian destinasi wisata di Bali yang baik untuk dikunjungi, ada pantai, toko cenderamata, kuliner, ...",positif
+30,Tanah Lot,Tabanan,2026-12-05,3,"Cuma bisa memandang keagungan Sang Pencipta dan umatnya yang begitu indah. Sentuhan tangan-tangan terampil menjadikan destinasi wisata alam yang eksotis, tak bisa berkata-kata. Guys, yuk vacation in Bali.",positif
+31,Tanah Lot,Tabanan,2026-12-05,3,Destinasi wisata pantai yang terletak di Pulau Bali.,netral
+32,Tanah Lot,Tabanan,2026-12-05,4,"Tempat yang tepat untuk menangkap momen indah di banyak lokasi karena luasnya tempat dan objek wisata yang banyak tersedia. Bisa kita ambil dari berbagai angle untuk mendapatkan hasil foto yang bagus. Ada fenomena aneh saat gelombang menerpa, terjadi bulatan-bulatan yang aneh, dan hasilnya kita bisa mendapatkan banyak foto yang indah.",positif
+33,Tanah Lot,Tabanan,2026-12-05,3,"Sayangnya, kami tidak sempat melihat langit yang diwarnai merah oleh matahari terbenam kali ini, tetapi tempat ini tetap indah. Jika Anda sudah jauh-jauh datang ke Bali, Anda wajib mengunjunginya.",positif
+34,Tanah Lot,Tabanan,2026-11-29,5,"Jauh lebih sepi dibandingkan saat terakhir kali saya ke sana. Toko-toko di desa sekitarnya sangat bagus - banyak variasi, mulai dari toko dan restoran kelas atas hingga toko-toko pinggir jalan khas Bali. Tempat ini sangat indah.",positif
+35,Tanah Lot,Tabanan,2026-04-15,1,"Pemandangan bagus tapi pelayanan pelanggan buruk. Hanya menerima uang tunai, tidak menerima kode QR, pembayaran online, atau kartu kredit. Kita hidup di generasi tanpa uang tunai, mohon tingkatkan layanan ini agar tidak hanya nyaman tetapi juga mengurangi korupsi. Selain itu, pengemudi Grab dan Gojek tidak diperbolehkan masuk untuk menjemput, karena mereka memaksa pengemudi untuk keluar dan meminta kami untuk berjalan kaki. Jika Anda percaya dan memberikan harga serta layanan yang wajar, maka sebagai pelanggan kami akan menggunakan layanan mobil Anda.",negatif
+36,Tanah Lot,Tabanan,2026-12-05,3,"Saya bisa turun ke dasar kuil saat air surut. Kelihatannya saya bisa naik sampai ke puncak setelah menjalani ritual penyucian, tetapi saya tidak melakukannya. Saya menunggu satu jam hingga matahari terbenam untuk melihatnya, dan saya pikir akan terlihat lebih indah lagi saat air pasang, karena bermandikan cahaya matahari terbenam.",netral
+37,Tanah Lot,Tabanan,2026-12-05,4,"Destinasi wisata yang melegenda setelah Pantai Kuta. Tempat sekarang sudah tertib dan bersih, pagar pengaman pun sudah terpasang rapi.",positif
+38,Tanah Lot,Tabanan,2026-12-05,3,"Anda bisa menikmati pemandangan kuil yang indah saat dibuka, jadi Anda bisa berdiri di atas bebatuan di depannya. Dari belakang, pemandangannya kurang bagus karena banyaknya pohon yang tumbuh di depannya. Kami tidak bisa masuk ke dalam, tapi kami ditipu. Mereka bilang kalau kita disucikan dengan air suci dan membayar 2.000 rupiah, kita bisa naik. Yah, kami tidak sampai jauh. Kami sudah menaiki 15 anak tangga, dan gerbangnya sudah tertutup. Jadi, itu bagus sekali.",negatif
+39,Tanah Lot,Tabanan,2025-12-05,1,"Waspadalah, pura di Tanah Lot tidak dapat diakses oleh wisatawan. Bahkan setelah “berdonasi” untuk ritual air tertentu, yang dapat Anda akses hanyalah beberapa anak tangga kecil menuju gerbang yang tertutup dan Anda akan mulai bertanya-tanya tentang apa sebenarnya ritual air itu. Kami kemudian diberitahu bahwa pura tersebut hanya terbuka untuk orang Bali untuk berdoa. Jika mereka memberi tahu kami sebelumnya atau memasang papan pengumuman sederhana yang menyatakan hal ini, saya akan melewatkan ritual air dan donasi yang terasa lebih seperti jebakan turis. Lebih baik berjalan-jalan di sekitar pantai yang cukup indah.",negatif
+40,Tanah Lot,Tabanan,2026-11-14,3,"Pemandangannya menakjubkan, tetapi dibandingkan dengan tempat lain di pantai, tidak begitu istimewa. Kuilnya tertutup untuk pengunjung. Setelah pemberkatan, Anda diperbolehkan berjalan ke gerbang yang bertuliskan “Masuk hanya untuk beribadah”. Sebenarnya tidak ada yang bisa dilihat...",netral
+41,Tanah Lot,Tabanan,2026-12-05,1,"Kuil dan garis pantainya menakjubkan. TETAPI tempat ini benar-benar penipuan. Mereka mengenakan biaya masuk ke seluruh area (75 ribu), lalu mengenakan biaya 100 ribu untuk mendekati kuil, kemudian meminta Anda untuk memberikan sumbangan dan berpartisipasi dalam ritual air untuk memasuki tangga menuju kuil, lalu jalan ditutup 20 meter jauhnya dan Anda tidak dapat mengakses kuil itu sendiri.",negatif
+42,Tanah Lot,Tabanan,2026-12-05,3,"Tempat ini sangat ramai wisatawan dan wajib dikunjungi. Luasnya cukup untuk berjalan-jalan. Di sini juga ada pertunjukan tari Kecak. Di tempat ini terdapat ular-ular suci yang diyakini telah melindungi kuil sejak lama, dan Anda harus memberikan donasi untuk melihat ular-ular tersebut serta merasakan air suci di bawah tebing hanya saat air surut. Jika air pasang, Anda tidak diperbolehkan masuk karena ombaknya sangat besar dan berbahaya. Kuil ini ditutup untuk umum.",netral
+43,Tanah Lot,Tabanan,2026-12-05,4,"Salah satu destinasi wisata favorit di Bali, memadukan pantai, pura dan budaya. Ombak yang berkejaran, view sunset, atraksi ular dan ritual.",positif
+44,Tanah Lot,Tabanan,2026-10-15,5,Tanah Lot tempat wisata paling asik di Bali dan wajib dikunjungi. Kalau bisa diperbanyak warung kopi buat driver-driver yang nunggu penumpang.,positif
+45,Tanah Lot,Tabanan,2026-11-14,5,"Tempat yang bagus untuk menyaksikan matahari terbenam dan menikmati minuman serta makanan di puncak, dengan banyak restoran yang menawarkan pemandangan indah sambil minum atau makan.",positif
+46,Tanah Lot,Tabanan,2026-10-15,1,"Saya akan memberi nilai 4-5, tetapi penipuan di dekat tempat wisata utama (kuil) merusak pengalaman tersebut. Ada dua tangga menuju kuil dan Anda harus berdonasi (donasi seharusnya opsional, tetapi jika Anda ingin naik ke atas, Anda harus “berdonasi”). Setelah mencuci muka dan mendapatkan bunga di telinga serta beras di dahi, Anda kemudian dapat melanjutkan ke tangga. Tanpa Anda sadari, Anda hanya bisa sampai ke gerbang dan di sisanya tertutup (terlarang, hanya untuk berdoa). Bagian lucunya adalah ada “petugas keamanan” yang menunggu di luar tangga dan tidak mengizinkan orang masuk sampai mereka ditandai, sehingga Anda berpikir Anda akan memasuki sesuatu, padahal yang Anda dapatkan hanyalah beberapa anak tangga untuk dinaiki. Bodoh dan konyol.",negatif
+47,Tanah Lot,Tabanan,2026-12-05,1,"Mereka benar-benar penipu. Mereka memaksa Anda membayar biaya masuk pura untuk menonton pertunjukan Tari Kecak, bahkan jika Anda tidak pergi atau tidak ingin melihat pura tersebut. Tidak ada informasi lain yang menyebutkan hal itu. Jadi, singkatnya, biayanya akan mencapai 175.000 rupee, bukan 100.000 seperti yang mereka nyatakan di situs web mereka. Lebih baik menonton pertunjukan di Ubud. Biaya masuk pura gratis, dan pertunjukan tari dikenakan biaya terpisah dan lebih murah.",negatif
+48,Tanah Lot,Tabanan,2026-07-15,5,"Luar biasa, salah satu tempat yang harus dikunjungi ketika ke Bali, menikmati sunset, membeli souvenir, menyaksikan tari kecak, dan banyak spot-spot bagus untuk foto.",positif
+49,Tanah Lot,Tabanan,2026-12-05,3,"Tempat ini terlalu dibesar-besarkan. Anda bisa melewatkan tempat ini dan mengunjungi Pura Uluwatu serta menonton Tari Kecak. Mungkin satu-satunya alasan untuk mengunjungi tempat ini adalah untuk berbelanja dan menikmati matahari terbenam. Selain itu, jika Anda seorang turis, tidak ada yang menarik di sini. Tetapi jika Anda berada di Bali untuk perjalanan panjang, Anda dapat mengunjungi tempat ini karena ini adalah tempat wisata.",negatif
+50,Tanah Lot,Tabanan,2026-12-05,4,"Salah satu destinasi wisata terkenal di Bali dan menjadi ikon Bali adalah Tanah Lot, di mana terdapat pura yang sering disebut Pura Tanah Lot atau Tanah Lot Temple. Tanah Lot Temple ini terletak di Tabanan Bali. Tempat ini merupakan salah satu tempat terbaik menikmati indahnya sunset.",positif
+51,Tanah Lot,Tabanan,2026-12-05,3,Aku tidak bisa melihat matahari terbenam!,negatif
+52,Tanah Lot,Tabanan,2026-06-15,5,"Surganya tempat estetik! Momen paling magical tuh pas nonton Tari Kecak dengan background deburan ombak dan sunset, cuma 100K tapi pengalaman yang didapat luar biasa. Cantik banget sampai terdiam dan gak bisa berkata-kata.",positif
+53,Tanah Lot,Tabanan,2026-12-05,4,"Kuil yang indah dari luar, berdiri tinggi di atas tanjung. Kami berada di sana sekitar pukul 1 siang, tetapi tidak bisa masuk karena air pasang. Mungkin lebih baik datang setelah pukul 5 sore. Biaya masuk 60.000 per orang. Ada banyak kios pasar di seluruh area, tempat parkir banyak, semuanya tertata dengan baik.",positif
+54,Tanah Lot,Tabanan,2026-12-05,1,"Ini penipuan. Anda harus mempertimbangkan pasang surut air. Jika air pasang, kuil berada di pulau kecil yang tidak dapat diakses. Jika air surut, Anda bisa mendekat, tetapi tidak bisa masuk ke dalam. Mereka melakukan “ritual” sebagai imbalan atas sumbangan, tetapi mereka tidak akan mengizinkan Anda naik ke kuil. Anda tidak bisa melihatnya dari pantai. Di seberang pantai, ada restoran dengan teras yang dari sana Anda bisa melihat sebagian kuil.",negatif
+55,Tanah Lot,Tabanan,2026-11-28,5,"Jika Anda benar-benar ingin menikmati pura di Bali tanpa gangguan monyet, inilah tempat yang tepat untuk dikunjungi dan menginap, terutama saat matahari terbenam, suasananya sangat magis.",positif
+56,Tanah Lot,Tabanan,2026-06-15,1,"Para penjaga di pintu masuk kuil sangat mengganggu. Mereka menolak masuk ke kuil tanpa alasan yang sah. Mereka mengatakan kepada kami bahwa kami tidak mengenakan sarung, padahal Anda dapat dengan jelas melihat orang-orang tanpa sarung di dalam kuil. Salah satu penjaga khususnya terus berteriak, “Saya tidak akan mengizinkan Anda. Anda TIDAK DIIZINKAN!” kepada kami. Pengalaman yang sangat mengecewakan. Sebagai referensi, lihat foto-fotonya. Jika departemen pariwisata tidak memperhatikan hal ini, akan banyak penjaga seperti ini yang muncul.",negatif
+57,Tanah Lot,Tabanan,2026-12-05,4,"Tanah Lot ini merupakan destinasi wisata di daerah Pulau Bali. Tanah Lot ini merupakan wisata pantai yang terdapat pulau kecil di tengahnya. Itu merupakan pura yang biasa dipakai untuk sembahyang bagi umat Hindu di Bali. Pantainya sangat indah, dikelilingi oleh karang yang indah. Ombaknya juga lumayan besar, sehingga kadang pantainya harus ditutup agar pengunjung tidak mandi di pantai.",positif
+58,Tanah Lot,Tabanan,2026-12-05,2,"Tempat ini telah berubah drastis sejak kunjungan pertama saya pada tahun 2007. Pantainya sudah hilang, jalan setapak sempit menuju batu di seberangnya dengan pemandangan kuil yang menakjubkan telah diubah menjadi jalan setapak untuk berjalan-jalan, sehingga tempat ini kehilangan pesonanya, sebagian karena keramaian dan komersialisasi. Sungguh disayangkan.",negatif
+59,Tanah Lot,Tabanan,2026-09-15,5,"Indah untuk dikunjungi saat matahari terbenam. Perjalanan menuju ke sana sangat sepadan. Selain pasar, kuil, matahari terbenam, perairan, dan pemandangan, Anda dapat dengan mudah menghabiskan beberapa jam di sini. Kami beruntung dapat menyeberang ke area kuil tanpa air pasang. Saat kami kembali, air pasang naik dan menjadi berisiko untuk menyeberang kembali.",positif
+60,Tanah Lot,Tabanan,2026-12-05,4,"Destinasi wisata yang wajib dikunjungi jika datang ke Bali, lebih cocok datang di sore hari sampai matahari terbenam. Siang hari udara sering terasa panas. Di musim liburan Juli-Agustus tempat ini sering penuh sesak oleh wisatawan.",positif
+61,Tanah Lot,Tabanan,2026-11-21,5,"ga beli tiket krn aku kesini jalan kaki, sunset viewnya bagus bgt",positif
+62,Tanah Lot,Tabanan,2026-12-05,2,"Tanah Lot Bali daerah wisata yang aman dan nyaman, pantainya yang indah apalagi untuk melihat sunset-nya. Ada pertunjukan tari Kecak apinya pada Minggu malam dengan biaya Rp50 ribu per orang. Untuk wisata belanja juga lebih murah dari tempat shopping yang ada. Selamat berwisata.",positif
+63,Tanah Lot,Tabanan,2026-09-15,4,Warisan budaya dan tempat ibadah umat Hindu yang merupakan salah satu pura dari 9 pura yang menyeimbangkan Pulau Bali.,netral
+64,Tanah Lot,Tabanan,2026-06-15,4,"Tempat yang bagus untuk dikunjungi. Ada banyak restoran dengan pemandangan matahari terbenam di dalam area tersebut. Anda bisa beristirahat di sana dan minum-minum. Satu-satunya masalah adalah jika Anda berkunjung ke sana menggunakan Grab, saat Anda menghubungi Grab kembali, Anda tidak dapat melakukannya. Karena ada layanan taksi yang tersedia di sana, dan pengemudi Grab tidak dapat datang menjemput Anda di tempat wisata tersebut.",positif
+65,Pantai Kuta,Badung,2026-09-12,5,"Ini mah destinasi terkenal di  kuta, sèlain tiap hari ke sini  olahraga lari pagi atau sore ,sekalian menikmati desiran ombak ,best lah pokoknya ,parkir murah lagi 2000 ae",positif
+66,Pantai Kuta,Badung,2026-06-05,3,pantainya padahal bagus lo cmn emg beberapa jalanan rusak dikarenakan abras,netral
+67,Pantai Kuta,Badung,2026-02-05,1,"Pantai terburuk yang pernah saya kunjungi!!! Banyak sekali sampah di pantai dan di dalam air. Pantainya sangat ramai, dan setiap beberapa menit ada saja orang yang mencoba menjual sesuatu kepada Anda. Jika Anda berjalan di sepanjang jalan, ada tumpukan sampah dan orang-orang yang mengganggu Anda.",negatif
+68,Pantai Kuta,Badung,2026-01-23,1,"Saya sebagai warga bali sangat mensesalkan dengan kinerja pemerintah yang tidak becus menangani masalah sampah, sudah duan minggu hingga sekarang pada tanggal 25 Desember 2025 dan bertepatan dengan perayaan natal dan pemerintah belum juga ada gerakan, apakah kalian tidak peduli dengan sektor pariwisata? Sepanjang pantai Kuta dan pantai lain di kabupaten badung full dengan sampah belum lagi didaerah perkotaan, sungguh sangat memalukan untuk sebuah provinsi yang mengandalkan pariwisata.",negatif
+69,Pantai Kuta,Badung,2026-04-25,3,"Saya belum banyak menjelajahi daerah ini, tetapi dari apa yang saya lihat sejauh ini, pantainya penuh dengan sampah. Namun, pemandangan matahari terbenamnya sangat indah.",netral
+70,Pantai Kuta,Badung,2026-11-23,4,"suasanya enak,sunsetny dapet,tempatny juga enak banyak jajan'an dan depan'an sama circle",positif
+71,Pantai Kuta,Badung,2026-10-12,5,"Pantai dengan pasir putih & bersih.
+Cocok sore2 ke sini, melihat orang2 berselancar, menghabiskan waktu liburan bersama keluarga",positif
+72,Pantai Kuta,Badung,2026-02-25,4,Salah satu pantai dengan pemandangan yang indah di pulau Bali. Sangat ramai dan sunset nya bagus. Bisa berselancar juga di sini karena ombak nya cukup besar. Bisa juga berenang di tepi pantai.,positif
+73,Pantai Kuta,Badung,2026-03-28,3,"pantainya kotor, masa main surfing banyak sampah plastik :( sedih padahal ombaknya bagus buat buka turis yang mau belajar berselancar",netral
+74,Pantai Kuta,Badung,2026-11-14,5,"Pantai Kuta yang ada di Bali ini tempatnya bagus bangettt dan cocok buat dikunjungi saat liburan. Pantainya juga bersih, pemandangannya indah, dan suasananya juga sejuk karena angin pantainya bikin nyaman. Di sini kita bisa jalan jalan di pinggir pantai, duduk santai sambil menikmati pemandangan laut, atau foto-foto karena banyak spot yang bagus.",positif
+75,Pantai Kuta,Badung,2026-08-18,5,"Pantai nya bersih,kalau pagi banyak yg berenang & jogging,siang banyak yg berenang & berjemur bule2,sore banyak yg berenang & liat pemandangan sunset.",positif
+76,Pantai Kuta,Badung,2026-04-07,5,Pantai yang paling terkenal di Bali. Pasirnya luas dan cocok banget buat jalan-jalan santai sambil menikmati pemandangan laut. Sunset di sini juga cantik. Banyak tempat makan dan toko di sekitar pantai jadi cukup lengkap buat wisata.,positif
+77,Pantai Kuta,Badung,2026-11-02,5,"Tahun 2023 aku kesini, pantainya indah banget, bersih dan orang”nya ramah",positif
+78,Pantai Kuta,Badung,2026-11-06,5,Rekomen buat bengong healing minuman terdebest thaitea dipinggir sana lupa nama tempat nyaaa,positif
+79,Pantai Kuta,Badung,2026-01-08,5,Menikmati sunset di Kuta Beach jangan sampai terlewat. Pantainya bersih dan suasananya nyaman. Pedagang pedagang minuman disana pun ramah ramah dan memberikan harga yang sangat wajar sekali. Sangat rekomen jika ingin menikmati suasana sunset disekitaran Legian dan Kuta,positif
+80,Pantai Kuta,Badung,2026-12-01,5,"Pantai Kuta merupakan salah satu destinasi wisata yang memiliki daya tarik tersendiri di Bali. Keindahan garis pantainya, hamparan pasir yang luas, serta suasana laut yang khas menjadikan tempat ini selalu menarik untuk dikunjungi. Salah satu hal yang membuat Pantai Kuta begitu istimewa adalah pemandangan matahari terbenamnya yang sangat indah.",positif
+81,Pantai Kuta,Badung,2026-06-30,5,"Pantai yang sangat baik dan bagus, pemadangan indah dan lokasi sangat luas untuk bersantai dan juga menikmati pemandanga laut lepas ditepi pantai, ada angin yang bertiup sangat kencang disini. Duduk dipantai ini enak sekali ada penjual minuman juga, sangat ramai menjelang sore hari. apa lagi menjelang matahari terbenam.",positif
+82,Pantai Kuta,Badung,2026-01-10,5,"Salah satu pantai cantik yang terkenal di Bali. Pantai Kuta Bali memang sangat memukau dengan hamparan pasir putihnya yang luas. Ombak di sana sangat cocok untuk para peselancar dari berbagai kalangan, baik pemula maupun yang sudah mahir. Pemandangan matahari terbenam di sore hari juga menjadi daya tarik utama bagi para pengunjung.",positif
+83,Pantai Kuta,Badung,2026-01-17,5,"Pantai Kuta adalah salah satu pantai paling ikonik di Bali dan tetap menjadi destinasi favorit banyak wisatawan. Saya berkunjung ke sini tahun lalu, dan sampai sekarang masih terkesan dengan suasananya yang hidup dan menyenangkan. Garis pantainya luas dengan hamparan pasir keemasan yang lembut, cocok untuk berjalan santai ataupun sekadar duduk menikmati angin laut.",positif
+84,Pantai Kuta,Badung,2026-10-26,5,"Sungguh pantai yang indah, dengan lanskap pasir putih cokelat, terumbu karang yang indah ditengah lautan, dan saat sore hari, suasanan sore yang indah sekali, matahari tenggelam perlahan lahan, seperti memberikan selamat tinggal, ombak yang melambai lambai ingin kita berenang bersamanya. Jika kalian danatng ke Bali, ingan jangan lupa mampir ke Pantai Kuta",positif
+85,Pantai Kuta,Badung,2026-01-14,5,"Pantai ikonik di Bali yang wajib dikunjungi! Pasirnya putih, ombaknya cocok buat surfing, dan sunset-nya indah banget",positif
+86,Pantai Kuta,Badung,2026-06-28,1,Pantai yg sudah komersil.. Pasir nya udh terkikis air laut ud ga bagus kaya dlu,negatif
+87,Pantai Kuta,Badung,2026-05-16,2,Jujur pantainya tidak terlalu bersih karena ada sedikit sampah kayunya,negatif
+88,Pantai Kuta,Badung,2026-10-25,5,"Ini mah destinasi terkenal di kuta, sèlain tiap hari ke sini olahraga lari pagi atau sore ,sekalian menikmati desiran ombak ,best lah pokoknya",positif
+89,Pantai Kuta,Badung,2026-02-18,5,Pantai ini menjadi salah satu destinasi wajib ketika datang ke bali selain masuknya gratis pantainya juga ramai pengunjung dan posisinya persis bersebelahan dengan jalan raya dan juga hotel² maupun resto. Toilet juga ada namun harus berjalan sedikit jauh karena hanya ada di beberapa titik saja,positif
+90,Pantai Kuta,Badung,2026-02-02,5,Pantai yang wajib dikunjungi saat berlibur ke Pulau Bali. Biaya masuknya gratis. Pesisir pantainya sangat panjang dan lebar. Ombaknya cocok buat belajar selancar.,positif
+91,Pantai Kuta,Badung,2026-01-21,3,"Salah satu pantai yang wajib dikunjungi saat di Bali, bisa melihat orang main surfing dan skateboard baik dari orang lokal maupun bule mancanegara, tapi sayangnya banyak sampah berserakan yang mengganggu pemandangan dan kebersihan:V",netral
+92,Pantai Kuta,Badung,2026-06-17,2,Perlu sedikit penataan dan pembersihan,negatif
+93,Pantai Kuta,Badung,2026-01-27,1,"Pantai jelek, sampah banyak. Dan warga lokal dan pemerintah setempat cuman mendewakan turis asing",negatif
+94,Pantai Kuta,Badung,2026-04-24,3,Pemandangan sorenya bagus cuman pantai nya banyak sampahnya sekarang . Kecewa,netral
+95,Pantai Kuta,Badung,2026-02-21,3,Kami datang ber4 ingin melihat sunset 🌇. Belum 100% berhasil. Menit² akhir terhalang awan. Matahari tenggelam di awan tapi secara keseluruhan lumayan bersih. Terlalu ramai yg jualan lumpia ada ibu yg agak sedikit maksa walau sdh dibilang 'bu...sy sdh beli'...eh ngeyel ga enak sambil ngeloyor 😀. Degan dingin nya muantap.,netral
+96,Pantai Kuta,Badung,2026-05-17,3,"Pantainya bersih karena tiap hari ada tim yang bersihin, pasirnya hitam. Tp krn emang kebanyakan wisatawan manca, jadi banyak menjual minuman. Akses mudah tp sering banget macet saking ramenya",netral
+97,Pantai Kuta,Badung,2026-05-07,3,Pantai Kuta ga seperti dulu lagi. Lagi banyak kendaraan alat berat dan dari jalan ke pantai sekarang seperti ada batas tembok untuk jalan ke pantai dan bermain air. Tapi untuk melihat orang-orang latihan surfing best view sih,netral
+98,Pantai Kuta,Badung,2026-01-22,3,"Pantai Kuta sudah tidak seindah dulu, sampahnya sangat banyak. Semoga pemerintah serius membersihkan sampah di pantai ini, dan pengunjung lain juga jangan sampai buang sampah sembarangan. Soalnya view sunset di sini harusnya bagus banget.",netral
+99,Pantai Kuta,Badung,2026-03-27,3,"- Pantainya cukup bersih dari sampah, sayangnya banyak anjing beserta poopnya. - Sedang ada tempat yang direkonstruksi juga jadi agak mengganggu.",netral
+100,Pantai Kuta,Badung,2026-03-28,2,"Pantainya lumayan kotor, mungkin karna gratis jd dana buat pengelolaan sampah tidak ada.. ada beberapa tempat sampah, tp pengunjung lebih senang buang sampah sembarangan",negatif
+101,Pantai Kuta,Badung,2026-07-13,3,"Pantai sangat indah. Keberadaan ribuan kursi plastik membuat pemandangan menjadi kumuh, tidak ramah lingkungan, dan kotor. Penyeragaaman bentuk dan bahan untuk pedagang sangat memberikan solusi. Harga minuman botol plastik sekali pakai 20ribu ke atas. Sangat disayangkan di kawasan pantai yang rawan kotor sampah plastik, para pedagang seharusnya tidak di ijinkan menjual minuman dengan botol plastik sekali pakai. Sangat tidak ramah lingkungan. Seharusnya memakai gelas kaca, kayu atau bambu dan diminum ditempat.",netral
+102,Pantai Kuta,Badung,2026-07-03,3,salah satu pantai yg cocok buat duduk santai. Tapi kalau pakai kursi berbayar yaaa. Banyak penjual dan anjing berkeliaran di pantai. best view pas lagi sunset wow,netral
+103,Pantai Kuta,Badung,2026-02-06,2,"Menurut aku Kuta skrg udah ga secantik dulu , skrg udah kotor juga.",negatif
+104,Pantai Kuta,Badung,2026-06-21,1,ini fasilitas umum atau bukan? cuci kaki di sin8 disuruh bayar 2000. emang ga banyak tapi yg jaga ga ada atittude nya. baru gerak bentar udah dituduh kabur. sampe bule aja kaget disuruh bayar buat cuci kaki doang. sebelumnya saya juga mau ke toilet ada tulisan rusak ternyata ga rusak tapi harus bayar 5000 dulu ke ibu2 tadi,negatif
+105,Pantai Kuta,Badung,2026-06-17,3,"pertama ke bali nyoba ke pantai kuta, sekarang di pinggiran pantainya agak banyak sampah tapi not bad lah banyak jajanan dan masuknya free okelah buat liat sunset",netral
+106,Pantai Kuta,Badung,2026-01-13,2,"Kurang damai berada di sini, terlalu banyak penjual oleh-oleh dan jasa pijat yang mendatangi. Jadi sangat tidak bisa menikmati pantai sekadar santai sambil minum young coconut.",negatif
+107,Pantai Kuta,Badung,2026-02-13,2,"Angin barat membuat pantai jd sangat kotor, karena sampah berserakan dimana-mana..
+Kalau ada pilihan waktu, sebaiknya jangan ke pantai kuta",negatif
+108,Pantai Kuta,Badung,2026-08-12,1,"Pantai kuta ga sebagus dulu, skrng makin kotor banyak sampah di pinggir pantainya",negatif
+109,Pantai Kuta,Badung,2026-01-01,1,"Sudah gak wort it lagi disinggahi. Semuanya terlalu mahal, fasilitas minim. Bahkan untuk basuh badan sehabis main pantai air tidak mengalir. Seharusnya pemda setempat lebih sering membina para pedagangnya Hati-hati kalau ramai sekali ada copet, amankan barang berharga.",negatif
+110,Pantai Kuta,Badung,2026-08-14,2,"Toilet tersedia tapi tidak bisa di gunakan karena tidak ada air, toilet di tutup semua",negatif
+111,Pantai Kuta,Badung,2026-02-13,2,Sayangnya datang pas musim penghujan jadi gadapat sunset Agak kotor pantainya,negatif
+112,Pantai Kuta,Badung,2026-01-17,2,Sayang sekali sampah terlalu banyak. Sepanjang saya jalan saya berusaha ambil sampahnya. Maaf itu saja yang bisa saya lakukan. Mohon pengunjung lain mari bersama jaga kebersihan dimana pun kalian berkunjung.,negatif
+113,Pantai Kuta,Badung,2026-01-06,2,Pantai kuta sangat rame tp sayang penuh dengan sampah entah di laut maupun di daratan dan para pedagang menembak harga yg sangat tdk masuk akal. Contoh nya saja masa kita hanya pesan kelapa muda dan air mineral dikasih harga 70 rbu. Terus prasarana toilet di pantai kuta sangat kotor dan bau dan pengunjung tdk di izinkan buat mandi atau bilas di toilet & pengunjung boleh bilas itu di luar toilet atau di luar kamar mandi Yg lebih mengerikan masa harga toilet Dengan kamar bilas itu hitungannya sendiri2. Jd apa bila kita menggunakan toilet dan kamar bilas itu pengunjung wajib membayar double,negatif
+114,Pantai Kuta,Badung,2026-01-11,2,Pengalaman gk terlupakan sih d sini Kecewa sma pedagang yg ngejar²..sampek ngancam trus ngejar²..barangnya d kasih aj dynya pergi gitu aj..mana harga gk masuk akalll..🤦‍♀️pengalaman bgt.,negatif
+115,Pantai Kuta,Badung,2026-06-15,2,Terlalu ramai dan agak kotor dibandingkan dg legian.,negatif
+116,Pantai Kuta,Badung,2026-02-09,2,"Ramai sekali, jalanan macet utamanya ketika menjelang sunset serta malam hari. Susah cari parkir",negatif
+117,Pantai Kuta,Badung,2026-12-07,2,"pantai nya kurang bersih banyak sapah berserakan, akses parkiran nya juga susah tidah direkomendasi kan untuk dikunjungi wisatawan",negatif
+118,Pantai Kuta,Badung,2026-05-12,2,"kuta skrg jd kotor banyak sampah, sangat disayangkan pdhl dulu sangat bersih akhirnya keturutan makan lumpiang, makanan khas bali disini hehe",negatif
+119,Pantai Kuta,Badung,2026-05-27,2,"Tolong disidak untuk pengusaha"" yang menawarkan kursi buat duduk itu kalau ada orang mau duduk dipasir deket kursinya gak usah diusir bukan MILIK PRIBADI!!! Ini tempat umum punya negara gak ada hak ngusir orang, kecuali orang itu duduk di sofa atau kursi tanpa permisi dan bayar selagi duduk di pasir mau deket kursi pun terserah dia kalau gak mau ada orang duduk disamping tempat usahanya kasih plang atau sekalian garis polisi sekalian biar orang gak pada datang!!!!",negatif
+120,Pantai Kuta,Badung,2026-01-15,2,"pantainya skrg kotor, terlalu banyak ibu2 yang nawarin pijet, kepang dll. bener2 duduk di pantai kuta hampir tiap 3menit ada yang datang nawarin ini itu, kadang juga ada yg agak maksa nawarinnya pdhl udh ditolak dgn sopan :(",negatif
+121,Pantai Kuta,Badung,2026-01-19,2,Banyak sampah berserakan di sekitar pantai. Juga banyak orang-orang disekitar sana yg mengganggu pengunjung.,negatif
+122,Pantai Kuta,Badung,2026-04-26,1,Sayang sekali pantai iconic di bali tapi gak lihat ada satupun tempat sampah. Alhasil pada buang sampah sembarangan. Tolong donk di provide tempat sampah agar kita bisa menjaga keindahan tourism ini,negatif
+123,Pantai Kuta,Badung,2026-01-25,2,"antai Kuta membosankan. Cenderung kumuh & kotor. Tolong lah kebersihannya dijaga & jgn byk anjing, jd ga nyaman",negatif
+124,Pantai Kuta,Badung,2026-01-20,1,"pedagang sekitar sekitar ngetok harga banget, kelapa muda aja sampe 40 ribu,, hati2 yg ditawarin tempat duduk gratiss iye tempat duduk nya gratis tapi kudu beli minuman mereka yang harga nya ga masak akal, kelapa muda 40 ribu mending nongkrong di beach club sekalian, aqua 600 ml aja di jual 15 ribu ngalah2in harga bandara",negatif
+125,Pantai Kuta,Badung,2026-02-22,2,Sampahnya banyak banget...,negatif
+126,Pantai Kuta,Badung,2026-04-06,2,"Depan Beachwalk sampai Mamaka luar biasa kotor... Sampah dimana-mana, tidak ada sejengkal tanah pun yang tidak ada sampahnya, dimana perhatian dari pemerintah setempat? Sungguh sangat disayangkan",negatif
+127,Pantai Kuta,Badung,2026-01-13,2,Jorok banyak sampah sampah dan lagi pembuatan trotoar untuk pejalan kaki. Dulu pantai Kuta bersih indah airnya bersih. Sekarang airnya keruh banyak sekali sampah2 dan ranting2 jika patahan kayu. Untuk main dipantai yang dekat kita di seminyak lebih bersih atau pettitenget,negatif
+128,Pantai Kuta,Badung,2026-02-24,2,Pantai Kuta sekarang lebih sering Kotor penuh sampah kurang nyaman untuk berenang,negatif
+129,Pantai Kuta,Badung,2026-02-25,1,"Ekspetasi kami sebelum tiba dipantai kuta berbeda jauh dengan aktual. Kami kira pantainya bersih dan nyaman buat bermain dengan anak. Tetapi aslinya, lokasi kotor banyak sampah plastik dan kayu. Pasir pantai pun terlihat gelap hitam kotor ditepi pantai. Orang orang pribumi yang menyewakan tempat berteduh dan berdagang, kurang ramah kepada wisatawan lokal. Seperti lebih mengutamakan wisatawan asing/wna. Kamar bilas perlu dibenahi karna kami yang berasal dari luar pulau (jawa) merasa risih dengan kondisi ruang bilas nya.",negatif
+130,Pantai Kuta,Badung,2026-04-11,1,Tolong pemerintah daerah di atur untuk para pedagang dan penyedia fasilitas di area pantai jangan seperti preman dengan kedok berdagang tapi memeras wisatawan lokal ataupun internasional dengan harga yang sangat mahal,negatif
+131,Pantai Kuta,Badung,2026-03-25,1,"Biasanya pantai disini bersih... Gak tau kenapa , kali ini kotorrrr banget, sampah plastik berserakan .... Sayang bangettt",negatif
+132,Pantai Kuta,Badung,2026-03-03,2,"Sedih banget.....banyak tumpukan sampah dan pas jalan di area pasir, lumayan ketemu spot kotoran anjing😔😔. Membayangkan kuta yang dulu …",negatif
+133,Tanah Lot,Tabanan,2026-11-15,5,"Pura Tanah Lot di Bali adalah tempat suci pesisir yang ikonik dan menakjubkan, yang sesuai dengan reputasi legendarisnya. Terletak dramatis di atas formasi batuan lepas pantai yang terjal yang dipahat oleh ombak laut yang tak henti-hentinya, pura ini menawarkan suasana yang benar-benar magis dan spiritual. Mengunjungi tempat ini pada sore hari akan memberi Anda salah satu pemandangan matahari terbenam paling menakjubkan di dunia, saat cahaya keemasan menerangi deburan ombak dan siluet kuno pura. Di luar pemandangan yang menakjubkan, kompleks di sekitarnya terawat dengan baik, menampilkan jalan setapak di puncak tebing yang indah, pasar seni lokal yang ramai, dan pertunjukan budaya. Baik itu kunjungan pertama Anda ke Bali atau kunjungan kembali, Tanah Lot memberikan perpaduan yang tak terlupakan antara keindahan alam, kekayaan warisan Bali, dan pesona pesisir yang tenang.",positif
+134,Tanah Lot,Tabanan,2026-08-08,5,Sebuah pura yang wajib dikunjungi bagi siapa pun yang datang ke Bali. Terkadang pura ini terendam laut karena pasang surut. Pemandangannya sangat indah.,positif
+135,Tanah Lot,Tabanan,2026-09-10,4,"Mengunjungi Tanah Lot saat matahari terbenam adalah pengalaman yang benar-benar magis. Pemandangannya menakjubkan, dan seluruh tempat terasa sangat damai dan tenang. Tempat ini dengan indah menampilkan kekayaan warisan agama dan budaya Bali. Menyaksikan matahari terbenam di atas pura membawa rasa kedamaian batin yang mendalam dan pemulihan mental yang sempurna. Ini adalah tempat yang wajib dikunjungi bagi siapa pun yang ingin terhubung dengan sisi spiritual Bali.",positif
+136,Tanah Lot,Tabanan,2026-11-02,1,"Tempat yang sama sekali tidak menarik bagi turis Rusia. Kami tiba saat air surut untuk sampai ke sana. Sekelompok orang menunggu di kaki kuil. Anda membasuh diri dengan air, mereka menempelkan beras di dahi Anda dan bunga di belakang telinga Anda. Dan Anda memberikan sumbangan untuk itu. Anda menaiki beberapa anak tangga dan selesai, kuilnya tutup 🤷 Anda bahkan tidak bisa masuk ke halaman dalam. Kami tidak meminta untuk diizinkan masuk ke dalam kuil itu sendiri",negatif
+137,Tanah Lot,Tabanan,2026-07-27,3,"Tempat yang sangat istimewa bagi wisatawan, satu-satunya masalah adalah saat air pasang, pemandangan hanya bisa dilihat dari kejauhan",netral
+138,Tanah Lot,Tabanan,2026-01-12,3,"Kami menikmati pemandangan pintu surga untuk berfoto, toko-toko pakaian lokal dengan harga yang sangat murah. Kami membeli beberapa potong pakaian seharga 20-60 ribu. Tetapi kami sangat tidak menyukai kenyataan bahwa mereka tidak mengizinkan kami masuk ke banyak kuil. Kami menemukan beberapa anak kucing yang tampak tersesat dan kelaparan.",netral
+139,Tanah Lot,Tabanan,2026-01-23,4,"Tanah Lot adalah Tanah Lot, tempat yang sangat unik untuk dikunjungi. Saya datang sekitar pukul 17.30 untuk menyaksikan matahari terbenam. Tempatnya ramai, tetapi tempat ini benar-benar bagus dan tenang.",positif
+140,Tanah Lot,Tabanan,2026-01-26,5,"Salah satu destinasi wisata Bali yang wajib dikunjungi adalah Pura Tanah Lot Bali. Tanah Lot jika diterjemahkan ke bahasa Indonesia artinya daratan di tengah laut. Terumbu karang besar ini berada di tengah laut dan saat air pasang, batu karang tersebut terlihat terpisah dari daratan. Daya tarik utama Pura Tanah Lot adalah pemandangan matahari terbenam yang indah, dengan siluet Pura Tanah Lot, dijamin luar biasa! Merupakan pengalaman yang cukup berkesan untuk dapat berkunjung ke sini untuk menikmati keindahan alam yang beragam bersama teman-teman, cukup untuk memanjakan mata, bersantai, dan menikmati matahari terbenam yang indah.",positif
+141,Tanah Lot,Tabanan,2026-01-23,2,"Maksudku, jangan berharap seperti yang kulakukan - benar-benar melihat kuil dari dekat 😒 Seluruh area itu penuh sesak dengan toko-toko lokal yang menjual barang-barang murahan yang sama seperti yang bisa kamu beli di mana saja di pulau ini. Bayar untuk melihat ular ajaib di dalam gua, menyeberang ke kuil untuk diberkati dan dimintai uang lol. Bayar untuk menggunakan toilet dan bayar 60.000 untuk masuk ke area tersebut, hanya tunai.",negatif
+142,Tanah Lot,Tabanan,2026-01-24,5,"Tempat yang bagus di tepi laut, di pagi hari air pasang, saya sarankan untuk datang pada siang atau sore hari.",positif
+143,Tanah Lot,Tabanan,2026-03-24,3,"Bagus, tetapi agak mengecewakan karena keramaian wisata di sekitarnya dan kurangnya perhatian untuk mencegah sampah (plastik) masuk ke alam",netral
+144,Tanah Lot,Tabanan,2026-01-22,5,Ini adalah tempat yang wajib dikunjungi oleh setiap orang yang datang ke Bali; saya sangat terkesan dengan pemandangannya.,positif
+145,Tanah Lot,Tabanan,2026-03-27,5,Tempat yang indah; kami berkunjung di sore hari dan menyaksikan matahari terbenam. Sangat disarankan untuk pergi pada waktu ini karena air laut sedang surut dan Anda dapat mencapai kuil serta melakukan upacara penyucian di kaki tebing.,positif
+146,Tanah Lot,Tabanan,2026-03-18,1,"Benar-benar penipuan!! Anda membayar biaya masuk, dan kemudian Anda harus membayar ekstra untuk semua hal lain yang Anda lakukan. Sungguh menyedihkan apa yang telah terjadi pada Bali dan budayanya. Sekarang semua orang hanya memikirkan uang. Ketika saya berada di sini 10 tahun yang lalu, pulau-pulau ini masih memiliki jiwa, tetapi sekarang hanya jebakan turis dan tidak ada hubungannya dengan pulau dewata yang asli! Tanah Lot adalah contoh sempurna dari hal ini. Dulu hanya ada kuil; sekarang seluruh kompleks telah dibangun di sekitarnya, dengan toko-toko, restoran, dll., semuanya hanya bertujuan untuk membuat turis membayar.",negatif
+147,Tanah Lot,Tabanan,2026-03-14,1,"Benar-benar jebakan turis. Mereka meminta 60.000 IR per orang di muka. Selain itu, ada banyak restoran dan toko suvenir yang buruk bahkan sebelum Anda sampai ke kuil. Jika Anda ingin mengunjungi kuil, kuil tersebut dapat diakses saat air surut. Ide yang bagus, tetapi pelaksanaannya kurang baik. Anda bahkan tidak diizinkan masuk ke halaman pura",negatif
+148,Tanah Lot,Tabanan,2026-02-23,3,"Periksa kondisi pasang surut sebelum datang. Jika air surut, pemandangannya jauh kurang menarik. Area ini sangat ramai wisatawan dan dikunci oleh gerbang yang mengharuskan Anda membayar untuk masuk.",netral
+149,Tanah Lot,Tabanan,2026-05-22,5,"Tempatnya sangat indah, sejuk, dan menyenangkan. Anda tidak akan menyesal mengunjungi tempat ini.",positif
+150,Tanah Lot,Tabanan,2026-05-27,1,"Pura terburuk di Bali, dan harganya juga sangat mahal. Lebih mirip pasar loak daripada Pura. Saya sama sekali TIDAK merekomendasikannya.",negatif
+151,Tanah Lot,Tabanan,2026-06-19,5,Saya selalu menikmati menyaksikan matahari terbenam yang menakjubkan. Benar-benar indah.,positif
+152,Tanah Lot,Tabanan,2026-02-22,5,"Tempat ini layak dikunjungi (11/10) dalam daftar tempat wisata dan aktivitas di Bali. Saat kami mengunjungi pura ini, kami tiba paling pagi, waktu terbaik untuk datang sebelum turis lain datang karena Anda bisa menikmati pemandangan tanpa gangguan dan kesempatan berfoto tanpa batas. Anda juga bisa mengakses pura Tanah Lot dari dekat saat air surut dan memberikan donasi kecil untuk melihat ular suci. Tempat yang menakjubkan, pasti akan saya kunjungi lagi!",positif
+153,Ubud Monkey Forest,Gianyar,2026-02-26,5,"Tempatnya bagus dan terawat untuk penangkaran monyet yang ada di sana.
+Kalau teman-teman mau mencoba kegiatan monkey feeding, datang di hari rabu atau minggu ya.
+Area ini juga dilengkapi penjelasan singkat dan map real time di BaliApp yang cukup membantu apabila ada informasi mengenai pertunjukan di open stage.",positif
+154,Ubud Monkey Forest,Gianyar,2026-01-27,5,"pertama kali kesini untuk jalan jalan pagi, tempat nya sudah tertata rapi untuk area parkir juga mudah dijangkau, dan suasana di kawasana ini masih bersih dan asri cocok buat healing sekedar jalan santai, toiletnya juga bersih dan tidak bau.",positif
+155,Ubud Monkey Forest,Gianyar,2026-06-18,5,"Buat yang suka monyet tanpa isi galak dan bisa diajak selpian, datanglah kesini, tp mengingat banyaknya peminat selpi dgn monyet, usahakan datang diawal2, krn counter tiket se
+lpinya buka tutup",positif
+156,Ubud Monkey Forest,Gianyar,2026-01-19,5,"Salah satu destinasi wisata di Ubud yang menarik untuk dikunjungi. Dikelilingi hutan yang sejuk, monyet disini tidak liar dan ada pawang-pawang yang sigap. Ada aktivitas foto bersama monyet dan feeding, menonton tarian khas bali di hari tertentu, di dalam juga ada beberapa pura.",positif
+157,Ubud Monkey Forest,Gianyar,2026-01-26,5,"Sangat seru berkeliling hutan homogen yg di huni ratusan monkey, kera2 sdh kenal dengan manusia, tapi ingat no plastik bag and bottled drink, pasti di curi monkey. Tiket masuk penduduk lokal dan pemegang kitas 80k 1pax ... wisatawan dlm/luar 100k",positif
+158,Ubud Monkey Forest,Gianyar,2026-04-14,5,"salah 1 tempat wisata di Ubud yang bagus, taman kumpulan kera ada pertunjukan barong khas Bali jg di wakti tertentu. Banyak wisatawan asing juga.",positif
+159,Ubud Monkey Forest,Gianyar,2026-02-17,5,"Tempatnya sudah tertata rapi,tinggal siapin tiket sama waktu,,suasananya asri dengan banyaknya pohon pohon patung pura beserta para monkey yg menyatu dengan tempat ini,nice trip",positif
+160,Ubud Monkey Forest,Gianyar,2026-01-25,5,Tempat yg wajib dikunjungi klo lagi di Ubud. Cocok buat yg mau hiling dari hiruk-pikuknya Ubud. Entrance ticket untuk adult domestik non KTP Bali 60k. Monyet²nya gk teralu bar² (lebih bar² monyet Uluwatu 🙏). Tempatnya adem + rindang jd dateng siang jga gk masalah. Banyak patung² yg unik. Tempat parkir luas.,positif
+161,Ubud Monkey Forest,Gianyar,2026-02-16,5,"Monkey Forest salah satu tujuan wisata bila jalan2 ke Ubud. Bisa dicapai dgn berkendara mobil dan area parkir luas. Namun bila malas nyupir sendiri, bisa gunakan Bis Trans Metro Dewata, rute K4B yaitu GOR Ngurah Rai (Denpasar) - Monkey Forest (Ubud), pembayaran di dalam bis dgn E-money dsb hanya rp 4400 rp / orang. Atau bisa juga gunakan QRis.
+Tiket masuk utk wisatawan domestik rp 80rb/orang.
+Suasana di dalam seperti Kebun Raya atau hutan kecil dgn monyet2 berkeliaran, menyenangkan, jalan2 di hutan, tapi pengunjung ramai di hari Sabtu siang itu.
+Tas ransel sebaiknya tertutup dan jangan ada benda atau boneka kecil di gantungan retsleting tas/ransel, ini menarik perhatian monyet.",positif
+162,Ubud Monkey Forest,Gianyar,2026-01-21,5,"hutan yang banyak dengan monyet. Besar, luas dan ada petugasnya di setiap area. Monyet nya gk nakal dan liar seperti di Uluwatu. Banyak makanannya di monkey forest ini, setiap area",positif
+163,Ubud Monkey Forest,Gianyar,2026-01-15,3,"Lumayan oke untuk experience melihat monyet Bali di hutan area Ubud. Tapi kurang worth it kalau dibandingkan dgn experiencenya.
+Tiket masuk dewasa (diatas 12 tahun) lokal 60rb, turis mancanegara tentu saja lebih tinggi.
+60k lokal untuk Tiket masuk saja, tidak dapat selain itu.
+Didalam ada pura kalau gk salah ingat.
+Tapi sayang sekali beberapa area Under construction (jadi gak bisa explore semua). Kayaknya harus diperhatikan lagi untuk perawatan tempat ini.
+Rame banget, lumayan monyetnya.
+Hati2 jangan bawa makanan/jajanan yang menggoda monyet.
+Monyetnya agak agresif sih.
+Bisa berfoto dengan monyet dan juga foto di area pohon2 besar.",netral
+164,Ubud Monkey Forest,Gianyar,2026-04-20,5,"Tempatnya asri,banyak pohon berdiameter 1 meter lebih, tempatnya bersih, waktu masuk di feb 25, tiket masuk untuk lokal 80 RB per orang.klo turis luar 100 RB per orang. Tidak boleh kasih maem monyet, dan bisa request foto selfie Ama monyet.(lucu)",positif
+165,Ubud Monkey Forest,Gianyar,2026-04-10,5,"- Tempat wisata ini terlihat terawat dan sangat asri. Banyak pohon besar hampir disemua sudut.
+- Terdapat kolam ikan dan toilet didekat tempat pembelian tiket.
+- Hampir setiap sudut bisa menjadi spot foto.
+- Monyet disini terlihat sehat. Mereka sering diberi makan setiap beberapa menit. (Ubi, jagung, pisang, dan rambutan)
+- Monyet disini juga tidak terlalu nakal. Jarang yang mengambil barang pengunjung.
+- Terdapat cukup banyak pawang monyet yang akan mengurus jika barang kita diambil monyet dan memberi makan monyet. Pawang tersebar dibeberapa titik.
+- Pawang menggunakan seragam sehingga terlihat profesional.
+- Bisa foto dengan monyet (bayar ke pawang yang ada disitu)
+- Satpam yang jaga didepan pintu masuk siaga membawa ketapel. Sehingga monyet yang keluar dari gerbang akan diketapel untuk kembali ke tempat wisata.",positif
+166,Ubud Monkey Forest,Gianyar,2026-06-10,3,"Semoga  pelayanan terhadap turis lokal dibenahi ya. ..
+Harga berbeda bukan berarti pelayanan berbeda bukan?
+Pengalaman yang ditawarkan cukup menarik. Melihat puluhan monyet yang hidup liar dan bebas. Atmosfer yg diberikan juga nyaman.
+Minusnya hanya 1. Perbedaan terhadap turis domestik dan asing sagat terasa.
+Semoga lebih baik kedepannya",netral
+167,Ubud Monkey Forest,Gianyar,2026-01-14,5,"Tempat bersih
+Monyet terawat. Gemuk2. Diberi makan dgn baik oleh petugasnya.
+Ikuti arahan yg ada jd mrk jg tdk akan ganggu kalian.
+Tempatnya besarrrr sekali. Cape juga kalau utk
+Org tua. Akses wheelchair/stroller sedikit. Kalau mau menjelajah ga bs bawa roda. Krn byk tangga.
+Tp worth it ke tmp ini. Bs lihat monyet dr dekat.",positif
+168,Ubud Monkey Forest,Gianyar,2026-02-20,3,"Suasananya hutannya cukup bersih, nyaman dan sejuk. Sayangnya tidak bisa bebas menikmati suasana karena ada beberapa monyet yang cukup agresif terhadap pengunjung dan cukup mengganggu ketenangan.",netral
+169,Ubud Monkey Forest,Gianyar,2026-01-25,3,Asik sih tempatnya tapi tiketnya nyebelin ngebeda bedain ktp warga lokal sama turis lokal. Bukan masalahin nominal tapi caranya aja rada nyebelin. Daerah wisata luar bali ga ada tuh antara ktp bali sama ktp luar bali kalo mau bedain harga cukup wni sama wna aja gausah pake acara lokal sama turis lokal,netral
+170,Ubud Monkey Forest,Gianyar,2026-02-22,5,"wow tempatnya luas banget, toiletnya bersih.
+pas tiba di loket eh ternyata turun hujan. setelah reda kita masuk, mendadak dr belakang kami muncul monyet banyak banget, spot foto utama disini yg menurut saya menarik ya dijembatan yg memiliki pohon besar dengan riak air terjun kecil, sayang pas lagi dateng padet pengunjung sehingga susah mau berfoto ria.
+tempat ini c sulit dijangkau dan dijelajahi y jika untuk disable.
+masukan saja, jika ditambahkan spot2 foto dan ada kantin mungkin akan lebih menyenangkan.",positif
+171,Ubud Monkey Forest,Gianyar,2026-01-23,5,"Tempatnya luas sekali, bersih, banyak penjaga atau pawang monyet di setiap titik lokasi. Diberikan map dan petunjuk pada saat membeli tiket masuk.
+Tidak perlu khawatir pada monyet - monyet dan jangan membuat gerakan tiba - tiba, dan juga jangan membawa kantong kresek karena akan menarik perhatian monyet.
+Tempatnya sejuk banyak pohon, dan juga banyak nyamuk, karena di tengah hutan.
+Jika beruntung juga bisa melihat rusa liar.",positif
+172,Ubud Monkey Forest,Gianyar,2026-01-19,5,"bagus banget. monyetnya juga ga agresif, lucu2, bisa selfie bareng monyet (bayar tambahan). pawangnya banyak. dan ga nyangka bisa nonton pertunjukan tari padahal ga tau bakal ada. tari2an setiap sabtu jam 11.",positif
+173,Ubud Monkey Forest,Gianyar,2026-05-21,5,"Bagi pecinta hewan, tempat wisata satu ini wajib dikunjungi. Disini kita bisa melihat monyet-monyet di alam bebas. Patuhi peraturannya antara lain tidak menyentuh dan menatap mata monyet, perhatikan barang bawaan. Bila ingin foto bisa dibantu dengan petugas disana, mereka yang akan ‘memanggil’ para monyet untuk mendekat. Untuk tiket masuknya 60k per Nov 2021, parkir sepeda motor 2rb. Selain berinteraksi dengan monyet, kita bisa melihat keindahan 3 pura, ada sungai juga yang membuat suasanya jadi fresh dan tenang. Disana juga rindang dan asri sekali. Nyaman untuk melakukan perjalanan mengelilingi rute wisatanya.",positif
+174,Ubud Monkey Forest,Gianyar,2026-05-02,5,"Monkey forest bali adalah tempat wisata edukasi religi. Dimana didalam lokasi wisata ada hutan atau kawasan hijau, pura dan kawanan hewan monyet. Dengan fasilitas toilet dan arena bermain anak disediakan. Dengan lahan parkir yang luas.",positif
+175,Ubud Monkey Forest,Gianyar,2026-07-25,5,"Monkey forest bali adalah wisata edukasi, di lokasi wisata terdapat hutan, pura dan kawanan monyet. Fasilitas yang tersedia parkir, toilet dll, untuk areal wisata sangat luas.",positif
+176,Ubud Monkey Forest,Gianyar,2026-05-26,5,"Ubud konon berasal dari kata obat. Yang saya rasakan saat masuk daerah ubud memang berbeda. Cukup gampang menemukan lokasi ini, kami pun hanya mengandalkan google maps. Saat saya kecil saya punya peliharaan monyet seperti ini. Walaupun tergolong tidak berbahaya namun tetap waspada ya harap jaga jarak dengan bbrp monyet juga jangan jauh2 dari bli-bli petugas, mereka sigap dan cekatan ketika pengunjung mulai gusar.",positif
+177,Ubud Monkey Forest,Gianyar,2026-02-17,5,Tempatnya sejuk dan banyak patung patung yang bagus. Ada juga pura di dalam area ini. Banyak monyet di berbagai area dan bisa foto foto. Bisa juga sebagai sarana berolah raga ringan yaitu berjalan kaki.,positif
+178,Ubud Monkey Forest,Gianyar,2026-05-05,3,"Tempat wisata yg cukup menghibur untuk keluarga dan anak2. Melihat monyet bebas berinteraksi tanpa takut membahayakan kita. Ada beberapa spot yg sudah ditutup.
+Suasana terasa alami, serasa ada di hutan, kebersihan tetap terjaga hanya saja informasi ttg monkey forest yg masih kurang.",netral
+179,Ubud Monkey Forest,Gianyar,2026-08-12,3,"Aku senang di sini tapi juga kesal karna pintu masuk dan pintu keluar 1 pintu sehingga aku yang sudah lelah jauh berjalan harus kembali lagi ke arah pintu masuk padahalkan di ujung jalan yang sudah jauh kami kelilingi ada pintu keluar tapi di tutup aksesnya..
+Inilah yg membuat ratingnya hanya 3 dari 5 ya..
+Kenyamanan pengunjung yang sudah jauh naik turun tangga harusnya di perhatikan..
+Inilah pengalamanku..",netral
+180,Ubud Monkey Forest,Gianyar,2026-03-20,5,"Bagi anda yang suka menikmati alam hutan dan melihat lucunya monyet liar disinilah tempatnya, jika anda beruntung anda dapat selfie bareng dengan monyet monyet di sana. Kebanyakan monyet liar yang ada disini tidak usil dan agresif seperti tempat lain, namun meski demikian kita tetap harus waspada dan tenang jika para monyet menghampiri dan melompat ke arah kita.",positif
+181,Ubud Monkey Forest,Gianyar,2026-01-09,5,"Bagusss tempatnya, yg suka jalan2, wajib kesini. Area luas buangetttt. Asri, sejuk, monyetnya ramah² kalau disini",positif
+182,Ubud Monkey Forest,Gianyar,2026-03-23,5,"Indah sekali hutannya! Monyetnya ada yg serem, ada yg lucu. Jgn pakai tas yg terbuka, perhiasan, makanan dll kalau tidak dilompatin sm monkey",positif
+183,Ubud Monkey Forest,Gianyar,2026-04-04,5,"Melihat monyet di habitatnya secara langsung sangat menarik, tetapi sepertinya monyetnya kehilangan kemampuan mencari makanan sendiri dikarenakan sudah diberi makan oleh penjaga kawasan hutan.",positif
+184,Ubud Monkey Forest,Gianyar,2026-04-28,5,"Tempat'nya bagus,, menarik,, keren,, sejuk dan lumayan luas dan juga ada beberapa Pura didalam'nya,,",positif
+185,Ubud Monkey Forest,Gianyar,2026-08-24,3,Tempatnya luas dan sangat terawat. Pawang monyet juga tersebar di beberapa titik jadi tetap merasa aman ketika jalan-jalan dengan monyet di sekitar. Kalo yang sukanya liat banyak binatang mungkin agak bosan ya,netral
+186,Ubud Monkey Forest,Gianyar,2026-09-09,5,"salah satu icon wisata di Bali yang wajib di kunjungi oleh wisatawan lokal maupun wisatawan mancanegara
+hati hati untuk barang yang kita bawa, selalu perhatikan keamanan diri kita
+jangan asal memberi makan monyetnya
+overall tempatnya sangat terawat dan bagus
+salam dari Bengkulu",positif
+187,Ubud Monkey Forest,Gianyar,2026-08-19,5,"Kalau ke Ubud pasti main kesini,walaupun sudah sering berkunjung tetap suka melihat tingkah lucu monyetnya,petugas sangat banyak dan siap membantu,harga tiket masuk murah.
+Sebelum masuk silahkan baca petunjuk yang ada didepan pintu masuk.",positif
+188,Ubud Monkey Forest,Gianyar,2026-03-15,3,"Gak terlalu luas tempatnya. Tapi adem banget, monyetnya juga gak agresif. Di dalem juga ada beberapa temple. Harga tiket masuknya 80k untuk domestik.
+
+Oiya banyak nyamuk juga, yaa namanya juga forest ya... Siapin autan!",netral
+189,Ubud Monkey Forest,Gianyar,2026-01-22,5,"Tempat yang bagus untuk menikmati alam, butuh banyak kunjungan, terutama pada masa pandemi karena uang tiket di pergunakan utk merawat monyet dan habitatnya.",positif
+190,Ubud Monkey Forest,Gianyar,2026-04-23,3,"Alamnya masih bagus banget. Segerrrr
+Tapiiii ya gitu monyet-monyettttnya rusuh banget sama barang bawaan pengunjung. Harga masuk kesini juga beda antara wisatawan lokal dan wisatawan asing. Wisatawan lokal lebih murah tarifnya.",netral
+191,Ubud Monkey Forest,Gianyar,2026-05-23,4,"Tempatnya luas, kita bisa berkeliling sambil mempelajari hal baru karena terdapat juga pura, lukisan, dan hal menarik tentang monkeynya sendiri.",positif
+192,Ubud Monkey Forest,Gianyar,2026-01-21,1,"Sangat di sayangkan security seharusnya ngasi tau yang baik,,
+Security Terlalu kasar tidak bisa memberi tahu dengan baik, bukan dengan nada keras / membentak tolong oknum security nya di sabar”in lagi,, yen kene gen solah ne liu kel pindah nake ngabe tamu🙏🏻 ampure hanya keluh kesah gen ,, yen ngidang orain beneh” pak de misi kenyat ,, awak patuh jeleme Bali 🙏🏻",negatif
+193,Ubud Monkey Forest,Gianyar,2026-03-28,1,Bagi para driver  gojek atau grab jangan mau jika di kasi tau sama staff  depan gate untuk tidak ambil kercis parkir .karna itu permainan adik saya baru pertama kali jadi grab di kasi tau agar tidak ambil kercis parkir dan pada saat kluar malah di minta kercis  parkir tersebut .dan adik saya harus bayar denda 50k denda karna tidak ada kercis padhal tidak di kasi kercis,negatif
+194,Ubud Monkey Forest,Gianyar,2026-01-10,1,"Dengan tiket masuk yg tinggi, seharusnya lebih byk petugas yg mengawasi tamu, supaya tdk terjadi hal2 yg tidak diinginkan.",negatif
+195,Ubud Monkey Forest,Gianyar,2026-07-22,2,"Sekarang staff di dalam tidak cukup untuk.mengawasi para monyet dan tamu, kemaren ada  barang tamu yang di rampas monyet...saya harus naik cari petugas ...tapi sudah twrlambat.... semoga kedepannya diperbanyak staff nya ..tiket lumayan.mahal...jadi service juga harus premium.",negatif
+196,Ubud Monkey Forest,Gianyar,2026-01-18,2,"Tiket price 60k for weekdays.
+Kirain tempatnya luas, ternyata tidak terlalu luas.
+Penjaganya ga kerja, cuma ngobrol, ngumpet di pojokan. Padahal banyak monyet yang ganggu pengunjung.",negatif
+197,Ubud Monkey Forest,Gianyar,2026-06-02,1,"Bagian tiketasuk nya curang.masa Bru masuk pas keluar minta 7000.sedgkn jam pertama kan 5000..dn sy lngsung marah dn akhirnya stfnya minta
+Maaf.mhong kordinator nya tertipkn stafnya yg nakal.",negatif
+198,Ubud Monkey Forest,Gianyar,2026-02-25,2,Monyetnya banyak tapi bosan di dalam. Cm jalan nyari monyet doank ga ada hiburan lain. Tiket masuk 50rb dewasa dan 40rb anak.,negatif
+199,Ubud Monkey Forest,Gianyar,2026-04-15,2,"Tiket mahal untuk WNI no indentitas bali. 60k untuk lihat itu kebun monyet mahal,,tapi karena anak saya mau banget minta masuk, akhirnya saya masuk.",negatif
+200,Ubud Monkey Forest,Gianyar,2026-03-17,3,"Tempatnya tertata bagus, luas dan selalu rame. Klo bisa khusus pengantar tamu parkirnya gratis atau flat (minimal 2 jam) Rp. 5000. Krn siang hari juga kepanasan gak kayak dulu parkir dlm gedung. Dan jg  tiket masuk sdh lumayan harganya apalagi weekend.",positif
+201,Ubud Monkey Forest,Gianyar,2026-09-16,2,"Untuk sekedar liat dan foto dengan monyet, terlalu mahal untuk biaya masuknya. Dewasa 60rb, anak 40rb. Parkir jam-jaman. Ga wort it lah",negatif
+202,Ubud Monkey Forest,Gianyar,2026-03-22,3,"Bagus monyet""nya tidak jahil untuk masuk dosmetik dewasa 60rb, anak"" 40rb . Cuma saya heran sudah ada bagian tiket 50.000 untuk foto dengan monyet yang dikasih gelang untuk mengantri. Tapi para guidenya mencari untung sendiri-sendiri tanpa melalui jalur resmi",netral
+203,Ubud Monkey Forest,Gianyar,2026-11-01,1,"Untuk semua monkey forest yang ada di Bali sebenernya bagus alami banget gitu tapi sayang kenapa dirusak dengan adanya para pedagang yang menawarkan jual makanan buat ngasih monyet monyet itu saya pribadi sangat menyayangkan seharusnya pengunjung tidak sama sekali dibolehkan memberi makanan kepada monyet kecuali petugas, akibatnya si monyet jadi berani raba raba kantong pengunjung asking for food karna terbiasa kan",negatif
+204,Ubud Monkey Forest,Gianyar,2026-10-11,3,"Plus (+) : Tempatnya asik dan menarik untuk dikunjungi ketika berwisata di bali.
+
+Minus (-) : Ada satu penjaga mesin tiket masuk motor/parkiran motor bersikap SANGAT TIDAK RAMAH terhadap pengunjung (semoga bisa di perbaiki kualitas SDM nya). Karna bisa langsung bikin ""bad mood"" saat mau berkunjung kesini.",netral
+205,Ubud Monkey Forest,Gianyar,2026-01-16,1,"Mau keluar parkir aja skitar hampir 30 menit, pakai mobil tapi pintu keluar campur motor dan mobil, motor terus”an nyerobot antrian, padahal tadinya di depan cuma ada 2 mobil, tapi motor terus terusan menyerobot antrian keluar, lumayan kesel bgt, saran aja sih biar di pisah motor sama mobil kalau bisa",negatif
+206,Ubud Monkey Forest,Gianyar,2026-02-04,2,"Menager mohon diberitahu satpam di pintu keluar monkey forest, barusan saya dibentak oleh satpam tersebut, gak  ada saya 1 menit disana saya gak bisa muter motor karena rame kendaraan lalu lalang trs saya dibentak karena satpam trsebut tidak punya rasa sabar. Cuma satpam itu aja yg arogan, satpam yg lain ramah2 aja. Saya td ke monkey forest nganter tamu. Kalau  ngasi tau orang itu gak harus bentak2 juga dong. Ngasi tau yg bener2 .. apalgi sama2 orang bali. Sama2 nyari kerja , tdak tau satpam itu orang bali atau tidak. Saya dsana dikira ngetem tamu disana paahal tidak. Saran saya gitu aja kasi tau satpamnya ngomong itu gak perlu bentak2, ya sekian aja yg saya sampaikan.",negatif
+207,Ubud Monkey Forest,Gianyar,2026-02-09,1,"Ticketing staffnya sangat ga sopan, tidak ada senyum sama sekali dan menjelaskan mengenai harga masuk sangat jutek hanya karena saya org indonesia, padahal tidak ada perbedaan harga antara orang indonesia dan turis, uang kembalian dilempar di meja begitu saja.",negatif
+208,Ubud Monkey Forest,Gianyar,2026-03-07,3,"Maaf sekali tpi dri sekian bnyak wisata alam yg saya kunjungi, saya tidak terlalu exited dgn tmpt ini krna msih bnyak lahan yng kurang terawat dn disni sngt ramai jdi sulit mngmbil gmbr yang pas trtutama pada tmpt yg bagus jdilah sya berfoto dibgian ini..  Dan harga tiket juga terbilang tidak sesuai dgn tmpt wisata yg disuguhkan bagi masyarakt local hrusnya lebih murah. Selain itu juga petugasnya kurang ramah..  Oh ya hrga tiket 50k untuk dewasa ya..  Hm menurut saya bisa dibilang mahal.",netral
+209,Ubud Monkey Forest,Gianyar,2026-01-11,2,"Entry gate kurang jelas, tempat parkiran kendaraan rada jauh dari gate masuk, tiket 100rb terlalu mahal, menurut saya 25 sampai 30 rb sudah lebih dari cukup, jadi enggan masuk kehutan hanya untuk sekadar masuk hutan dan lihat monyet, akhirnya cuma numpang lewat memasuki parkiran dan keluar lagi, sedikit kecewa saja tiket masuk kemahalan.",negatif
+210,Ubud Monkey Forest,Gianyar,2026-03-19,1,"Saya antar tamu untuk pertama kali nya kesana, penjaga palang pintu sangat tidak ramah, tidak membantu, padahal sistem palang pintu yg trouble, tapi saya yg di nilai tidak bisa pakai nya, bilang ""wa we wa we"" udah kayak manggil binatang aja",negatif
+211,Ubud Monkey Forest,Gianyar,2026-06-07,1,"Saya drop tamu sebentar, di bawah 5 menit sudah di suru bayar parkir, sedangkan saat minta nota, saya di kasi nota parkir orang lain, tolong di sidak petugas parkir",negatif
+212,Ubud Monkey Forest,Gianyar,2026-03-09,3,Tempatnya bagus. Sebaiknya diadakan atraksi agar lebih menarik. Jadi pengunjung ngga hanya sekedar liat liat aja.,netral
+213,Ubud Monkey Forest,Gianyar,2026-08-10,2,"mahal , gak worth it , mending ke monkey forest sangeh",negatif
+214,Ubud Monkey Forest,Gianyar,2026-01-29,1,"Pekerja karcis parkir, tidak ada ramah"" sekali.
+Waktu itu saya tidak ada cash, dan saya bilang pakai QRIS pak. Tp tetep di buat cash. Kartu tol d ambil, dan tidak d kembalikan. Makan da tu kartu tol",negatif
+215,Ubud Monkey Forest,Gianyar,2026-06-10,1,"Tempat pemasukan tertinggi di Ubud,
+Tapi toilet untuk driver di pojok kiri dekat penjual bakso dan sawah semua dikunci karena rusak,( ada sign rusak, gantung di pintu).
+Apakah toilet ini benar-benar rusak?
+Apakah uang dari tourist tidak cukup untuk perbaiki toilet itu?",negatif
+216,Ubud Monkey Forest,Gianyar,2026-02-20,1,Para driver disini udah tiket mahal gak dapat kopi.beda dengan yg lainya tempat parkir kotor,negatif
+217,Ubud Monkey Forest,Gianyar,2026-04-25,2,"pasilitas sangat buruk di parkiran toilet semua di kunci
+
+tamu saya kecewa pasilitas tidak lengkap  ada tolilet tidak bisa di gunakan",negatif
+218,Ubud Monkey Forest,Gianyar,2026-06-26,2,"Mahal bgt tiket masuk 80rbu, gk ada apa2 cma monyet2 aja",negatif
+219,Ubud Monkey Forest,Gianyar,2026-03-05,3,Tempatnya masih asri. Akses jalan kesini sangat sempit. Toilet dan fasilitasnya terkesan ala kadarnya.,netral
+220,Ubud Monkey Forest,Gianyar,2026-01-05,1,"Sudah beberapa kali ke monkey forest awal2 nyaman dan petugas nya bersahabat,, namun kali ini saya punya pengalaman yg kurang bagus,, petugas hanya friendly ke orang asing saja,, ke pengunjung lokal sangat tidak baik dipandang,, saya terpaksa kesini karna keluarga parner saya senang mengunjungi kesini, kalau bukan karna itu saya tidak mau berkunjung lagi kesini,, tapi dibalik semua itu monkey2 nya sehat2 terawat",negatif
+221,Ubud Monkey Forest,Gianyar,2026-03-14,1,"Sangat tidak ramah untuk wisatawan domestik apalagi dari Bali. Saya bayar yg 50.000 untuk berfoto dengan monyet tapi malah dilayani judes , hasilnya tidak bagus, sedikit , dan tempat monyetnya ditangan saja tapi kl turis asing dilayani sangat ramah diberikan fto sebanyak - banyaknya , monyet diarahkan berpindah tempat, dan hasil ftopun bagus. Ditempat yg lain jg tukang ftnya judes sekali senyumpuj tidak, kmi minta tlg diftokan tidak mau , pdhl kmi sama2 byr kesana",negatif
+222,Ubud Monkey Forest,Gianyar,2026-02-20,1,"Hari ini cukup kecewa dengan pelayanan di Monkey forest, karena macet dari indigo seminyak, tamu tiba jam 15.20 ternyata pelayanan sudah tutup di karena kan ada rapat tahunan,kata staff nya. mestinya di informasikan lebih awal kalau ada jadwal rapat tahunan karena kita yakin rapat itu tidak mendadak!!
+Betapa kecewanya tamu sudah kena macet dan ga bisa masuk ke obyek..anak tamu sampai nangis!!
+trus yg konyol juga kalau sudah tutup mestinya di gate depan di infokan. sehingga kami tidak masuk..
+mungkin ini trik biar tetap dapat biaya parkir ya! saya ke obyek ga dapat ,tamu kecewa parkir juga harus byr walaupun hanya 5000Rp. tapi kesan nya ga baik..!!!
+kedepan mohon lebih profesional ya!!!",negatif
+223,Ubud Monkey Forest,Gianyar,2026-06-15,3,"Tempatnya sih sebenernya bersih enak tenang. Tapi monyetnya nakal, gantungan kunci boneka saya dijambret dan petugas yg ngawasin minim bgt jd ga aman menurut saya. Harus super hati-hati. Daerah sekitarnya padat toko2 dan cafe seperti di Legian, deket sama pasar seni Ubud jg, jd yg mau shopping bisa banget.",netral
+224,Ubud Monkey Forest,Gianyar,2026-01-13,1,"Drop tamu  bayar 5000 mahal banget
+Saya cuma drop dan tidak parkir 
+Kok aneh dibawain tamu disuruh bayar",negatif
+225,Ubud Monkey Forest,Gianyar,2026-02-16,1,"Pegawai nya banyak yang tidak ramah. Janitor wc nya dengan kasar menegur karena saya cuci kaki di dalam wc. Katanya wc nya wc kering, cuci kaki harus di luar. Mana di luar banyak kotoran monyet di jalan. Dan keran air agak sulit di cari",negatif
+226,Ubud Monkey Forest,Gianyar,2026-08-14,2,Ngga terlalu menarik. Hanya monyet berkeliaran. Akses agak jauh tapi tempat bersih dan terawat. Bila waktu leluasa silakan berkunjung tapi kalau mepet skip utk objek wisata lain.,negatif
+227,Ubud Monkey Forest,Gianyar,2026-02-09,1,"Saya cuman mau komen untuk pegawai nya
+Di dalam monkey forest kurang ramah kepada wisata lokal.
+Pegawai wana caffe nya juga kurang ramah ke wisatawan lokal. Tapi kalau ke wisatawan asing senyum, dan sopan bilang thank u.",negatif
+228,Ubud Monkey Forest,Gianyar,2026-05-12,2,"Udah mahal 60rb tiket masuk,gk terawat,semua kumutan jalan nya licin, saya di serang monyet gk ada yg jaga..mungkin karna saya orang kokal, cobq kalo bule pasti dapat perilaku istimewa...",negatif
+229,Ubud Monkey Forest,Gianyar,2026-02-17,2,"Jalan ke monkey forest macet trus sepertinya tdk ada solusi, Dishub tolong dong atur ulang arahnya.ini tiap hari macet,",negatif
+230,Ubud Monkey Forest,Gianyar,2026-07-05,1,"tempat apa ini, udh banyak dibedugul gratis, n tiket terlalu mahal gk ada wisatawan lokal masuk kesana, adapun pali g cuma sekali aja cukup dan aing sekali yg periksa karcis masuk, kapok deh gw kesana cuma liat monyet doang",negatif
+231,Danau Beratan,Tabanan,2026-11-25,5,"Bener² syahdu sekali , betah lama2 disini , setiap tahun pengennya kesini terus, salah satu wisata terbaik diBali tempatnya bersih , banyak restonya , bisa melihat upacara adat kalau beruntung",positif
+232,Danau Beratan,Tabanan,2026-10-18,5,"Tempat wisata ikonik di Bali yang wajib banget dikunjungi! Suasananya sejuk, tenang, dan pemandangan pura di pinggir danau beneran secantik di foto-foto uang pecahan 50 ribu. Datang pagi-pagi pas kabut tipis lebih mantap. Fasilitasnya udah lengkap, bersih, dan banyak spot foto yang Instagramable. Jangan lupa pakai jaket ya karena udaranya dingin!",positif
+233,Danau Beratan,Tabanan,2026-11-01,5,"Waktu liburan ke Bali, aku sempat mengunjungi Bedugul yang terkenal dengan pemandangan alamnya yang indah. Pas sampai di sana, aku langsung suka sama udaranya yang sejuk dan suasananya yang nyaman. Aku juga bisa melihat Danau Beratan dan Pura Ulun Danu yang cantik banget. Tempatnya cocok buat foto-foto bareng keluarga atau teman. Selain itu, pemandangan bukit dan pepohonannya bikin mata jadi adem. Walaupun kadang ramai, menurutku Bedugul tetap seru buat dikunjungi. Jangan lupa bawa jaket karena udaranya lumayan dingin. Pokoknya, Bedugul jadi salah satu tempat wisata di Bali yang pengin aku kunjungi lagi karena pemandangannya keren banget.",positif
+234,Danau Beratan,Tabanan,2026-08-05,5,"Mengunjungi Pura Ulun Danu Beratan adalah pengalaman yang benar-benar sulit dilupakan. Begitu tiba di kawasan ini, saya langsung disambut dengan udara pegunungan yang sejuk, pemandangan Danau Beratan yang begitu tenang, serta keindahan pura yang tampak seolah mengapung di atas permukaan air. Perpaduan antara keindahan alam, arsitektur khas Bali, dan suasana spiritual menciptakan panorama yang luar biasa indah dan menenangkan hati.",positif
+235,Danau Beratan,Tabanan,2026-09-15,5,"Berkunjung ke Pura Ulun Danu Beratan di Bedugul, salah satu ikon wisata Bali yang terkenal dengan pemandangan pura yang berdiri megah di tepi danau. Suasananya sejuk dan asri karena lokasinya di dataran tinggi, dikelilingi kabut tipis dan pemandangan danau yang indah.",positif
+236,Danau Beratan,Tabanan,2026-11-16,5,"Salah satu tempat yang indah di Bali. Terdapat pemandangan ikonik yaitu pura yang mengapung di Danau Beratan yang airnya tenang. Terdapat taman bunga yang terawat, banyak spot foto, udaranya dingin, dan masih berasa sakralnya.",positif
+237,Danau Beratan,Tabanan,2026-11-05,5,"Kunjungan industri ke Bedugul, Bali, menjadi pengalaman yang menyenangkan dan berkesan bagi saya. Di sana, saya bisa menikmati pemandangan alam yang indah, udara yang sejuk, dan suasana yang berbeda dari biasanya karena tempatnya bersih dan tidak ada sampah sembarangan, Bedugul terkenal dengan Danau Beratan dan Pura Ulun Danu yang menjadi salah satu tempat wisata favorit di Bali. Selain menikmati pemandangan, saya juga belajar bahwa Bedugul memiliki potensi wisata dan pertanian yang cukup besar. Banyak masyarakat sekitar yang berjualan makanan, oleh-oleh, dan hasil pertanian untuk memenuhi kebutuhan wisatawan",positif
+238,Danau Beratan,Tabanan,2026-11-02,5,"Pada saat liburan ke Bali, saya mendapatkan pengalaman yang menyenangkan ketika mengunjungi pantai. Suasana pantai yang indah, udara yang segar, dan suara ombak yang menenangkan membuat saya merasa nyaman dan bahagia. Saya menikmati pemandangan laut yang luas sambil merasakan angin sepoi-sepoi yang bertiup.",positif
+239,Danau Beratan,Tabanan,2026-10-25,5,"Terakhir kali kesini pas kecil, uda banyak berubah dan uda lebih tertata dan dikelola dengan baik sekarang. Tempatnya bersih dan ramai pengunjung. Beli tiket terusan atau bundling dengan the blooms seharga 60 ribu rupiah per orang . Kalau mau cuma ke pura ulun danu katanya 50 ribu rupiah per orang",positif
+240,Danau Beratan,Tabanan,2026-11-20,5,"taman dan pura nya sungguh indah, semoga nexttime bisa kesini lagi yaa, terakhir kesini cuacanya cerah sedikit mendung, so good experience in bali!",positif
+241,Danau Beratan,Tabanan,2026-08-14,5,saya suka banget sama objek wisata yang satu ini. luas banget tempatnya dan banyak spot foto yang bagus disini. saya sarankan untuk datang pagi biar ga keduluan kabut. saya dateng jam 9 pagi jadi keliatan masi biru awannya. kalo udah jam 11 an mulai turun kabutnya. pokoknya disini puas2in deh,positif
+242,Danau Beratan,Tabanan,2026-09-03,5,"Hawanya sejuk dan dingin kadang terasa udaranya membawa titik2 air. Ada beberapa pemujaan orang Hindu di tepi danau. Luas banget danaunya 370 hektar, sepuluh kali lipat lebih dari telaga sarangan. Kalau ketinggian ya hampir sama sih. Ada banyak speedboat buat yang mau keliling danau, tarifnya 200rb maksimal lima penumpang. Bisa buat mancing juga, tapi ikannya cuma jaer nila dan lele aja",positif
+243,Danau Beratan,Tabanan,2026-08-05,5,"Bedugul benar-benar jadi salah satu tempat favoritku di Bali. Datang pas cuacanya lagi mendung dan gerimis, tapi makin sejuk dan terasa tenang. Pemandangannya tetap cantik dengan udara yang segar, dikelilingi pepohonan hijau dan kabut tipis. Walaupun gerimis, tetap nyaman buat jalan-jalan dan menikmati keindahan alamnya. Definitely worth visiting kalau lagi di Bali",positif
+244,Danau Beratan,Tabanan,2026-08-23,5,"Pura dengan suasana yang tenang, udara sejuk, banyak taman bunga, betah sekali duduk disini sambil memandang danau.
+
+Puranya berada di tepi Danau Beratan, Bedugul, tiket masuk Rp 50.000 untuk dewasa. Rp 25.000 untuk anak-anak. Parkir luas, toilet bersih. Pas kesini ada pertunjukan tarian khas Bali dalam rangka parade Gebogan dan Baleganjur.
+
+Pura Ulun Danu memberi kesan hening & kalem, salah satu ikon wisata di Bali dengan penuh nilai sejarah dan spiritual yang harus kita hormati.",positif
+245,Danau Beratan,Tabanan,2026-10-26,5,Tempat yang sangat luar biasa bagus tapi sayangnya rombongan kami datang pada waktu yang mungkin kurang cocok tapi tidak apa yang penting kebersamaan nya itu lah yg menjadi experience bagi saya semoga saya bisa berkunjung kembali ke tempat ini dalam beberapa tahun kedepan,positif
+246,Danau Beratan,Tabanan,2026-10-07,5,Tempat wisata ikonik di Bali yang wajib dikunjungi! Pemandangan pura di tengah Danau Beratan dengan latar pegunungan benar-benar luar biasa dan sangat menenangkan.,positif
+247,Danau Beratan,Tabanan,2026-07-06,5,"Berkunjung ke Danau Beratan Bedugul menjadi pengalaman yang cukup menyenangkan selama di Bali. Saat saya datang, waktunya sudah menjelang sore dan suasananya cukup berkabut, sehingga pemandangan tidak terlihat sepenuhnya jelas. Ditambah lagi, waktu yang saya miliki saat itu cukup terbatas, jadi belum bisa menikmati suasana tempat ini dengan maksimal. Meski begitu, secara keseluruhan tempat ini tetap indah dengan suasana yang sejuk, tenang, dan cocok untuk menikmati keindahan alam khas Bali.",positif
+248,Danau Beratan,Tabanan,2026-07-12,5,"Salah satu spot wisata legendaris dan ikonik di Bali yang wajib untuk dikunjungi karena suhu udara sejuk, pemandangan khas perbukitan, serta danau yang indah.",positif
+249,Danau Beratan,Tabanan,2026-11-15,5,"sistem pariwisatanya bagus, tempatnya bersih, parkiran teratur, sayang kemarin dapet view yang agak berkabut pdhal siang siang",positif
+250,Danau Beratan,Tabanan,2026-06-30,5,"Parkir luas bgt bisa untuk mobil sepeda motor dan bus, elf, ada penjual oleh"" ada toilet ada resto, banyak bgt, ada wahana taman bermain anak, ada wahana bebek bekek, perahu, speedboot, banyakspot foto, sangat recommended untuk berlibur, ada warung"" kecil banyak, ada musholla, tamannya indah bersih, luas. Dingin",positif
+251,Danau Beratan,Tabanan,2026-11-14,5,"Tempat yang sangat luar biasa indah takjub dengan desain , pemandangan yang indah subhanallah pengalaman yang berharga buat anak anak, pulau sumatera ke Bali",positif
+252,Danau Beratan,Tabanan,2026-08-22,5,"Tempatnya bagus, bersih, ada coffee shop dan restaurantnya juga. Udaranya sejuk. Kesini pas awal Desember jadi musim hujan.",positif
+253,Danau Beratan,Tabanan,2026-07-15,5,"Pura Ulun Danu Beratan Bedugul selalu menjadi tempat yang nyaman untuk singgah dan menikmati suasana yang tenang.
+
+Rasanya waktu berjalan begitu lambat saat berada di sini, dikelilingi udara sejuk dan pemandangan danau yang menenangkan. Setiap kali pulang kampung ke Buleleng, saya selalu menyempatkan diri untuk berkunjung.",positif
+254,Danau Beratan,Tabanan,2026-08-09,5,"Paling suka kesini, hawanya dingin sejuk, pemandangannya indah, pas kesana ada acara Parade Gebogan dan Baleganjur, seru.",positif
+255,Danau Beratan,Tabanan,2026-11-06,5,"bagusss cantik pemandangannyaa, lumayan ada beberapa wahana jugaaa, aesthetic, nyamann tempatnyaaa",positif
+256,Danau Beratan,Tabanan,2026-09-18,5,"terpesona dg keindahan alam nya, semua sudut sangat bersih dan rapih ,banyak spot foto juga🤍 banyak turis disini",positif
+257,Danau Beratan,Tabanan,2026-06-08,5,"Tempat yang sangat indah dan penuh kenangan, alamnya yang sejuk dan sorganya dunia",positif
+258,Danau Beratan,Tabanan,2026-06-20,5,"Objek wisata yang cocok untuk warga lokal, tarifnya tidak merobek kantong. Pura dengan view danau berkesempatan untuk melihat upacara keagamaan. Banyak spot untuk swafoto, memuaskan pokoknya",positif
+259,Danau Beratan,Tabanan,2026-06-19,4,"Suka ketenangan dan lokasi yang bagus ,bersih, terawat dengan view yang lumayan bagus terdapat danau Bratan dan Pura Ulun ..
+Mencerminkan kekayaan umat Hindu di Bali.",positif
+260,Danau Beratan,Tabanan,2026-10-10,1,"Pura yg bagus tp juga pura yg secara gak langsung kehilangan aura suci pura itu sendiri seolah ""tenggelam"". Gue dateng kesini kali pertama dan gue bingung bgt krn banyaknya lautan turis asing sama domestik. Mrk dominan sibuk jeprat jepret yg paling abis tuh gak bakalan ditengok lagi. Gue ada pengalaman gak nyaman krn suatu waktu gue lagi diem di salah satu area tepi danau liatin pemandangan kan, eh malah gue diusir sama salah satu turis (gak bakalan sebut merek) yg kemudian abis ngusir, asik foto-foto. Akhirnya gue cuma disana sekitar 20 menit planga-plongo gak ngapa-ngapain krn pala gue udah pusing sama sakit duluan liatin manusia manusia berjubel disana, mana tiap jengkal area disana ada aja manusianya, pdhl tempat outdoor tp entah rasanya kayak berebut oksigen. Oh ya review lain nyebut protes krn puranya tutup, hmm dikiranya mungkin pura tuh tempat sembahyang yg buka setiap hari",negatif
+261,Danau Beratan,Tabanan,2026-09-16,1,"Tiket masuk 50 lokal , Toilet tetep bayar , Dan tempat banyak yang tidak bisa di akses , tidak ada fasilitas apa2? Parkir 4000 , Itupun gada 3 jam , jika 3 jam ada tambahan parkir , toilet kotor , bau , mungkin lebih banyak tempat yang jauhh lebih baik untuk di kunjungi",negatif
+262,Danau Beratan,Tabanan,2026-10-12,1,"Selamat siang ,tempat sangat bagus,tetapi tolong petugas nya (petugas pintu masuk)tolong di ajarkan tata krama dan tutur kata yang bagus,saya asli Bali agama Hindu,saya sembahyang kesana,saya dengar petugas di sana ngomong lengeh (bodoh)sama keluarga saya karena parkir yang salah ,saya dan keluarga baru pertama x datang kesana untuk sembhyang.kalau tidak sembhyang .saya akan perpanjang urusan ini..sama sama orang bali kok begitu..trimakasih kalo ada kata2 yang berkenan .mohon di maklumi",negatif
+263,Danau Beratan,Tabanan,2026-10-14,1,"Penjual minuman dingin di sekitar pintu keluar tidak ada profesional dalam bekerja atau berjualan, kemarin tgl 11/09/26 sore sekitar jam 4 sore belanja di sana hitungnya asal²an belanja sedikit di bilang 89.000 setelah di cek ulang 75.000 (bukan masalah harga di sana mahal, walaupun sebenarnya  saya tau itu harga melampaui batas harga pokok penjualan (HPP) tolong di tindak lanjuti",negatif
+264,Danau Beratan,Tabanan,2026-10-18,1,"Pengalaman hari ini berkunjung ke pura ulun danu beratan, taman nya cantik bagus dan luas.. tapi sayang nya pihak loket melakukan kesalahan input nominal.. saya datang ber 3.. 2 dewasa dan 1 anak dibawah 2 tahun.. sudah saya konfirmasi berapa harga tiket nya.. katanya 100rb untuk 2 orang dewasa, anak2 belum dikenakan biaya.. saya bayar pakai QRIS dan kesalahan saya tidak double cek nominalnya.. dan setelah keluar saya baru cek mutasi ternyata saya bayar senilai 200.000.. seharusnya kesalahan yg seperti ini tidak perlu terjadi lagi kalau pihak loket dan saya lebih teliti.. semoga suudzon saya tidak benar.. kesalahan nominal murni karena lalai saja..",negatif
+265,Danau Beratan,Tabanan,2026-05-16,1,"Teryata benar seperti teman2 bilang..
+Pelayanan kurang ramah.. Tapi untuk pelayanan tiket.. Ya... Untuk armada dan kru the best lah.. Hari ini saya coba beli tiket langsung ke kantor m trans di sana kita mulai di depan pintu masuk pembelian tiket.. Di tanya pun tidak.. Ada 2 tiket.. Yg buka.. Saya ambil inisiatif ke yg cowok. . Pelayanan asli ngak ada.. Ramahnya  sama sekali. . Kita tanya kursi.. Yg kosong barisan 1 ...ada ngak jawab .. Ngak jawab.. Intinya yg melayani itu cuek aja.... Kalo saya biasa online beli tiket.. Cuma mau coba aj beli tiket langsung ke lokasi ternyata benar... Kurang respon.. Penjualan tiket nya.. Saran ......jaya itu ada masanya.. Mtrans jaga itu tegur.. Karyawan seperti itu..",negatif
+266,Danau Beratan,Tabanan,2026-02-20,1,Wisata tingkat internasional tapi pembelian tiket di loket yah harus pakai cash atau debit minimal bisa quris lah ini keluhan/tanggapan saya sebagai orang yang berwisata di sana,negatif
+267,Danau Beratan,Tabanan,2026-04-15,1,"Pelayanannya ngga ramah bagian dalam yang kolam ikan, lain kali kalau pengunjung salah ya di bilangin baik2 ngga mesti di bentak ya kita masuk juga bayar kok. Saya juga sudah minta maaf masih aja disinisin. Ngga recommended masuk kasih makan ikan.",negatif
+268,Danau Beratan,Tabanan,2026-08-20,1,"Termasuk mahal untuk warga lokal. Tiket masuk weekend 50k. Parkir berbayar, mau kencing juga harus bayar, makanan dan jajanan termasuk Mahal.",negatif
+269,Danau Beratan,Tabanan,2026-01-22,1,"Sikap pekerjanya sangat tidak peduli.
+Katamaran yang kami sewa dalam kondisi rusak.
+Kami ingin menukarnya dengan perahu lain, tapi mereka menolak begitu saja.",negatif
+270,Danau Beratan,Tabanan,2026-01-05,1,"Tempat sebagus ini , tapi sayang aku kasih bintang 1 dengan ulah staff yg galak ketika hujan tamu lari* mau ke parkir TPI harus lewat jalur samping. Tolong bagi staffnya permaklumi jika hujan begini kasih tamu saya keluar dengan pintu depan, lagian mana mau tamu hujan* mau belanja, tolong managemen nya di perbagus lagi,",negatif
+271,Danau Beratan,Tabanan,2026-07-22,1,"Menurut saya, tempat ini sama sekali tidak layak dikunjungi. Tempat ini dipenuhi dengan warung makan dan toko suvenir biasa, keramaian yang besar, dan atraksi-atraksi norak dan ketinggalan zaman yang lebih terasa seperti taman hiburan tua daripada destinasi budaya otentik.",negatif
+272,Danau Beratan,Tabanan,2026-05-27,1,"Pekerja wahana air yang tidak ramah, pekerja pemberi makan ikan juga tidak ramah berkata tidak sopan dan lebih sering nonton hp",negatif
+273,Danau Beratan,Tabanan,2026-03-20,2,"Wisata yang overated, terlalu ramai.
+Di dalam masih ada beberapa yang berbayar, jadi ya harus budget lebih klo mau mencoba fasilitas lain di dalam",negatif
+274,Danau Beratan,Tabanan,2026-08-08,2,Tiket terlalu mahal ga worth it jauh jauh ke sini cuma liat danau dengan htm 50rb,negatif
+275,Danau Beratan,Tabanan,2026-01-11,2,Hanya sebatas melihat pura di tengah danau. tidak ada yang terlalu menarik,negatif
+276,Danau Beratan,Tabanan,2026-02-15,2,"Tempat ibadah yang dibuka bagi umum yang mau berwisata. Para petugas kurang ramah. Terutama bagi wisatawan lokal, terlebih lagi bagi anda yang muslim.
+Bagi saudara muslim lebih baik bila melaksanakan sholat berjalan saja keluar karena di seberang jalan ada masjid yang bagus untuk melakukan sholat. Karena pengelola memberikan tempat sholat yang menurut saya kurang layak karena bekas tempat ATM.",negatif
+277,Danau Beratan,Tabanan,2026-06-21,2,"Kasian Bedugul tdk dirawat,airnya surut katanya krn PDAM yg berlebihan menguras,Hati2 Alam jadi rusak ulah kita semua tdk mau bekerjasama menjaga Alam",negatif
+278,Danau Beratan,Tabanan,2026-06-17,2,"Sangat kecewa dengan tempat ini. Kuil di atas airnya memang megah, tetapi semuanya dirancang untuk membuat Anda menghabiskan uang: foto dengan hewan, toilet berbayar, kopi Luwak seharga 65 ribu... Terasa sangat turistik, dan etika seputar hewan-hewan tersebut benar-benar tidak baik. Biaya masuknya 75 ribu, belum termasuk biaya parkir 5-10 ribu",negatif
+279,Danau Beratan,Tabanan,2026-10-14,2,"Tiket masuk taman ini harganya 100 ribu, sama sekali tidak sepadan. Ini hanya taman kecil yang bagus, tidak ada yang istimewa. Cukup berjalan kaki selama 15 menit lalu lanjutkan. Jelas terlalu dibesar-besarkan.",negatif
+280,Danau Beratan,Tabanan,2026-10-27,2,Tidak terlalu menarik.,negatif
+281,Danau Beratan,Tabanan,2026-09-28,2,Sudah semakin tidak sealami dulu lagi. Terlalu byk spot Foto buatan.,negatif
+282,Danau Beratan,Tabanan,2026-06-16,3,Sebenarnya tempatnya keren tapi gak terlalu banyak aktipitas yang bisa di lakuin cuman poto-poto makan-makan udah itu aja padahal tiket masuknya untuk lokal lumayan kalau mau coba wahan yang lain harus bayar lagi.,netral
+283,Danau Beratan,Tabanan,2026-04-13,3,"Pemandangan di danau ini sangat bagus, tempatnya bersih. Airnya segar, tertata rapi.
+Saya beri bintang 3 karena petugas pembelian tiketnya tidak sopan, disapa didiamkan, tiket dan uang kembalian dilempar.
+Ketidaksopanan ini hanya pada PETUGAS PEMBELIAN TIKET saja. Petugas yang lain sangat ramah",netral
+284,Danau Beratan,Tabanan,2026-09-25,3,"Situs ini sepenuhnya dikembangkan untuk pariwisata. Bahkan terlalu berlebihan. Hal itu merusak keindahan kuil ini. Kuil ini masih layak dikunjungi, tetapi tidak seperti kuil di danau lainnya, kuil ini sudah terlalu banyak dikembangkan.",netral
+285,Danau Beratan,Tabanan,2026-08-23,3,"Meskipun kuilnya sendiri indah, seluruh area tersebut rusak dan terlihat seperti taman hiburan turis :( . Foto-fotonya indah dan sekilas terlihat danau dan kuilnya.. dan area luas berisi toko-toko, kios pasar, restoran, taman bermain anak-anak, stan foto.. saya tidak menikmatinya. Jika Anda berencana mengunjungi tempat lain dan singgah di sini, tidak apa-apa, tetapi jika Anda datang ke sini sebagai tujuan utama, saya sarankan Anda melewatkannya dan pergi ke tempat lain karena sekarang tidak seperti dulu lagi.. sayangnya. Di danau ada beberapa perahu motor. Bawalah pakaian hangat karena cuacanya dingin.",netral
+286,Danau Beratan,Tabanan,2026-09-22,3,"Meskipun pemandangan danau dan taman terlihat menarik dari luar, hampir tidak ada yang bisa dilihat atau dijelajahi di dalamnya. Dari segi isi, tempat ini mengecewakan harapan saya; lebih cocok untuk mengambil beberapa foto dari jauh lalu pergi.",netral
+287,Danau Beratan,Tabanan,2026-12-01,3,"Kuil-kuil dengan taman yang cantik, tidak semegah yang saya harapkan, lebih mirip taman hiburan dengan patung-patung hewan yang dicat.",netral
+288,Danau Beratan,Tabanan,2026-09-06,3,"Tempat ini terlalu mahal, biaya masuknya 100.000 rubel. Sebenarnya ini area kecil dengan pemandangan indah dan beberapa kuil di atas air. Ada banyak turis. Selain biaya masuk, mereka juga menawarkan pemberian makan ikan mas dengan biaya tambahan",netral
+289,Danau Beratan,Tabanan,2026-11-09,3,"Tempat ini lebih merupakan objek wisata daripada kuil karena banyaknya tempat berfoto. Meskipun demikian, tempat ini terawat dengan baik dan bersih.",netral
+290,Danau Beratan,Tabanan,2026-01-03,3,"Kuil Bali yang terkenal. Indah. Tapi seperti banyak tempat di Bali, sedikit rusak oleh kita para turis. Ini sama sekali bukan kuil dan lebih terasa seperti taman hiburan dengan spot-spot instagramable yang tak ada habisnya. Fakta bahwa Anda tidak perlu memakai sarung sudah cukup menjelaskan semuanya.
+Tetap saja menyenangkan untuk dilihat.",netral
+291,Danau Beratan,Tabanan,2026-08-12,4,"Sangat bagus dan tertata rapih bersih.
+Fasilitas lengkap berikut taman bermain yang luas dan food court yang banyak.",positif
+292,Danau Beratan,Tabanan,2026-07-25,5,"Tempatnya benar-benar bagus, bersih, nyaman, berkeliling lama tidak terasa.
+
+Petugas di pintu masuknya ramah yang tidak ramah cuma petugas tiketnya",positif
+293,Danau Beratan,Tabanan,2026-01-18,4,"Pura Ulun Danu Beratan adalah mahakarya budaya Bali yang memadukan keindahan alam, spiritualitas, dan sejarah dalam satu panorama memukau. Terletak di tepi Danau Beratan yang biru kehijauan di kawasan Bedugul, pura abad ke-17 ini tampak seperti ilusi: pagoda meru bertingkatnya seolah mengapung di atas air, dikelilingi kabut pegunungan dan taman bunga begonia yang warna-warni. Suasananya sejuk (18-25°C) dan mistis, membawa nuansa ketenangan meski pengunjung ramai. Sebagai tempat pemujaan Dewi Danu (dewi air), pura ini bukan sekadar objek wisata—ia menyimpan warisan sakral yang masih hidup dalam ritual masyarakat Bali.",positif
+294,Danau Beratan,Tabanan,2026-01-14,5,"Salah satu tempat favorit jika kunjungan ke Bali suasana sejuk pengunungan saat menuju lokasi meskipun cuaca lagi panas banget waktu sampai disana kondisi semua benar2 masih terjaga ya indah banget masya allah, pengunjung ramai sekali sekarang fasilitas lebih lengkap ada resto dan wahana permainan anak2 juga dewasa.",positif
+295,Danau Beratan,Tabanan,2026-01-18,5,"Tempatnya cantik sekali. Tiket masuk 50rb/org.
+Areanya besar, dan beberapa spot ada yg berbayar lagi seperti feeding fish (10rb). Ada wahana naik perahu jg tp saya ga coba. Ada bapak² yg buka jasa foto juga. Klo ga salah 20rb/foto yg dicetak.
+Areanya luas dan bersih.
+Di sebelahnya ada resortnya klo ga salah namanya Eunjung Beji.
+Tiket masuknya sdh include air mineral 220ml.
+Juga terdapat cafe dan mini playground buat anak²",positif
+296,Danau Beratan,Tabanan,2026-08-02,3,"Tempat yang indah, kuil yang cantik di tepi danau, taman yang indah dan terawat. Sayangnya, jika Anda tidak datang pagi-pagi sekali, Anda berisiko terjebak dalam keramaian mencari tempat foto yang sempurna.",netral
+297,Danau Beratan,Tabanan,2026-09-20,1,"Saat ini tempat itu tidak layak dikunjungi. Pizzanya sangat buruk; mereka menambahkan saus tomat di dalamnya. Aliran sungainya seperti sungai berlumpur dan kotor. Anda hanya bisa berfoto dengan ular dan burung hantu, hanya itu acara yang mereka adakan.",negatif
+298,Danau Beratan,Tabanan,2026-05-06,3,"Sebuah danau yang indah dengan pemandangan pegunungan yang menakjubkan. Hanya sedikit area yang masih berupa hutan belantara, dan sebagian besar wilayahnya sudah terbangun.",netral
+299,Danau Beratan,Tabanan,2026-08-12,1,"Sayangnya, tempat ini sangat ramai! Ada banyak sekali patung-patung aneh di mana-mana, yang berharap Anda berfoto bersama mereka. Anda juga harus membayar biaya masuk sebesar 75.000.",negatif
+300,Danau Beratan,Tabanan,2026-06-24,3,"Tempat yang indah, tetapi seperti banyak tempat lainnya, dirusak oleh Instagram. Antrean di berbagai tempat untuk mengambil foto untuk diunggah ke media sosial. Taman-tamannya terawat dengan baik.",netral
+301,Danau Beratan,Tabanan,2026-01-21,1,"Tiket orang lokal mahal 50.000 per orang. Turis 75.000 Parkir motor masih bayar, kencing aja bayar di dalam. Nggak worht banget deh,",negatif
+302,Danau Beratan,Tabanan,2026-10-25,1,"penjaga pelabuhan nya kasar, sinis, kurang ramah kalo sama tamu lokal gamau senyum giliran sm orang luar senyum",negatif
+303,Danau Beratan,Tabanan,2026-03-05,1,"Staff yang mengatasi wahana boat bebek sangat tidak ramah, senyum pun tidak sama sekali. Suka menyalahkan pelanggan dan berbicara dengan nada emosi. Pengalaman yang buruk",negatif
+304,Danau Beratan,Tabanan,2026-04-25,1,"lingkungannya merusak pengalaman. Sulit untuk membedakan apakah Anda berada di taman, lapangan mini golf, restoran, atau kuil.",negatif
+305,Danau Beratan,Tabanan,2026-07-15,1,"Ini adalah taman wisata; kuilnya tidak terlalu cantik. Jika Anda ingin melihat danau, tidak perlu masuk ke dalam! Biayanya 750 ribu per orang.",negatif
+306,Danau Beratan,Tabanan,2026-02-07,1,"Jujur saja, tempat ini tidak layak dikunjungi. Letaknya jauh dari daerah Ubud; hanya ada danau, dan itu saja—tempat yang membosankan.",negatif
+307,Danau Beratan,Tabanan,2026-06-12,1,"Tunggu kabut turun untuk mendapatkan pengalaman yang sendu, terutama view pura di sisi danau. Selebihnya standar, penataan dengan terlalu banyak hiasan dan warna menurut saya tidak perlu, harus lebih ditonjolkan kealamiannya. Sangat ramai pada saat weekend.",negatif
+308,Danau Beratan,Tabanan,2026-10-14,3,"Tempatnya sangat indah, dan naik perahu adalah pengalaman yang menyenangkan. Harga sewa perahu sekitar 45-50 Riyal Saudi dan cukup untuk 4 orang. Anda bisa mencoba mengemudikan perahu dan mengambil foto. Namun, kekurangannya adalah tidak ada pilihan restoran yang bagus; Anda mungkin perlu keluar dan mencari restoran di luar.",netral
+309,Danau Beratan,Tabanan,2026-09-01,3,"Tempatnya sejuk, bagus Sayangnya, tempat ini sangat ramai! Ada banyak sekali patung-patung aneh di mana-mana, yang berharap Anda berfoto bersama mereka. Kuilnya sendiri indah, tetapi area sekitarnya tidak! Ditambah lagi, Anda harus membayar biaya masuk sebesar 75.000.",netral
+310,Danau Beratan,Tabanan,2026-06-20,3,"Tunggu kabut turun untuk mendapatkan pengalaman yang sendu, terutama view pura di sisi danau. Selebihnya standar, penataan dengan terlalu banyak hiasan dan warna menurut saya tidak perlu, harus lebih ditonjolkan kealamiannya. Sangat ramai pada saat weekend",netral
+311,Tanah Lot,Tabanan,2026-11-02,1,"Saya seorang pemandu wisata,antar tamu ke Pura tanah lot.Tamu asing membayar tiket masuk.Sewaktu daya ke Toilet,saya disuruh membayar.Fasilitas umum apa saja yg saya dapatkan dari mengantar tamu ke Tanah lot ini.Mengapa mesti bayar untuk ke toilet? Semestinya pihak pengelola menggratiskan toilet umum di Pura tanah lot kepada sopir ataupun Guide.",negatif
+312,Tanah Lot,Tabanan,2026-07-10,1,Anda tidak bisa memesan Grab; ada sekelompok orang yang mengontrol akses ke taman tersebut. Anda hanya bisa menggunakan mobil mereka atau berjalan kaki sejauh 1 kilometer.,negatif
+313,Tanah Lot,Tabanan,2026-02-12,1,"Tidak mungkin mengunjungi kuil tersebut; gambar-gambar indah yang mereka tunjukkan hanyalah rekaman drone. Teruslah berjalan, tempat itu sangat ramai wisatawan, diganggu oleh para pedagang, dan pada akhirnya Anda tidak akan melihat apa pun.",negatif
+314,Tanah Lot,Tabanan,2026-07-14,1,"Tempatnya bagus, tapi sebenarnya tidak ada yang istimewa di sana. Kuil ini tidak terbuka untuk wisatawan. Agak mirip dengan tidak membuka gereja untuk orang lain atau agama lain. Anda harus membayar untuk memasuki area kuil, yang memiliki toko-toko, dll., tetapi selain itu tidak ada yang istimewa.",negatif
+315,Tanah Lot,Tabanan,2026-04-13,1,"Anda harus mempertimbangkan pasang surut air. Jika air pasang, kuil berada di pulau kecil yang tidak dapat diakses. Jika air surut, Anda bisa mendekat, tetapi tidak bisa masuk ke dalam. Mereka melakukan ""ritual"" sebagai imbalan atas sumbangan, tetapi mereka tidak akan mengizinkan Anda naik ke kuil. Anda tidak bisa melihatnya dari pantai. Di seberang pantai, ada restoran dengan teras yang dari sana Anda bisa melihat sebagian kuil.",negatif
+316,Tanah Lot,Tabanan,2026-02-01,1,"Jika memungkinkan, hindari tempat ini. Kami bangun pagi-pagi sekali dan semuanya sia-sia. Kami menunggu lama agar mereka buka sehingga kami bisa membeli tiket dan sama sekali tidak melihat apa pun. Mereka tidak mengizinkan Anda masuk ke dalam kuil. Anda hanya bisa melihatnya dari kejauhan karena ditumbuhi semak belukar",negatif
+317,Tanah Lot,Tabanan,2026-09-15,3,Sebuah kuil yang terletak di tepi laut dengan pemandangan indah dan suasana yang menyenangkan. Sebaiknya berkunjung pada sore hari saat matahari terbenam; sangat panas di siang hari. Biaya masuknya 75.000 IDR.,netral
+318,Tanah Lot,Tabanan,2026-03-28,3,"Kuil ini layak dikunjungi karena merupakan bangunan unik yang terletak tepat di tepi laut. Namun, letaknya agak jauh dari pusat kota, membutuhkan waktu setidaknya 75 menit dengan Grab atau taksi.",netral
+319,Tanah Lot,Tabanan,2026-07-10,3,"Salah satu kuil terindah dan paling ikonik yang kami lihat di Bali. Memang, biaya masuknya agak mahal dan banyak turis, tetapi areanya sangat luas dan indah sehingga sangat layak untuk dikunjungi.",netral
+320,Tanah Lot,Tabanan,2026-09-02,3,"Aktivitas luar ruangan yang bagus untuk sore hari dan saat matahari terbenam. Kami berjalan-jalan saat air surut karena lokasinya tepat di tepi laut. Namun, kuil itu sendiri tutup! Agak mengecewakan, karena itu ratingnya 4 bintang.",netral
+321,Danau Beratan,Tabanan,2026-06-19,3,"Danau dan kuil-kuilnya sangat indah. Taman ini sangat terawat. Ada tempat makan (saya tidak makan di sana). Tapi mereka mengenakan biaya masuk 75.000 rupee. Mereka mengenakan biaya parkir. Mereka mengenakan biaya untuk toilet, dan kondisinya sangat buruk. Ada hewan yang dikurung untuk berfoto. Sangat ramai.",netral
+322,Pura Besakih,Karangasem,2026-09-14,5,"Salah satu tempat paling spiritual dan berkesan yang saya kunjungi di Bali untuk kedua kalinya. Ini adalah pura induk, pura yang merupakan jantung alam semesta. Di pintu masuk, Anda akan menerima gelang, sarung, dan pemandu. Antar-jemput ke pura sudah termasuk.",positif
+323,Pura Besakih,Karangasem,2026-10-03,5,Mengunjungi Pura Besakih adalah pilihan yang sangat tepat 🛕❤️ Pengetahuan dan pemandu yang lucu serta fasih berbahasa Inggris merupakan nilai tambah yang bagus. Saya dan pasangan berkendara dari Ubud bersama sopir kami dan tiba sekitar tengah hari. Pemandangan Gunung Agung di latar belakang adalah hal pertama yang saya perhatikan.,positif
+324,Pura Besakih,Karangasem,2026-07-23,5,"Ini adalah Kuil Induk, kuil yang merupakan jantung alam semesta. Saya meminta izin kepada tanah dan menetapkan niat saya sebelum masuk. Pemandu akan mengantar Anda berkeliling kuil bagian luar. Seorang fotografer akan muncul, jika tertarik tanyakan berapa biayanya.",positif
+325,Pura Besakih,Karangasem,2026-09-28,5,"Dataran tinggi pemandangan dekat atau sejauh mata memandang tetaplah sangat bagus, pura Dewa brahma, Dewa Wisnu, Dewa Siwa sangat megah, di ikuti alunan mantra persembahyangan yang semakin mengheningkan pikiran, udara segar serta jauh dari polusi dan hiruk-pikuk kebisingan. Sangat tenang saat berada di pura Besakih.",positif
+326,Pura Besakih,Karangasem,2026-05-09,5,"Kuil yang menakjubkan, benar-benar layak untuk dikunjungi. Pemandangan di sekitar area tersebut sangat memukau dan kuil itu sendiri mengesankan dengan bangunan dan strukturnya.",positif
+327,Pura Besakih,Karangasem,2026-08-25,5,"Ini adalah situs yang indah dengan begitu banyak kuil sehingga sulit untuk dihitung. Kami menghabiskan satu jam bersama pemandu kami yang menceritakan tentang masing-masing kuil utama dan membantu mengambil beberapa foto kami. Menurut saya, tempat ini layak dikunjungi.",positif
+328,Pura Besakih,Karangasem,2026-11-07,5,"Bagi saya, Pura Besakih adalah salah satu kompleks pura paling mengesankan di Bali. Bukan karena satu subjek fotografi tertentu, tetapi terutama karena ukurannya, berbagai tingkatan, dan lokasi istimewanya di Gunung Agung.",positif
+329,Pura Besakih,Karangasem,2026-04-12,5,"Pura Besakih, Kuil Induk, adalah tempat yang megah dan sarat dengan spiritualitas unik di Bali. Terletak megah di lereng Gunung Agung, kompleks suci yang luas ini memukau dengan banyaknya meru (kuil) tradisional dan tangga-tangga monumental.",positif
+330,Pura Besakih,Karangasem,2026-03-01,5,"Pura Besakih, yang terletak di lereng Gunung Agung di Bali bagian timur, dianggap sebagai ""Pura Induk,"" pusat agama Hindu Bali. Kompleks pura ini sangat luas dan terdiri dari berbagai pura dengan ukuran yang berbeda. Alih-alih mengunjungi satu pura saja, rasanya lebih seperti berjalan-jalan di seluruh area suci yang tersebar di lereng gunung.",positif
+331,Pura Besakih,Karangasem,2026-03-24,5,"Sebuah kuil Hindu yang indah, tetapi hanya sejauh yang diizinkan untuk dilihat, karena ada area terlarang. Beberapa bagian baru dibangun, sementara yang lain jelas menunjukkan pekerjaan restorasi, dan beberapa bagian jelas merupakan konstruksi baru. Meskipun demikian, saya merekomendasikan untuk mengunjunginya",positif
+332,Pura Besakih,Karangasem,2026-01-28,5,"Tempat yang menakjubkan, megah, dan sangat dahsyat! 🔥 Pura Besakih adalah salah satu puncak perjalanan kami ke Bali. Ini bukan hanya objek wisata, tetapi kompleks candi yang besar dan semarak di mana Anda benar-benar dapat merasakan skala dan suasana sakral dari ""Ibu dari Semua Candi.""",positif
+333,Pura Besakih,Karangasem,2026-09-27,5,"Sebuah kuil yang indah. Di pintu masuk, terdapat toilet yang termasuk dalam harga tiket. Manfaatkanlah; toilet di sepanjang jalan berbayar. Anda juga harus membayar untuk mengambil foto di tangga menuju Sayap Surga. Pemandu yang menemani kami (termasuk dalam harga tiket) sangat ramah dan berpengetahuan luas. Layak untuk menghabiskan beberapa jam di sana.",positif
+334,Pura Besakih,Karangasem,2026-03-29,5,"Sebuah pura yang sangat indah. Anda perlu membayar biaya parkir dan biaya masuk, yang termasuk sarung yang harus Anda kembalikan di akhir tur. Pemandu wisata sudah termasuk, jika tersedia dalam bahasa ibu Anda, jika tidak dalam bahasa Inggris.",positif
+335,Pura Besakih,Karangasem,2026-11-17,5,"Kuil ini benar-benar magis. Ini adalah kuil tertua di daerah tersebut. Untuk masuk, Anda perlu membeli tiket masuk; Anda juga akan diberi sarung, karena ini adalah tempat suci. Ada semacam mobil yang membawa Anda ke kuil, atau Anda bisa berjalan kaki ke sana; tetapi agak melelahkan karena letaknya di tempat yang tinggi.",positif
+336,Pura Besakih,Karangasem,2026-09-04,5,"Pulau Besakih adalah tempat yang wajib dikunjungi jika Anda datang ke Bali. Biaya masuk kuil (€8/dewasa) sudah termasuk pemandu, antar-jemput (2 menit), dan peminjaman sarung (wajib). Pemandu lokal pilihan kami sangat berpengetahuan, dan penjelasannya jelas. Donasi untuk pemandu sangat dianjurkan.",positif
+337,Pura Besakih,Karangasem,2026-05-19,5,"Pengalaman yang luar biasa! Awalnya saya ragu karena komentar-komentar yang ada, tapi jujur ​​saja, pemandu kami benar-benar kebalikannya! Dia tidak berhenti di toko mana pun, dia terus-menerus mengambil foto kami dengan sangat baik, dan dia tetap bersama kami sampai kami pergi. Dia juga menjelaskan banyak hal.",positif
+338,Pura Besakih,Karangasem,2026-04-26,5,"Pura Besakih adalah tempat yang benar-benar unik! Pemandangan yang luar biasa, pura yang indah, dan suasana istimewa yang sulit digambarkan dengan kata-kata. Anda dapat merasakan kedamaian, spiritualitas, dan semangat Bali yang sejati di sini.",positif
+339,Pura Besakih,Karangasem,2026-08-02,5,"Kuil ini wajib dikunjungi. Sangat indah, dan foto-fotonya menakjubkan. Biaya masuknya 150.000 (pemandu, sarung, naik kereta listrik ke puncak), ditambah 50.000 persembahan (opsional), dan foto cermin seharga 150.000. Namun, kami tidak menyukai pemandunya (dia tidak menjelaskan banyak tentang sejarah kuil, dan jawabannya buram, tetapi dia mengambil foto-foto yang bagus).",positif
+340,Pura Besakih,Karangasem,2026-03-14,5,"Ini adalah kuil yang sangat indah. Mereka memberi Anda sarung di pintu masuk. Kami membeli tiket di gerbang untuk naik antar-jemput ke dan dari kuil. Namun, kami hanya bisa pergi ke sana, tetapi mereka meminta uang tambahan saat kembali. Jadi kami berjalan kaki kembali. Ini adalah kuil yang sangat besar. Ada upacara keagamaan yang sedang berlangsung pada hari kami pergi.",positif
+341,Pura Besakih,Karangasem,2026-11-04,5,"Salah satu pura terbesar di Bali, terdiri dari 22 pura berbeda yang saat ini sedang direnovasi. Biaya masuknya 250.000 IDR, sudah termasuk semuanya: pemandu, penjelasan, antar-jemput, dan sarung.",positif
+342,Pura Besakih,Karangasem,2026-02-19,5,"Sebuah kuil yang indah. Pemandu wisata gratis sudah termasuk dalam harga tiket, tetapi mereka mengharapkan tip, terkadang dalam jumlah besar—jangan sampai tertipu. 50-100 rupee sudah lebih dari cukup. Anda juga bisa melewatkan pemandu dan menikmati tempat itu sendiri, tetapi saya tetap merekomendasikan untuk menyewa pemandu untuk kunjungan pertama Anda.",positif
+343,Pura Besakih,Karangasem,2026-05-12,5,"Pura Besakih, juga dikenal sebagai Pura Induk Bali, adalah kompleks pura yang indah dengan arsitektur yang mengesankan dan signifikansi budaya yang tinggi. 🌿",positif
+344,Pura Besakih,Karangasem,2026-05-29,5,kami sangat merekomendasikan untuk mengunjungi Pura Besakih. Ini bukan hanya kompleks pura yang mengesankan tetapi juga tempat yang bagus untuk lebih memahami budaya dan spiritualitas Bali.,positif
+345,Pura Besakih,Karangasem,2026-08-16,5,Pengalaman yang sangat terorganisir dengan sarung dan pemandu yang termasuk dalam tiket (walaupun harus diakui pemandu meminta tip kemudian dan kami memberi 50.000). Area kuilnya indah dan dikelilingi oleh banyak toko suvenir dan warung makan kecil. Tiket untuk turis asing adalah 150.000.,positif
+346,Pura Besakih,Karangasem,2026-06-30,5,"Saya menikmati berjalan-jalan di dalam. Bagi wisatawan, Anda dapat mengamati dari luar tetapi hanya doa yang diperbolehkan masuk ke dalam. Jalan menuju kompleks Pura Besakih sebenarnya relatif jauh dari Ubud, sekitar 17 km - 1 jam berkendara dengan tanjakan karena terletak di jalan menuju Gunung Agung,",positif
+347,Pura Besakih,Karangasem,2026-04-22,5,"Kami tidak menyangka Besakih seluas itu! Biaya masuk sudah termasuk transportasi ke tingkat bawah kompleks candi dan pemandu wisata. Pemandu wisata kami fasih berbahasa Inggris, dengan senang hati menjawab pertanyaan-pertanyaan kami, dan menunjukkan rasa hormat terhadap budaya Bali.",positif
+348,Pura Besakih,Karangasem,2026-07-29,3,"Pemandangannya bagus, tapi saat ini sedang ada pekerjaan konstruksi di bagian atas... Meskipun begitu, ini pengalaman sekali seumur hidup. Penduduk setempat masih mengambil foto-foto bagus Anda di gerbang pemandangan.",netral
+349,Pura Besakih,Karangasem,2026-11-07,3,"Biaya masuk kuil yang wajar sudah termasuk bus antar-jemput bersarung dan pemandu, namun pemandu akan meminta tip tambahan di akhir tur. Ada biaya tambahan untuk pemberkatan yang kemudian memungkinkan akses ke kuil yang lebih tinggi.",netral
+350,Pura Besakih,Karangasem,2026-02-11,3,"Lakukan riset tentang biaya/sewa/pemandu wisata, dll. Kami akhirnya membayar lebih untuk sewa, tetapi itu menguntungkan karena istri saya akhirnya membayar sedikit lebih untuk menyimpan sarungnya. Kami menikmati pemandu wisata kami, tetapi berdasarkan ulasan sebelumnya, kami beruntung.",netral
+351,Pura Besakih,Karangasem,2026-11-05,3,"Pengalaman yang menyenangkan secara keseluruhan, tetapi agak terlalu dibesar-besarkan. Baik untuk dikunjungi pertama kali, tidak perlu untuk kedua kalinya. Sulit jika Anda membawa kereta bayi/bayi kecil, banyak tangga, jadi bersiaplah.",netral
+352,Pura Besakih,Karangasem,2026-02-14,3,"Kuil yang sangat bagus, banyak tempat untuk berjalan-jalan dan juga sangat bersih! Ada kegiatan dan dekorasi yang menyenangkan untuk anak-anak, tetapi sedikit mengurangi nuansa religiusnya. Tetap saja sangat bagus dan pemandangan danau serta gunungnya luar biasa.",netral
+353,Pura Besakih,Karangasem,2026-07-03,3,"Kuilnya sangat indah, pemandu wisatanya lumayan, setidaknya saya sempat berfoto dengannya sebanyak 2 kali karena saya pergi sendirian. Akhirnya dia meminta tip, padahal orang-orang sudah memperingatkan saya sebelumnya, itu membuat saya merasa tidak nyaman.",netral
+354,Pura Besakih,Karangasem,2026-08-20,3,"Candi Besakih ""Candi Induk"" ini sungguh menakjubkan. Tempatnya sendiri bagus, tetapi hati-hati dengan orang-orang yang menawarkan jasa foto, karena hasil fotonya tidak sebagus yang kita harapkan dan mereka akan meminta uang dalam jumlah besar.",netral
+355,Pura Besakih,Karangasem,2026-05-12,3,"Terlalu banyak jebakan biaya di kuil ini. Meskipun begitu, kuilnya sangat bagus untuk dikunjungi, dan Kutut, pemandu kami, sangat informatif.",netral
+356,Pura Besakih,Karangasem,2026-05-25,3,"Saya meninggalkan tempat itu dengan sedikit kecewa, mereka bilang kunjungan ke kuil itu 1 jam tetapi kunjungan saya jauh lebih singkat. Sebagai turis, sebenarnya Anda tidak bisa melakukan banyak hal di sana, tetapi saya pikir itu bagus karena artinya kuil itu benar-benar digunakan oleh penduduk setempat, dan mereka telah berhasil menjaga keseimbangan sehingga mereka dapat terus melakukannya.",netral
+357,Pura Besakih,Karangasem,2026-03-13,3,"Kuil itu sendiri benar-benar layak dikunjungi, sangat indah, dan pastinya patut dicicipi. Pemandu wisata kami juga sangat membantu di awal dan memberi kami banyak informasi menarik. Sayangnya, kunjungan tersebut terasa sangat komersial: Hampir di setiap sudut, ada upaya untuk menghasilkan pendapatan tambahan – bahkan foto sederhana pun dikenakan biaya tambahan.",netral
+358,Pura Besakih,Karangasem,2026-08-14,3,"Kuilnya indah, tetapi saat ini sedang dalam perbaikan dan banyak pembangunan, jadi tidak begitu mengesankan. Pemandu wisata mengatakan kepada kami bahwa akan seperti ini selama setahun.",netral
+359,Pura Besakih,Karangasem,2026-03-11,3,"Pemandu wisata dan penyewaan pakaian tradisional sudah termasuk dalam harga. Apa pun yang ditawarkan setelah biaya masuk dikenakan biaya tambahan, tetapi Anda dapat menolaknya.",netral
+360,Pura Besakih,Karangasem,2026-11-04,3,"Candi ini sangat bagus, nilainya 11 dari 10, masalahnya adalah wisatawan asing dipaksa membeli tiket (150.000 IDR per orang) yang sudah termasuk pemandu dan sarung, dan pemandu tersebut merusak seluruh pengalaman.",netral
+361,Pura Besakih,Karangasem,2026-05-17,3,"Jika Anda bukan Hindu, Anda hanya dapat mengunjungi bagian luarnya saja. Kuil ini layak dikunjungi, tetapi setiap turis mengambil 20 foto di setiap sudut. Meskipun sedang musim sepi, masih ada antrean untuk berfoto di tempat-tempat paling ikonik. Seharusnya mereka memasang rantai di bagian bawah tangga agar Anda bisa berfoto selfie tanpa orang lain menghalangi tangga",netral
+362,Pura Besakih,Karangasem,2026-04-30,3,"Kami sangat menikmati tur dan sejarah tentang kuil besar tersebut.Namun, tur sedikit terganggu oleh seorang fotografer yang terlalu bersemangat yang terus-menerus mengganggu kami, yang sedikit merusak suasana.",netral
+363,Pura Besakih,Karangasem,2026-09-28,3,"Candi ini memang megah. Namun, harus diakui bahwa tur ini sedikit terganggu oleh perasaan bahwa turis hanyalah mesin ATM! Setelah membeli tiket (150.000 per orang), kami diberitahu bahwa ada upacara khusus hari ini dan kami harus membeli persembahan (50.000 per orang).",netral
+364,Pura Besakih,Karangasem,2026-09-14,1,"Penipuan total, hindari. Kuil-kuilnya tidak sebagus kuil-kuil lain yang bisa Anda kunjungi. Penuh dengan penipu, kebijakan utamanya adalah ""berdoa jika Anda penduduk lokal atau membayar jika Anda turis"".",negatif
+365,Pura Besakih,Karangasem,2026-02-01,1,"Ini adalah tempat terburuk yang pernah saya kunjungi. Bali memiliki kuil di mana-mana — jika Anda melihat satu, Anda sudah melihat semuanya, dan kuil ini bahkan bukan termasuk yang terbaik. Biaya masuk 150.000 per orang: Anda mendapatkan sarung dan pemandu yang jelas hanya ingin segera menyelesaikan kunjungan, mengabaikan sebagian besar pertanyaan, lalu memberi tahu Anda berapa tip yang harus diberikan.",negatif
+366,Pura Besakih,Karangasem,2026-08-18,1,"Putra (pemandu wisata) tidak memberi kami informasi apa pun, dia terburu-buru dan membuat kami membeli barang-barang mahal, dia menyuruh kami menyewa pakaian tradisional dengan harga jauh lebih tinggi dibandingkan toko lain, dan dia terus berbicara dan menyela kami. Dia lebih banyak menjual barang di tempat itu daripada fokus pada kuil.",negatif
+367,Pura Besakih,Karangasem,2026-02-09,1,"Pengalaman yang mengerikan. Saat kami menginap, mereka menyebutkan bahwa biaya masuk sebenarnya hanya donasi, tetapi sebagai orang asing, mereka memaksa kami membayar 150.000 untuk sesuatu yang tidak ada artinya.",negatif
+368,Pura Besakih,Karangasem,2026-09-04,1,"sangat mahal!!! Biaya masuknya 150 ribu yang katanya sudah termasuk semuanya. Tapi bahkan sebelum masuk, mereka meminta Anda untuk membeli persembahan seharga 50 ribu.",negatif
+369,Pura Besakih,Karangasem,2026-05-10,1,"Pengalaman yang sangat mengecewakan dengan pemandu yang ditugaskan. Sayangnya, pengalaman kami di pura sangat mengecewakan dan membuat kami merasa sangat kecewa.",negatif
+370,Pura Besakih,Karangasem,2026-04-02,1,Kami dipaksa membeli nampan persembahan seharga Rp50.000 per orang sebagai tambahan dari biaya masuk sebesar Rp150.000 per orang. Kami memberi tahu mereka bahwa agama kami tidak mengizinkan kami untuk menyentuh atau melakukan bentuk ritual keagamaan lainnya.,negatif
+371,Pura Besakih,Karangasem,2026-02-23,1,"Tolong jangan kunjungi kuil ini — penipuan turis sepenuhnya! Menurut pengalaman saya, tempat ini sangat sedikit hubungannya dengan spiritualitas dan budaya Bali otentik yang ingin saya temukan. Sebaliknya, tempat ini terasa seperti pasar besar yang dirancang untuk menjual produk kepada turis.",negatif
+372,Pura Besakih,Karangasem,2026-04-08,1,"Tiket 80 lokal dikasi gaet (GX boleh masuk kecuali mau sembahyang ,jadi cuma boleh keliling diluar pagar 😴 + waktu mau sembahyang ternyata disuruh bayar per orang harus 50 GX boleh kurang + Baru naek Belum pulang gaetnya dh nanyain upah upah ... (Ternyata bayar lagi )",negatif
+373,Pura Besakih,Karangasem,2026-10-02,1,"Biasanya saya tidak menulis ulasan untuk tempat seperti ini, tetapi kunjungan saya ke Pura Besakih sangat mengecewakan—dan jujur ​​saja, membuat saya merasa perlu berbagi pengalaman agar orang lain tidak mengalami hal yang sama tanpa persiapan.",negatif
+374,Pura Besakih,Karangasem,2026-11-03,1,"Sangat tidak menyenangkan disisi oknum tourguide nya yang mengantarkan saya, saat ingin tahu sejarah dan detail wisatanya tidak komunikatif dan cenderung diam dan irit banget bicara, apakah SOP nya memang seperti itu? Kalo memang seperti itu ngapain ada tourguide, udah gitu paket include dari tiket yang sudah dibayar.",negatif
+375,Pura Besakih,Karangasem,2026-09-27,1,"Tempat suci ini tidak memiliki daya tarik yang besar. Ini adalah kekecewaan terbesar saya selama perjalanan saya di Bali, kecuali Pura Lempuyang. Setiap persembahan berharga 50.000 rupiah, yang jelas-jelas sangat mahal. Namun, karena kami menggunakan shuttle, kami tidak dapat membeli persembahan di tempat lain.",negatif
+376,Pura Besakih,Karangasem,2026-06-21,1,PENIPUAN PENIPUAN PENIPUAN. JANGAN PERGI KE SINI. Saya membayar biaya masuk 300 ribu. Kemudian seorang wanita bersikeras Anda membayar 50 ribu untuk persembahan yang sebenarnya tidak wajib. Tapi Anda tidak bisa menentukan apa yang wajib.,negatif
+377,Pura Besakih,Karangasem,2026-03-19,1,"Kami sangat kecewa dengan pengalaman kami mengunjungi kuil besar tersebut. Kami sangat berharap dapat mempelajari sejarah dan praktik keagamaan kuil, tetapi kami tidak mempelajari apa pun.",negatif
+378,Pura Besakih,Karangasem,2026-10-02,1,"Pengalaman kami di dekat Pura Gelap di Besakih sangat tidak menyenangkan. Saat menaiki anak tangga pertama menuju kuil, sebelum memasuki area kuil, kami bertemu beberapa fotografer yang sudah memotret pengunjung lain.",negatif
+379,Pura Besakih,Karangasem,2026-03-21,1,Saya tidak keberatan membayar biaya masuk yang sudah termasuk pemandu. Tetapi pemandu lokalnya sangat memaksa dan mendorong Anda untuk membeli banyak hal lain: persembahan doa 50.000 per orang. Persembahan ke kuil 100.000 per orang.,negatif
+380,Pura Besakih,Karangasem,2026-05-18,1,"Pengalaman yang mengecewakan dengan harga 150.000. Mereka membawa Anda naik bus, padahal Anda bisa naik sepeda, dan kemudian mereka menunjukkan kuil-kuil yang belum selesai.",negatif
+381,Pura Besakih,Karangasem,2026-06-15,1,"Sungguh MENGECEWAKAN! Pertama, Anda membayar biaya masuk, yang termasuk perjalanan ke kuil dengan mobil kecil. Saya tidak yakin apakah itu termasuk sarung karena saya membawa sarung saya sendiri",negatif
+382,Pura Besakih,Karangasem,2026-03-12,1,"Kuil yang begitu indah ternyata menjadi kenangan buruk. Saya dan pacar saya menganggapnya indah dan sakral, jadi kami ingin mengunjunginya. Ini adalah pertama kalinya saya mengalami situasi yang begitu keterlaluan di Bali.",negatif
+383,Pura Besakih,Karangasem,2026-05-14,1,Tiket naik shuttle ke atas harganya 150.000 Rp. Anda harus berjalan kaki turun (1 km menuruni bukit melewati kios-kios pedagang). Seluruh kepercayaan dan agama diperlakukan dengan sangat tidak hormat dan sepenuhnya dikomersialkan.,negatif
+384,Pura Besakih,Karangasem,2026-01-28,1,"Jika Anda bukan penduduk lokal, jangan pergi ke sana. Saya rasa sebagian besar turis yang mengunjungi kuil melakukannya untuk mempelajari budaya dan agama mereka, dengan penuh hormat, terutama kuil ini, yang agak jauh.",negatif
+385,Pura Besakih,Karangasem,2026-10-25,1,"INI ADALAH PENIPUAN YANG TERUS-MENERUS… Kuil ini sangat besar dan indah, tidak diragukan lagi, tetapi kehilangan keajaiban, pesona, dan kesuciannya karena telah diubah menjadi bisnis. Biaya masuknya adalah 150.000 rupee, yang memang benar. Termasuk sarung, transportasi ke kuil, dan pemandu. Kemudian sirkus dimulai.",negatif
+386,Pura Besakih,Karangasem,2026-04-29,1,"Mereka memaksa Anda untuk menggunakan pemandu (yang tidak menjelaskan apa pun) dan kemudian, di atas itu semua, mereka meminta tip di akhir. Anda tidak bisa pergi ke mana pun sendirian. Anda tidak bisa masuk ke dalam apa pun. Anda hanya bisa berjalan-jalan dari kejauhan. 150.000 per orang, Anda membayar jumlah yang sangat mahal",negatif
+387,Pura Besakih,Karangasem,2026-06-15,1,"Biaya masuknya 150.000 rupiah, termasuk peminjaman sarung dan pemandu untuk tur. Masih tergolong mahal untuk sebuah pura di Bali, jika dipikir-pikir. Begitu masuk, kami dipaksa membeli sedekah seharga 50.000 rupiah!!! Tidak dapat diterima. Karena alasan pribadi, saya tidak mau. Berapa pun harganya! Terutama ketika saya melihat harganya. Tidak dapat diterima.",negatif
+388,Pura Besakih,Karangasem,2026-06-23,1,"Pengalaman yang benar-benar mengerikan! Hindari dengan segala cara! Menggunakan kuil yang begitu bergengsi dan sakral, dan agama itu sendiri, untuk bisnis yang terang-terangan dan tidak tahu malu sungguh menjijikkan dan sangat tidak menghormati!",negatif
+389,Pura Besakih,Karangasem,2026-02-19,1,"Kunjungan yang jujur ​​saja mengecewakan. Bukan karena kuilnya sendiri, yang indah untuk dilihat, tetapi karena bisnis yang telah berkembang di sana. Biaya masuknya adalah 150.000 rupee per orang, yang sudah jauh lebih mahal daripada kuil lain mana pun",negatif
+390,Pura Besakih,Karangasem,2026-07-10,1,"Biaya masuknya sangat mahal untuk apa yang Anda lihat. Hampir semua kuil hanya diperuntukkan bagi penduduk setempat untuk berdoa (dapat dimengerti), jadi Anda sebenarnya membayar untuk berjalan-jalan di sekitar halaman kuil dan ditawari berbagai barang setiap beberapa meter.",negatif
+391,Pura Besakih,Karangasem,2026-02-20,1,"Saya memberikan satu bintang bukan karena kuilnya sendiri, yang tetap indah untuk dilihat, tetapi karena sangat berorientasi pada turis... Anda membayar 300 ribu untuk masuk dengan pemandu yang terburu-buru mengajak Anda berkeliling karena dia sedang tergesa-gesa, memaksa Anda untuk membeli suvenir, dan kemudian meminta tip sebelum pergi. Ini benar-benar jebakan turis, seperti di tempat-tempat lain pada umumnya.",negatif
+392,Pura Besakih,Karangasem,2026-04-17,1,"Ini bukan kuil, ini pasar. Empat tahun lalu tidak seperti ini. Biaya masuknya 150.000 rupee. Seorang pemandu akan masuk dan mencoba meminta tip dari Anda sejak awal. (Kami menolak dan menjelajah sendiri.) Kuil tersebut sebagian sedang direnovasi.",negatif
+393,Pura Besakih,Karangasem,2026-04-11,1,"Kuilnya lumayan. Tapi hanya itu saja. Selebihnya, mereka berusaha memeras uang dari turis di setiap kesempatan. Bahkan pemandu wisata pun ingin menggandakan tipnya. Sangat, sangat kurang ajar. Saya hampir tidak percaya, apalagi di sebuah kuil. Tidak direkomendasikan.",negatif
+394,Pura Besakih,Karangasem,2026-07-24,1,"Turis diperlakukan seperti sapi perah. Anda membayar 150.000 franc CFA per orang untuk pemandu, yang sangat besar, dan di atas itu, sebelum Anda ditugaskan seorang pemandu, mereka dengan jelas memberi tahu Anda bahwa Anda HARUS memberi tip kepada mereka",negatif
+395,Pura Besakih,Karangasem,2026-04-21,1,"saya tidak menikmati harus membayar hampir semuanya: parkir, tiket masuk, persembahan, dan tip. Biaya tunggal yang mencakup semuanya akan membuat pengalaman jauh lebih menyenangkan dan transparan. Rasanya aspek komersial telah mengalahkan suasana spiritual, sehingga sulit untuk sepenuhnya bersantai, merenung, dan menghargai tempat tersebut.",negatif
+396,Pura Besakih,Karangasem,2026-01-11,1,"Tempat yang sangat ramai wisatawan, Anda perlu menyewa pemandu dan membeli tiket seharga 150.000 IDR. Mereka mencoba menjual berbagai macam barang di sepanjang jalan, yang benar-benar merusak kesenangan. Harganya terlalu tinggi, misalnya bir seharga 50 IDR itu mahal. Tapi kuilnya bagus… tidak istimewa. Hanya bagus.",negatif
+397,Pura Besakih,Karangasem,2026-09-24,1,Sangat menyedihkan melihat setiap permukaan yang tersedia dilapisi semen untuk memaksimalkan lalu lintas wisatawan. Hasilnya adalah hutan beton; sebuah pulau panas yang membuatnya tak tertahankan di musim kemarau.,negatif
+398,Pura Besakih,Karangasem,2026-03-18,1,"Pengalaman yang menarik, tetapi pemandu agak kurang antusias sehingga kami harus mengajukan pertanyaan. Beberapa informasi dasar tentang situs, sejarah, dan kepentingannya akan lebih baik jika diberikan sebelum tur.",negatif
+399,Pura Besakih,Karangasem,2026-05-16,1,"Aku tidak tahu bagaimana ini bisa terjadi padaku karena biasanya aku membaca ulasan Google tentang suatu tempat. Aku berharap aku melakukannya sebelum datang ke sini. Biaya masuk 150 ribu menurutku wajar. Begitu mereka memberitahuku bahwa pemandu wajib, aku sudah tahu apa yang akan terjadi. Setiap beberapa langkah, orang-orang meminta-minta atau mencoba menjual suvenir plastik buatan Tiongkok yang mahal.",negatif

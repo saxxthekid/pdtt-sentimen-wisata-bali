@@ -1,47 +1,47 @@
 == NaiveBayes ==
               precision    recall  f1-score   support
 
-     negatif       1.00      1.00      1.00        25
-      netral       1.00      1.00      1.00        13
-     positif       1.00      1.00      1.00        46
+     negatif       0.61      0.82      0.70        33
+      netral       0.00      0.00      0.00        15
+     positif       0.69      0.78      0.74        32
 
-    accuracy                           1.00        84
-   macro avg       1.00      1.00      1.00        84
-weighted avg       1.00      1.00      1.00        84
+    accuracy                           0.65        80
+   macro avg       0.44      0.53      0.48        80
+weighted avg       0.53      0.65      0.58        80
 
 ['negatif' 'netral' 'positif']
-[[25  0  0]
- [ 0 13  0]
- [ 0  0 46]]
+[[27  0  6]
+ [10  0  5]
+ [ 7  0 25]]
 
 == LinearSVC ==
               precision    recall  f1-score   support
 
-     negatif       1.00      1.00      1.00        25
-      netral       1.00      1.00      1.00        13
-     positif       1.00      1.00      1.00        46
+     negatif       0.69      0.76      0.72        33
+      netral       0.45      0.33      0.38        15
+     positif       0.73      0.75      0.74        32
 
-    accuracy                           1.00        84
-   macro avg       1.00      1.00      1.00        84
-weighted avg       1.00      1.00      1.00        84
+    accuracy                           0.68        80
+   macro avg       0.63      0.61      0.62        80
+weighted avg       0.66      0.68      0.67        80
 
 ['negatif' 'netral' 'positif']
-[[25  0  0]
- [ 0 13  0]
- [ 0  0 46]]
+[[25  3  5]
+ [ 6  5  4]
+ [ 5  3 24]]
 
 == LogisticRegression ==
               precision    recall  f1-score   support
 
-     negatif       1.00      1.00      1.00        25
-      netral       1.00      1.00      1.00        13
-     positif       1.00      1.00      1.00        46
+     negatif       0.73      0.73      0.73        33
+      netral       0.47      0.53      0.50        15
+     positif       0.77      0.72      0.74        32
 
-    accuracy                           1.00        84
-   macro avg       1.00      1.00      1.00        84
-weighted avg       1.00      1.00      1.00        84
+    accuracy                           0.69        80
+   macro avg       0.65      0.66      0.66        80
+weighted avg       0.69      0.69      0.69        80
 
 ['negatif' 'netral' 'positif']
-[[25  0  0]
- [ 0 13  0]
- [ 0  0 46]]
+[[24  5  4]
+ [ 4  8  3]
+ [ 5  4 23]]

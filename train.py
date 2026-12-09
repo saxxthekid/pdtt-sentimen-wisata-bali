@@ -43,6 +43,23 @@ for nama, m in MODELS.items():
     cms.append(f'== {nama} ==\n{classification_report(te["sentimen"], p, zero_division=0)}\n{m.classes_}\n{confusion_matrix(te["sentimen"], p, labels=m.classes_)}\n')
 res = pd.DataFrame(hasil); print(res); res.to_csv('docs/hasil_model.csv', index=False)
 open('docs/confusion_matrix.txt', 'w', encoding='utf-8').write('\n'.join(cms)); print('\n'.join(cms))
-best = res.sort_values('f1_macro', ascending=False).iloc[0]['model']
-joblib.dump({'model': fitted[best], 'tfidf': tf, 'steps': best_steps, 'nama': best}, 'models/sentiment.joblib')
-print('Model terbaik disimpan:', best)
+best = res.sort_values('f1_macro', ascending=False).iloc[0]['model']; best_f1 = res['f1_macro'].max()
+final = dict(model=fitted[best], tfidf=tf, steps=best_steps, nama=best)
+
+# 3) Hyperparameter tuning (GridSearchCV, validasi silang 5-fold di data latih saja)
+from sklearn.model_selection import GridSearchCV
+from sklearn.pipeline import Pipeline
+txt_tr = tr['ulasan'].apply(lambda t: preprocess(t, best_steps)); txt_te = te['ulasan'].apply(lambda t: preprocess(t, best_steps))
+pipe = Pipeline([('tfidf', TfidfVectorizer(min_df=2)), ('clf', LogisticRegression(max_iter=1000, class_weight='balanced'))])
+gs = GridSearchCV(pipe, {'tfidf__ngram_range': [(1, 1), (1, 2)], 'clf__C': [0.1, 1, 10, 100]}, scoring='f1_macro', cv=5).fit(txt_tr, tr['sentimen'])
+p_t = gs.predict(txt_te); f1_t = precision_recall_fscore_support(te['sentimen'], p_t, average='macro', zero_division=0)[2]
+print('Tuning:', gs.best_params_, 'F1 macro uji =', round(f1_t, 4), '(sebelum tuning:', best_f1, ')')
+pd.DataFrame([dict(parameter_terbaik=str(gs.best_params_), f1_cv=round(gs.best_score_, 4), f1_uji_setelah=round(f1_t, 4), f1_uji_sebelum=best_f1, model_dasar='LogisticRegression')]).to_csv('docs/hasil_tuning.csv', index=False)
+if f1_t > best_f1:
+    final = dict(model=gs.best_estimator_.named_steps['clf'], tfidf=gs.best_estimator_.named_steps['tfidf'], steps=best_steps, nama='LogisticRegression (tuned)')
+
+# 4) Analisis kesalahan: ulasan uji yang salah diprediksi
+pred = final['model'].predict(final['tfidf'].transform(txt_te))
+err = te.assign(prediksi=pred); err = err[err['sentimen'] != err['prediksi']][['objek', 'rating', 'ulasan', 'sentimen', 'prediksi']]
+err.to_csv('docs/analisis_kesalahan.csv', index=False, encoding='utf-8'); print('Salah prediksi:', len(err), 'dari', len(te), '-> docs/analisis_kesalahan.csv')
+joblib.dump(final, 'models/sentiment.joblib'); print('Model final disimpan:', final['nama'])

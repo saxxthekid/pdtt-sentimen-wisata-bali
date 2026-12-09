@@ -1,0 +1,2 @@
+parameter_terbaik,f1_cv,f1_uji_setelah,f1_uji_sebelum,model_dasar
+"{'clf__C': 10, 'tfidf__ngram_range': (1, 1)}",0.6084,0.6149,0.6564,LogisticRegression

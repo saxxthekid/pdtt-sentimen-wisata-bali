@@ -1,4 +1,4 @@
 model,akurasi,presisi,recall,f1_macro,waktu_latih_s,waktu_prediksi_s
-NaiveBayes,1.0,1.0,1.0,1.0,0.0013,0.0001
-LinearSVC,1.0,1.0,1.0,1.0,0.0022,0.0002
-LogisticRegression,1.0,1.0,1.0,1.0,0.0049,0.0002
+NaiveBayes,0.65,0.436,0.5331,0.4789,0.0016,0.0002
+LinearSVC,0.675,0.6254,0.6136,0.6159,0.0063,0.0002
+LogisticRegression,0.6875,0.6548,0.6598,0.6564,0.0117,0.0002
