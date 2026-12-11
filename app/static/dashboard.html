@@ -1,32 +1,132 @@
-<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dashboard Sentimen Wisata Bali</title><link rel="stylesheet" href="style.css">
-<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script></head><body>
-<header><b>Sentimen Wisata Bali</b><a href="/">Prediksi ulasan</a><a href="/dashboard.html">Dashboard</a></header>
-<main><h1>Dashboard Dinas Pariwisata</h1>
-<div class="grid"><div class="card"><div class="big" id="tot">-</div><div class="mut">total ulasan</div></div>
-<div class="card"><div class="big" id="neg">-</div><div class="mut">ulasan negatif</div></div></div>
-<div class="card"><h2>Rekomendasi: objek yang perlu dievaluasi (3 bulan terakhir)</h2><div class="wrap"><table id="rek"></table></div></div>
-<div class="grid"><div class="card"><h2>Proporsi sentimen per objek</h2><canvas id="c1"></canvas></div>
-<div class="card"><h2>Tren bulanan</h2><canvas id="c2"></canvas></div>
-<div class="card"><h2>Aspek keluhan terbanyak</h2><canvas id="c3"></canvas></div>
-<div class="card"><h2>Kata dominan pada keluhan</h2><div id="cloud"></div></div></div>
-<p id="err" class="mut"></p></main>
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard Sentimen Wisata Bali</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+<header class="band">
+  <div class="band-in">
+    <div class="bar-row">
+      <a class="brand" href="/">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="26" cy="14" r="5" fill="#e0a93c"/><path d="M4 27c4-4 7-4 10 0s6 4 10 0 7-4 12 0v9H4z" fill="#0f6b61"/><path d="M4 31c4-3 7-3 10 0s6 3 10 0 7-3 12 0v5H4z" fill="#14806f"/></svg>
+        <span>Sentimen Wisata Bali<small>Analisis ulasan wisatawan</small></span>
+      </a>
+      <nav aria-label="Menu utama"><a href="/">Prediksi ulasan</a><a href="/dashboard.html">Dashboard</a></nav>
+    </div>
+    <section class="hero">
+      <span class="eyebrow">Untuk Dinas Pariwisata</span>
+      <h1>Dashboard <em>Dinas Pariwisata</em></h1>
+      <p>Ringkasan sentimen ulasan wisatawan, keluhan yang paling sering muncul, dan objek wisata yang sebaiknya dievaluasi lebih dulu.</p>
+    </section>
+  </div>
+  <svg class="art" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs><radialGradient id="glow"><stop offset="0" stop-color="#f6c557" stop-opacity=".55"/><stop offset="1" stop-color="#f6c557" stop-opacity="0"/></radialGradient></defs>
+  <g class="scene"><circle cx="1010" cy="150" r="210" fill="url(#glow)"/>
+  <circle cx="1010" cy="150" r="46" fill="#f6c557"/>
+  <path d="M0 240 L200 165 L320 205 L520 105 L650 192 L830 148 L1010 220 L1200 160 L1440 232 V320 H0Z" fill="#0a4a45" opacity=".85"/>
+  <path d="M1100 300V250h10v-14h10v-12h10v-10h8V300zM1280 300V250h-10v-14h-10v-12h-10v-10h-8V300z" fill="#07352f"/>
+  <path d="M0 272C240 236 430 304 720 264S1200 230 1440 270V320H0Z" fill="#14705f"/>
+  <path d="M0 294C300 262 520 318 860 286S1250 262 1440 292V320H0Z" fill="#1b8a70"/>
+  </g>
+  <path class="bg" d="M0 310C360 288 700 322 1010 305S1330 292 1440 307V320H0Z"/>
+</svg>
+</header>
+
+<main>
+  <p id="err" class="notice bad" role="alert" hidden></p>
+
+  <section class="kpis" aria-label="Ringkasan">
+    <div class="card kpi k-tot"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><div class="big sk" id="tot">0000</div><div class="mut">Total ulasan</div></div>
+    <div class="card kpi k-neg"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 16c1-1.6 2.4-2.4 4-2.4s3 .8 4 2.4M9 9.5h.01M15 9.5h.01"/></svg></div><div class="big sk" id="neg">000</div><div class="mut">Ulasan negatif</div><span class="sub neg" id="negpct" hidden></span></div>
+    <div class="card kpi k-pos"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 1.6 2.400 2.400 4 2.400s3-.8 4-2.400M9 9.500h.01M15 9.500h.01"/></svg></div><div class="big sk" id="pos">000</div><div class="mut">Ulasan positif</div><span class="sub pos" id="pospct" hidden></span></div>
+    <div class="card kpi k-pri"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></div><div class="big sk" id="pri">0</div><div class="mut">Objek prioritas tinggi</div><span class="sub acc" id="pritxt" hidden></span></div>
+  </section>
+
+  <div class="stack">
+    <section class="card">
+      <h2>Rekomendasi: objek yang perlu dievaluasi <span class="mut" style="font-weight:500;font-family:inherit;font-size:.9rem">(3 bulan terakhir)</span></h2>
+      <div class="wrap"><table id="rek"><tbody><tr><td class="empty">Memuat data...</td></tr></tbody></table></div>
+    </section>
+
+    <div class="grid">
+      <section class="card"><h2>Proporsi sentimen per objek</h2><div class="chart"><canvas id="c1" role="img" aria-label="Diagram batang proporsi sentimen per objek wisata"></canvas></div></section>
+      <section class="card"><h2>Tren bulanan</h2><div class="chart"><canvas id="c2" role="img" aria-label="Grafik garis jumlah ulasan per bulan menurut sentimen"></canvas></div></section>
+      <section class="card"><h2>Aspek keluhan terbanyak</h2><div class="chart"><canvas id="c3" role="img" aria-label="Diagram batang aspek keluhan terbanyak"></canvas></div></section>
+      <section class="card"><h2>Kata dominan pada keluhan</h2><div id="cloud"><span class="mut" style="font-weight:500">Memuat data...</span></div></section>
+    </div>
+  </div>
+</main>
+<footer>Proyek PDTT Kasus 1: Analisis Sentimen Ulasan Objek Wisata Bali</footer>
+
 <script>
-const C={positif:'#2e9e6b',netral:'#9aa5b1',negatif:'#d64545'},S=['positif','netral','negatif'];
+const $=id=>document.getElementById(id);
+document.querySelectorAll('nav a').forEach(a=>{if(a.pathname===location.pathname)a.setAttribute('aria-current','page')});
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const S=['positif','netral','negatif'];
 const sum=(a,f)=>a.filter(f).reduce((x,y)=>x+y.n,0);
-(async()=>{try{
-const [s,r]=await Promise.all(['/api/stats','/api/recommendations'].map(u=>fetch(u).then(x=>{if(!x.ok)throw 0;return x.json()})));
-tot.textContent=sum(s.per_objek,()=>1);neg.textContent=sum(s.per_objek,d=>d.sentimen==='negatif');
-const objs=[...new Set(s.per_objek.map(d=>d.objek))];
-new Chart(c1,{type:'bar',data:{labels:objs,datasets:S.map(k=>({label:k,backgroundColor:C[k],data:objs.map(o=>sum(s.per_objek,d=>d.objek===o&&d.sentimen===k))}))},options:{scales:{x:{stacked:true},y:{stacked:true}}}});
-const bl=[...new Set(s.tren.map(d=>d.bulan))];
-new Chart(c2,{type:'line',data:{labels:bl,datasets:S.map(k=>({label:k,borderColor:C[k],data:bl.map(b=>sum(s.tren,d=>d.bulan===b&&d.sentimen===k))}))}});
-const as=[...new Set(s.aspek.map(d=>d.aspek))];
-new Chart(c3,{type:'bar',data:{labels:as,datasets:[{label:'keluhan',backgroundColor:C.negatif,data:as.map(a=>sum(s.aspek,d=>d.aspek===a))}]},options:{indexAxis:'y'}});
-const mx=s.kata.length?s.kata[0][1]:1;
-s.kata.forEach(([w,n])=>{const e=document.createElement('span');e.textContent=w;e.style.fontSize=(0.9+1.6*n/mx)+'rem';cloud.append(e)});
-const hd=['Objek','Kabupaten','Ulasan','% negatif','Prioritas','Aspek dominan','Saran'];
-rek.innerHTML='<tr>'+hd.map(x=>'<th>'+x+'</th>').join('')+'</tr>';
-r.forEach(d=>{const tr=rek.insertRow();[d.objek,d.kabupaten,d.n,d.persen_negatif+'%',d.prioritas,d.aspek_dominan.join(', ')||'-',d.saran].forEach(v=>tr.insertCell().textContent=v)});
-}catch(e){err.textContent='Data belum bisa dimuat. Pastikan MongoDB terhubung dan python seed.py sudah dijalankan.'}})();
-</script></body></html>
+const fmt=n=>n.toLocaleString('id-ID');
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+
+function setKpi(id,val){const e=$(id);e.classList.remove('sk');e.textContent=val}
+
+(async()=>{
+ try{
+  const [s,r]=await Promise.all(['/api/stats','/api/recommendations'].map(u=>fetch(u).then(x=>{if(!x.ok)throw new Error(x.status);return x.json()})));
+  const C={positif:css('--pos'),netral:css('--net'),negatif:css('--neg')};
+  Chart.defaults.color=css('--mut');Chart.defaults.borderColor=css('--line');Chart.defaults.font.family=getComputedStyle(document.body).fontFamily;
+  const legend={position:'bottom',labels:{usePointStyle:true,boxWidth:8,padding:16}};
+  const base={responsive:true,maintainAspectRatio:false,plugins:{legend}};
+
+  const total=sum(s.per_objek,()=>1),neg=sum(s.per_objek,d=>d.sentimen==='negatif'),pos=sum(s.per_objek,d=>d.sentimen==='positif');
+  setKpi('tot',fmt(total));setKpi('neg',fmt(neg));setKpi('pos',fmt(pos));
+  if(total){$('negpct').textContent=(100*neg/total).toFixed(1)+'% dari total';$('negpct').hidden=false;$('pospct').textContent=(100*pos/total).toFixed(1)+'% dari total';$('pospct').hidden=false}
+  const tinggi=r.filter(d=>d.prioritas==='Tinggi');
+  setKpi('pri',tinggi.length);
+  $('pritxt').textContent=tinggi.length?tinggi.slice(0,2).map(d=>d.objek).join(', ')+(tinggi.length>2?' dst.':''):'Tidak ada';$('pritxt').hidden=false;
+
+  const objs=[...new Set(s.per_objek.map(d=>d.objek))];
+  new Chart($('c1'),{type:'bar',data:{labels:objs,datasets:S.map(k=>({label:k[0].toUpperCase()+k.slice(1),backgroundColor:C[k],borderRadius:4,data:objs.map(o=>sum(s.per_objek,d=>d.objek===o&&d.sentimen===k))}))},options:{...base,scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,beginAtZero:true}}}});
+  const bl=[...new Set(s.tren.map(d=>d.bulan))];
+  new Chart($('c2'),{type:'line',data:{labels:bl,datasets:S.map(k=>({label:k[0].toUpperCase()+k.slice(1),borderColor:C[k],backgroundColor:C[k],tension:.3,pointRadius:3,data:bl.map(b=>sum(s.tren,d=>d.bulan===b&&d.sentimen===k))}))},options:{...base,interaction:{mode:'index',intersect:false},scales:{x:{grid:{display:false}},y:{beginAtZero:true}}}});
+  const as=[...new Set(s.aspek.map(d=>d.aspek))].map(a=>[a,sum(s.aspek,d=>d.aspek===a)]).sort((x,y)=>y[1]-x[1]);
+  new Chart($('c3'),{type:'bar',data:{labels:as.map(x=>x[0]),datasets:[{label:'Keluhan',backgroundColor:C.negatif,borderRadius:4,data:as.map(x=>x[1])}]},options:{...base,indexAxis:'y',plugins:{legend:{display:false}},scales:{y:{grid:{display:false}},x:{beginAtZero:true}}}});
+
+  const cloud=$('cloud');cloud.replaceChildren();
+  if(!s.kata.length)cloud.append(el('p','empty','Belum ada keluhan.'));
+  const mx=s.kata.length?s.kata[0][1]:1;
+  s.kata.forEach(([w,n])=>{const e=el('span','',w);e.title=n+' kali';e.style.fontSize=(0.9+1.6*n/mx)+'rem';cloud.append(e)});
+
+  const tb=$('rek');tb.replaceChildren();
+  const hd=['Objek','Ulasan','% negatif','Prioritas','Aspek dominan','Saran'];
+  const th=tb.createTHead().insertRow();hd.forEach(x=>th.append(el('th','',x)));
+  const body=tb.createTBody();
+  if(!r.length){const row=body.insertRow(),c=row.insertCell();c.colSpan=hd.length;c.className='empty';c.textContent='Belum ada data rekomendasi.'}
+  r.forEach(d=>{
+    const row=body.insertRow();
+    const c1=row.insertCell();c1.className='obj';
+    const who=el('div','who'),im=el('img','thumb');im.alt='';im.loading='lazy';im.onerror=()=>im.remove();im.src='img/'+d.objek.toLowerCase().replace(/\s+/g,'-')+'.jpg';
+    const nm=el('div');nm.append(document.createTextNode(d.objek),el('small','',d.kabupaten));who.append(im,nm);c1.append(who);
+    row.insertCell().textContent=fmt(d.n);
+    const c3=row.insertCell(),p=el('div','pct'),b=el('div','bar'),i=el('i');i.style.width=Math.min(100,d.persen_negatif)+'%';b.append(i);p.append(b,el('b','',d.persen_negatif+'%'));c3.append(p);
+    const c4=row.insertCell();c4.append(el('span','prio '+d.prioritas.toLowerCase(),d.prioritas));
+    row.insertCell().textContent=d.aspek_dominan.join(', ')||'-';
+    row.insertCell().textContent=d.saran;
+  });
+ }catch(e){
+  const er=$('err');er.hidden=false;er.textContent='Data belum bisa dimuat. Pastikan MongoDB terhubung dan python seed.py sudah dijalankan.';
+  ['tot','neg','pos','pri'].forEach(id=>{const x=$(id);x.classList.remove('sk');x.textContent='-'});
+  $('rek').replaceChildren(Object.assign(document.createElement('tbody'),{innerHTML:'<tr><td class="empty">Belum ada data.</td></tr>'}));
+  $('cloud').replaceChildren(el('p','empty','Belum ada data.'));
+  document.querySelectorAll('.chart').forEach(c=>c.replaceWith(el('p','empty','Belum ada data.')));
+ }
+})();
+</script>
+<script src="hero.js" defer></script>
+</body>
+</html>
