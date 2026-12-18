@@ -73,8 +73,8 @@ SARAN = {'kebersihan': 'tambah petugas kebersihan dan tempat sampah', 'harga': '
          'akses': 'perbaiki jalan dan papan petunjuk', 'parkir': 'tata ulang pengelolaan parkir', 'lainnya': 'telaah keluhan umum'}
 
 @app.get('/api/recommendations')  # 4. objek yang perlu dievaluasi (3 bulan terakhir)
-def recommendations():
-    since = datetime.now(timezone.utc) - timedelta(days=90)
+def recommendations(hari: int = 90):
+    since = datetime.now(timezone.utc) - timedelta(days=max(7, min(hari, 730)))
     rows = pipeline([{'$match': {'tanggal': {'$gte': since}}},
                      {'$group': {'_id': {'objek': '$objek', 'kabupaten': '$kabupaten', 'sentimen': '$sentimen'}, 'n': {'$sum': 1}}}])
     asp = pipeline([{'$match': {'tanggal': {'$gte': since}, 'sentimen': 'negatif'}}, {'$unwind': '$aspek'},
@@ -92,5 +92,30 @@ def recommendations():
         out.append(dict(objek=objek, kabupaten=kab, n=a['n'], persen_negatif=p, prioritas=prio, aspek_dominan=top,
                         saran=('Evaluasi: ' + '; '.join(SARAN[x] for x in top)) if top and prio != 'Rendah' else 'Pertahankan kualitas layanan'))
     return sorted(out, key=lambda x: -x['persen_negatif'])
+
+
+def agg_r(p): return db_call(lambda: list(db.reviews.aggregate(p)))
+JOIN = [{'$lookup': {'from': 'reviews', 'localField': 'review_id', 'foreignField': '_id', 'as': 'r'}}, {'$unwind': '$r'}]
+
+def kata_teratas(sent, n=18):
+    ids = [x['review_id'] for x in db_call(lambda: list(db.predictions.find({'sentimen': sent}, {'review_id': 1}).limit(3000)))]
+    teks = db_call(lambda: list(db.reviews.find({'_id': {'$in': ids}}, {'ulasan': 1})))
+    c = Counter(w for t in teks for w in ml.preprocess(t['ulasan'], ('clean', 'slang', 'stop')).split() if len(w) > 3 and w != 'tidak')
+    return c.most_common(n)
+
+@app.get('/api/insights')  # 5. statistik detail: rating, panjang ulasan, kata per sentimen, ulasan terbaru
+def insights():
+    r2 = lambda v: round(v, 2) if v is not None else None
+    per_objek = agg_r([{'$group': {'_id': {'objek': '$objek', 'kabupaten': '$kabupaten'}, 'n': {'$sum': 1}, 'rating': {'$avg': '$rating'},
+                                   'kata': {'$avg': {'$size': {'$split': ['$ulasan', ' ']}}}}}, {'$sort': {'_id.kabupaten': 1, '_id.objek': 1}}])
+    dist = agg_r([{'$group': {'_id': '$rating', 'n': {'$sum': 1}}}, {'$sort': {'_id': 1}}])
+    per_sent = pipeline(JOIN + [{'$group': {'_id': '$sentimen', 'n': {'$sum': 1}, 'rating': {'$avg': '$r.rating'}, 'skor': {'$avg': '$skor'},
+                                            'kata': {'$avg': {'$size': {'$split': ['$r.ulasan', ' ']}}}}}])
+    terbaru = pipeline([{'$sort': {'tanggal': -1}}, {'$limit': 30}] + JOIN + [{'$project': {'_id': 0, 'objek': 1, 'sentimen': 1, 'skor': 1, 'aspek': 1,
+                        'tanggal': {'$dateToString': {'format': '%Y-%m-%d', 'date': '$tanggal'}}, 'ulasan': '$r.ulasan', 'rating': '$r.rating'}}])
+    return {'per_objek': [{**x['_id'], 'n': x['n'], 'rating': r2(x['rating']), 'kata': r2(x['kata'])} for x in per_objek],
+            'rating': [{'rating': x['_id'], 'n': x['n']} for x in dist],
+            'per_sentimen': [{'sentimen': x['_id'], 'n': x['n'], 'rating': r2(x['rating']), 'kata': r2(x['kata']), 'skor': r2(x['skor'])} for x in per_sent],
+            'kata_positif': kata_teratas('positif'), 'kata_negatif': kata_teratas('negatif'), 'terbaru': terbaru}
 
 app.mount('/', StaticFiles(directory='app/static', html=True), name='static')

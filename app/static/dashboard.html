@@ -6,7 +6,9 @@
 <title>Dashboard Sentimen Wisata Bali</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="img/logo/favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="interaktif.css">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 </head>
 <body>
@@ -14,7 +16,7 @@
   <div class="band-in">
     <div class="bar-row">
       <a class="brand" href="/">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="26" cy="14" r="5" fill="#e0a93c"/><path d="M4 27c4-4 7-4 10 0s6 4 10 0 7-4 12 0v9H4z" fill="#0f6b61"/><path d="M4 31c4-3 7-3 10 0s6 3 10 0 7-3 12 0v5H4z" fill="#14806f"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true"><rect x="6" y="6" width="108" height="108" rx="26" fill="#235347"/><circle cx="60" cy="66" r="11" fill="#e0a93c"/><polygon points="24,100 24,70 30,70 30,58 36,58 36,46 42,46 42,34 48,34 48,100" fill="#daf1de"/><polygon points="96,100 96,70 90,70 90,58 84,58 84,46 78,46 78,34 72,34 72,100" fill="#daf1de"/><rect x="18" y="100" width="84" height="6" rx="3" fill="#daf1de"/></svg>
         <span>Sentimen Wisata Bali<small>Analisis ulasan wisatawan</small></span>
       </a>
       <nav aria-label="Menu utama"><a href="/">Prediksi ulasan</a><a href="/dashboard.html">Dashboard</a></nav>
@@ -40,93 +42,169 @@
 
 <main>
   <p id="err" class="notice bad" role="alert" hidden></p>
-
+  <section class="card filters" aria-label="Filter dashboard">
+    <div class="fg"><label for="fo">Objek wisata</label><select id="fo"><option value="">Semua objek</option></select></div>
+    <div class="fg"><span class="fl" id="fsl">Sentimen</span>
+      <div class="seg" id="fs" role="group" aria-labelledby="fsl"><button type="button" data-s="" aria-pressed="true">Semua</button><button type="button" data-s="positif" aria-pressed="false">Positif</button><button type="button" data-s="netral" aria-pressed="false">Netral</button><button type="button" data-s="negatif" aria-pressed="false">Negatif</button></div></div>
+    <button type="button" class="ghost" id="reset">Atur ulang</button>
+    <p id="fstate" class="mut" aria-live="polite"></p>
+  </section>
   <section class="kpis" aria-label="Ringkasan">
     <div class="card kpi k-tot"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></div><div class="big sk" id="tot">0000</div><div class="mut">Total ulasan</div></div>
     <div class="card kpi k-neg"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 16c1-1.6 2.4-2.4 4-2.4s3 .8 4 2.4M9 9.5h.01M15 9.5h.01"/></svg></div><div class="big sk" id="neg">000</div><div class="mut">Ulasan negatif</div><span class="sub neg" id="negpct" hidden></span></div>
     <div class="card kpi k-pos"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14c1 1.6 2.400 2.400 4 2.400s3-.8 4-2.400M9 9.500h.01M15 9.500h.01"/></svg></div><div class="big sk" id="pos">000</div><div class="mut">Ulasan positif</div><span class="sub pos" id="pospct" hidden></span></div>
     <div class="card kpi k-pri"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg></div><div class="big sk" id="pri">0</div><div class="mut">Objek prioritas tinggi</div><span class="sub acc" id="pritxt" hidden></span></div>
   </section>
-
   <div class="stack">
     <section class="card">
-      <h2>Rekomendasi: objek yang perlu dievaluasi <span class="mut" style="font-weight:500;font-family:inherit;font-size:.9rem">(3 bulan terakhir)</span></h2>
+      <h2>Rekomendasi: objek yang perlu dievaluasi <span class="mut sm" id="rgl">(3 bulan terakhir)</span></h2>
+      <div class="toolbar"><div class="seg" id="rg" role="group" aria-label="Rentang waktu rekomendasi"><button type="button" data-h="90" aria-pressed="true">3 bulan</button><button type="button" data-h="180" aria-pressed="false">6 bulan</button><button type="button" data-h="365" aria-pressed="false">12 bulan</button></div><div class="seg" id="pf" role="group" aria-label="Filter prioritas"><button type="button" data-p="" aria-pressed="true">Semua</button><button type="button" data-p="Tinggi" aria-pressed="false">Tinggi</button><button type="button" data-p="Sedang" aria-pressed="false">Sedang</button><button type="button" data-p="Rendah" aria-pressed="false">Rendah</button></div>
+      <span class="mut sm">Klik judul kolom untuk mengurutkan, klik baris untuk menyorot objek.</span></div>
       <div class="wrap"><table id="rek"><tbody><tr><td class="empty">Memuat data...</td></tr></tbody></table></div>
     </section>
-
     <div class="grid">
-      <section class="card"><h2>Proporsi sentimen per objek</h2><div class="chart"><canvas id="c1" role="img" aria-label="Diagram batang proporsi sentimen per objek wisata"></canvas></div></section>
-      <section class="card"><h2>Tren bulanan</h2><div class="chart"><canvas id="c2" role="img" aria-label="Grafik garis jumlah ulasan per bulan menurut sentimen"></canvas></div></section>
+      <section class="card"><h2>Peta objek wisata</h2><div class="mapbox" id="mapbox"><div class="tip" id="tip" hidden></div></div>
+        <div class="legend"><span><i class="t"></i>Prioritas tinggi (T)</span><span><i class="s"></i>Sedang (S)</span><span><i class="r"></i>Rendah (R)</span></div>
+        <p class="mut sm">Arahkan kursor ke pin untuk detail, klik untuk menyaring dashboard.</p></section>
+      <section class="card"><h2>Komposisi sentimen</h2><div class="chart"><canvas id="c4" role="img" aria-label="Diagram donat komposisi sentimen"></canvas></div><p class="mut sm">Klik irisan untuk menyaring sentimen.</p></section>
+    </div>
+    <div class="grid">
+      <section class="card"><h2>Proporsi sentimen per objek</h2><div class="chart"><canvas id="c1" role="img" aria-label="Diagram batang proporsi sentimen per objek wisata"></canvas></div><p class="mut sm">Klik batang untuk memilih objek.</p></section>
+      <section class="card"><h2>Tren bulanan <div class="seg right" id="tm" role="group" aria-label="Mode tren"><button type="button" data-m="n" aria-pressed="true">Jumlah</button><button type="button" data-m="p" aria-pressed="false">Persen</button></div></h2><div class="chart"><canvas id="c2" role="img" aria-label="Grafik garis jumlah ulasan per bulan menurut sentimen"></canvas></div><p class="mut sm">Tren mencakup semua objek. Klik legenda untuk menyembunyikan garis.</p></section>
       <section class="card"><h2>Aspek keluhan terbanyak</h2><div class="chart"><canvas id="c3" role="img" aria-label="Diagram batang aspek keluhan terbanyak"></canvas></div></section>
-      <section class="card"><h2>Kata dominan pada keluhan</h2><div id="cloud"><span class="mut" style="font-weight:500">Memuat data...</span></div></section>
+      <section class="card"><h2>Kata dominan pada keluhan</h2><div id="cloud"><span class="mut">Memuat data...</span></div>
+        <p class="mut sm" id="cinfo" aria-live="polite">Klik sebuah kata untuk melihat jumlahnya.</p>
+        <label for="wn" class="sm">Tampilkan <b id="wnv">20</b> kata teratas</label><input id="wn" type="range" min="5" max="30" value="20"></section>
     </div>
   </div>
 </main>
+
 <footer>Proyek PDTT Kasus 1: Analisis Sentimen Ulasan Objek Wisata Bali</footer>
 
 <script>
 const $=id=>document.getElementById(id);
 document.querySelectorAll('nav a').forEach(a=>{if(a.pathname===location.pathname)a.setAttribute('aria-current','page')});
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-const S=['positif','netral','negatif'];
+const S=['positif','netral','negatif'],fmt=n=>n.toLocaleString('id-ID'),cap=s=>s[0].toUpperCase()+s.slice(1);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const sum=(a,f)=>a.filter(f).reduce((x,y)=>x+y.n,0);
-const fmt=n=>n.toLocaleString('id-ID');
-function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const NS='http://www.w3.org/2000/svg',sv=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+const F={objek:'',sent:''};let hari=90,s,r,C,ch={},sortK='persen_negatif',sortD=-1,pf='',tmode='n',nW=20;
+const GEO={'tanah lot':[115.087,-8.621],'pantai kuta':[115.169,-8.718],'ubud monkey forest':[115.259,-8.519],'pura besakih':[115.451,-8.374],'danau beratan':[115.166,-8.275]};
+const OUT=[[114.43,-8.17],[114.52,-8.12],[114.70,-8.15],[114.90,-8.16],[115.10,-8.14],[115.30,-8.13],[115.48,-8.17],[115.62,-8.27],[115.68,-8.36],[115.64,-8.45],[115.56,-8.52],[115.45,-8.55],[115.35,-8.62],[115.27,-8.68],[115.24,-8.74],[115.23,-8.78],[115.17,-8.80],[115.12,-8.85],[115.08,-8.83],[115.10,-8.76],[115.16,-8.70],[115.12,-8.65],[115.07,-8.61],[114.98,-8.54],[114.88,-8.46],[114.80,-8.40],[114.68,-8.36],[114.55,-8.30],[114.45,-8.22]];
+const LB={'tanah lot':[-15,4,'end'],'pantai kuta':[0,27,'middle'],'ubud monkey forest':[15,4,'start'],'pura besakih':[15,4,'start'],'danau beratan':[0,-16,'middle']};
+const proj=([lo,la])=>[37+(lo-114.4)*262,4+(-8.05-la)*262];
+const rows=()=>s.per_objek.filter(d=>!F.objek||d.objek===F.objek);
+const setObjek=o=>{F.objek=F.objek===o?'':o;updateAll()},setSent=k=>{F.sent=F.sent===k?'':k;updateAll()};
 
-function setKpi(id,val){const e=$(id);e.classList.remove('sk');e.textContent=val}
+function count(id,val){const e=$(id);e.classList.remove('sk');
+  if(reduce||typeof val!=='number'){e.textContent=typeof val==='number'?fmt(val):val;return}
+  const a=+e.dataset.v||0,t0=performance.now();e.dataset.v=val;
+  (function f(t){const p=Math.min(1,(t-t0)/600),v=Math.round(a+(val-a)*(1-Math.pow(1-p,3)));e.textContent=fmt(v);if(p<1)requestAnimationFrame(f)})(t0)}
+function renderKpi(){const R=rows(),tot=sum(R,()=>1),neg=sum(R,d=>d.sentimen==='negatif'),pos=sum(R,d=>d.sentimen==='positif');
+  count('tot',tot);count('neg',neg);count('pos',pos);
+  $('negpct').textContent=tot?(100*neg/tot).toFixed(1)+'% dari total':'';$('negpct').hidden=!tot;
+  $('pospct').textContent=tot?(100*pos/tot).toFixed(1)+'% dari total':'';$('pospct').hidden=!tot;
+  const t=r.filter(d=>d.prioritas==='Tinggi');count('pri',t.length);
+  $('pritxt').textContent=t.length?t.slice(0,2).map(d=>d.objek).join(', ')+(t.length>2?' dst.':''):'Tidak ada';$('pritxt').hidden=false}
 
-(async()=>{
- try{
-  const [s,r]=await Promise.all(['/api/stats','/api/recommendations'].map(u=>fetch(u).then(x=>{if(!x.ok)throw new Error(x.status);return x.json()})));
-  const C={positif:css('--pos'),netral:css('--net'),negatif:css('--neg')};
-  Chart.defaults.color=css('--mut');Chart.defaults.borderColor=css('--line');Chart.defaults.font.family=getComputedStyle(document.body).fontFamily;
-  const legend={position:'bottom',labels:{usePointStyle:true,boxWidth:8,padding:16}};
-  const base={responsive:true,maintainAspectRatio:false,plugins:{legend}};
+const aspekData=()=>{const m={};s.aspek.filter(d=>!F.objek||d.objek===F.objek).forEach(d=>m[d.aspek]=(m[d.aspek]||0)+d.n);return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+const trenData=k=>ch.bl.map(b=>{const v=sum(s.tren,d=>d.bulan===b&&d.sentimen===k);if(tmode==='p'){const t=sum(s.tren,d=>d.bulan===b);return t?+(100*v/t).toFixed(1):0}return v});
 
-  const total=sum(s.per_objek,()=>1),neg=sum(s.per_objek,d=>d.sentimen==='negatif'),pos=sum(s.per_objek,d=>d.sentimen==='positif');
-  setKpi('tot',fmt(total));setKpi('neg',fmt(neg));setKpi('pos',fmt(pos));
-  if(total){$('negpct').textContent=(100*neg/total).toFixed(1)+'% dari total';$('negpct').hidden=false;$('pospct').textContent=(100*pos/total).toFixed(1)+'% dari total';$('pospct').hidden=false}
-  const tinggi=r.filter(d=>d.prioritas==='Tinggi');
-  setKpi('pri',tinggi.length);
-  $('pritxt').textContent=tinggi.length?tinggi.slice(0,2).map(d=>d.objek).join(', ')+(tinggi.length>2?' dst.':''):'Tidak ada';$('pritxt').hidden=false;
-
-  const objs=[...new Set(s.per_objek.map(d=>d.objek))];
-  new Chart($('c1'),{type:'bar',data:{labels:objs,datasets:S.map(k=>({label:k[0].toUpperCase()+k.slice(1),backgroundColor:C[k],borderRadius:4,data:objs.map(o=>sum(s.per_objek,d=>d.objek===o&&d.sentimen===k))}))},options:{...base,scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,beginAtZero:true}}}});
-  const bl=[...new Set(s.tren.map(d=>d.bulan))];
-  new Chart($('c2'),{type:'line',data:{labels:bl,datasets:S.map(k=>({label:k[0].toUpperCase()+k.slice(1),borderColor:C[k],backgroundColor:C[k],tension:.3,pointRadius:3,data:bl.map(b=>sum(s.tren,d=>d.bulan===b&&d.sentimen===k))}))},options:{...base,interaction:{mode:'index',intersect:false},scales:{x:{grid:{display:false}},y:{beginAtZero:true}}}});
-  const as=[...new Set(s.aspek.map(d=>d.aspek))].map(a=>[a,sum(s.aspek,d=>d.aspek===a)]).sort((x,y)=>y[1]-x[1]);
-  new Chart($('c3'),{type:'bar',data:{labels:as.map(x=>x[0]),datasets:[{label:'Keluhan',backgroundColor:C.negatif,borderRadius:4,data:as.map(x=>x[1])}]},options:{...base,indexAxis:'y',plugins:{legend:{display:false}},scales:{y:{grid:{display:false}},x:{beginAtZero:true}}}});
-
-  const cloud=$('cloud');cloud.replaceChildren();
-  if(!s.kata.length)cloud.append(el('p','empty','Belum ada keluhan.'));
-  const mx=s.kata.length?s.kata[0][1]:1;
-  s.kata.forEach(([w,n])=>{const e=el('span','',w);e.title=n+' kali';e.style.fontSize=(0.9+1.6*n/mx)+'rem';cloud.append(e)});
-
-  const tb=$('rek');tb.replaceChildren();
-  const hd=['Objek','Ulasan','% negatif','Prioritas','Aspek dominan','Saran'];
-  const th=tb.createTHead().insertRow();hd.forEach(x=>th.append(el('th','',x)));
+const H=[['objek','Objek'],['n','Ulasan'],['persen_negatif','% negatif'],['prioritas','Prioritas'],['aspek_dominan','Aspek dominan'],['saran','Saran']],ORD={Tinggi:3,Sedang:2,Rendah:1};
+function renderTable(){const tb=$('rek');tb.replaceChildren();const th=tb.createTHead().insertRow();
+  H.forEach(([k,l])=>{const c=el('th','',l);
+    if(k!=='aspek_dominan'&&k!=='saran'){c.className='sortable';c.tabIndex=0;c.setAttribute('role','button');c.setAttribute('aria-sort',sortK===k?(sortD>0?'ascending':'descending'):'none');
+      if(sortK===k)c.textContent=l+(sortD>0?' \u25B2':' \u25BC');
+      const go=()=>{sortD=sortK===k?-sortD:-1;sortK=k;renderTable()};c.onclick=go;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}}
+    th.append(c)});
+  const g=d=>sortK==='prioritas'?ORD[d.prioritas]:d[sortK];
+  const list=r.filter(d=>!pf||d.prioritas===pf).sort((a,b)=>(g(a)>g(b)?1:g(a)<g(b)?-1:0)*sortD);
   const body=tb.createTBody();
-  if(!r.length){const row=body.insertRow(),c=row.insertCell();c.colSpan=hd.length;c.className='empty';c.textContent='Belum ada data rekomendasi.'}
-  r.forEach(d=>{
-    const row=body.insertRow();
-    const c1=row.insertCell();c1.className='obj';
-    const who=el('div','who'),im=el('img','thumb');im.alt='';im.loading='lazy';im.onerror=()=>im.remove();im.src='img/'+d.objek.toLowerCase().replace(/\s+/g,'-')+'.jpg';
+  if(!list.length){const c=body.insertRow().insertCell();c.colSpan=H.length;c.className='empty';c.textContent='Tidak ada objek pada filter ini.'}
+  list.forEach(d=>{const row=body.insertRow();row.className='clk'+(F.objek===d.objek?' sel':'');row.tabIndex=0;
+    row.onclick=()=>setObjek(d.objek);row.onkeydown=e=>{if(e.key==='Enter'){setObjek(d.objek)}};
+    const c1=row.insertCell();c1.className='obj';const who=el('div','who'),im=el('img','thumb');im.alt='';im.loading='lazy';im.onerror=()=>im.remove();im.src='img/'+d.objek.toLowerCase().replace(/\s+/g,'-')+'.jpg';
     const nm=el('div');nm.append(document.createTextNode(d.objek),el('small','',d.kabupaten));who.append(im,nm);c1.append(who);
-    row.insertCell().textContent=fmt(d.n);
+    const cn=row.insertCell();cn.textContent=fmt(d.n);if(d.n<10){const w=el('span','warnchip','data sedikit');w.title='Kurang dari 10 ulasan pada rentang waktu ini, hasil kurang andal';cn.append(' ',w)}
     const c3=row.insertCell(),p=el('div','pct'),b=el('div','bar'),i=el('i');i.style.width=Math.min(100,d.persen_negatif)+'%';b.append(i);p.append(b,el('b','',d.persen_negatif+'%'));c3.append(p);
-    const c4=row.insertCell();c4.append(el('span','prio '+d.prioritas.toLowerCase(),d.prioritas));
-    row.insertCell().textContent=d.aspek_dominan.join(', ')||'-';
-    row.insertCell().textContent=d.saran;
-  });
- }catch(e){
+    row.insertCell().append(el('span','prio '+d.prioritas.toLowerCase(),d.prioritas));
+    row.insertCell().textContent=d.aspek_dominan.join(', ')||'-';row.insertCell().textContent=d.saran})}
+
+function buildMap(){const box=$('mapbox'),tip=$('tip');box.querySelectorAll('svg,p.empty').forEach(x=>x.remove());const svg=sv('svg',{viewBox:'0 0 420 230',role:'img','aria-label':'Peta Bali dengan lokasi objek wisata'});
+  const df=sv('defs',{});df.innerHTML='<linearGradient id="seaG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--map-sea-a)"/><stop offset="1" style="stop-color:var(--map-sea-b)"/></linearGradient><linearGradient id="isleG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--map-isle-a)"/><stop offset="1" style="stop-color:var(--map-isle-b)"/></linearGradient>';
+  const d0='M'+OUT.map(p=>proj(p).join(',')).join('L')+'Z';svg.append(df,sv('rect',{class:'sea',x:0,y:0,width:420,height:230}));
+  for(let i=1;i<5;i++)svg.append(sv('line',{class:'grid-l',x1:i*84,y1:0,x2:i*84,y2:230}));for(let i=1;i<3;i++)svg.append(sv('line',{class:'grid-l',x1:0,y1:i*77,x2:420,y2:i*77}));
+  svg.append(sv('path',{class:'isle',d:d0}),sv('path',{class:'contour',d:d0,transform:'translate(210 114) scale(.9) translate(-210 -114)'}));
+  const cls={Tinggi:'p-t',Sedang:'p-s',Rendah:'p-r'};let n=0;
+  r.forEach(d=>{const geo=GEO[d.objek.toLowerCase()];if(!geo)return;n++;const [x,y]=proj(geo);
+    const g=sv('g',{class:'pin '+(cls[d.prioritas]||'p-t'),tabindex:0,role:'button','aria-label':d.objek+', prioritas '+d.prioritas,'data-o':d.objek});
+    if(d.prioritas==='Tinggi')g.append(sv('circle',{class:'pulse',cx:x,cy:y,r:9}));
+    const dot=sv('circle',{class:'dot',cx:x,cy:y,r:9.5});
+    const gl=sv('text',{class:'gl',x:x,y:y+3,'text-anchor':'middle'});gl.textContent=(d.prioritas||'?')[0];g.append(sv('circle',{class:'ring',cx:x,cy:y,r:15}),dot,gl);const lb=LB[d.objek.toLowerCase()]||[0,-16,'middle'];const t=sv('text',{class:'nm',x:x+lb[0],y:y+lb[1],'text-anchor':lb[2]});t.textContent=d.objek;g.append(t);
+    const show=()=>{const a=dot.getBoundingClientRect(),m=box.getBoundingClientRect();tip.replaceChildren(el('b','',d.objek),el('span','',d.persen_negatif+'% negatif | '+fmt(d.n)+' ulasan'),el('span','','Prioritas '+d.prioritas),d.n<10?el('em','','Data sedikit, kurang andal'):'');
+      tip.hidden=false;const w=tip.offsetWidth,hh=tip.offsetHeight;let x0=a.left-m.left+a.width/2;x0=Math.max(w/2+6,Math.min(x0,m.width-w/2-6));
+      const y0=a.top-m.top,below=y0-hh-14<0;tip.classList.toggle('below',below);tip.style.left=x0+'px';tip.style.top=(below?y0+a.height:y0)+'px'};
+    g.addEventListener('pointerenter',show);g.addEventListener('focus',show);g.addEventListener('pointerleave',()=>tip.hidden=true);g.addEventListener('blur',()=>tip.hidden=true);
+    g.addEventListener('click',()=>setObjek(d.objek));g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setObjek(d.objek)}});svg.append(g)});
+  box.prepend(svg);if(!n)box.append(el('p','empty','Peta tersedia untuk objek wisata bawaan.'))}
+
+async function loadRec(h){hari=h;
+  try{const x=await fetch('/api/recommendations?hari='+h);if(!x.ok)throw new Error(x.status);r=await x.json()}
+  catch(e){console.error(e);$('err').hidden=false;$('err').textContent='Rekomendasi belum bisa dimuat ulang.';return}
+  $('err').hidden=true;$('rgl').textContent='('+({90:'3 bulan',180:'6 bulan',365:'12 bulan'}[h]||h+' hari')+' terakhir)';buildMap();updateAll()}
+function renderCloud(){const c=$('cloud');c.replaceChildren();const list=s.kata.slice(0,nW);
+  if(!list.length){c.append(el('p','empty','Belum ada keluhan.'));return}
+  const mx=list[0][1];list.forEach(([w,n])=>{const e=el('span','',w);e.tabIndex=0;e.title=n+' kali';e.style.fontSize=(0.9+1.6*n/mx)+'rem';
+    const go=()=>{$('cinfo').textContent='Kata "'+w+'" muncul '+n+' kali pada ulasan negatif.'};e.onclick=go;e.onkeydown=ev=>{if(ev.key==='Enter')go()};c.append(e)})}
+
+function updateAll(){renderKpi();
+  ch.c1.data.datasets.forEach((d,i)=>ch.c1.setDatasetVisibility(i,!F.sent||S[i]===F.sent));ch.c1.update();
+  ch.c2.data.datasets.forEach((d,i)=>ch.c2.setDatasetVisibility(i,!F.sent||S[i]===F.sent));ch.c2.update();
+  const as=aspekData();ch.c3.data.labels=as.map(x=>x[0]);ch.c3.data.datasets[0].data=as.map(x=>x[1]);ch.c3.update();
+  const R=rows();ch.c4.data.datasets[0].data=S.map(k=>sum(R,d=>d.sentimen===k));ch.c4.$tot=sum(R,()=>1);ch.c4.update();
+  document.querySelectorAll('#fs button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.s===F.sent)));$('fo').value=F.objek;
+  document.querySelectorAll('.pin').forEach(p=>{p.classList.toggle('sel',p.dataset.o===F.objek);p.classList.toggle('dim',!!F.objek&&p.dataset.o!==F.objek)});
+  renderTable();
+  $('fstate').textContent=(F.objek||F.sent)?'Menampilkan: '+[F.objek,F.sent&&cap(F.sent)].filter(Boolean).join(', '):'Menampilkan semua data. Klik batang, irisan, pin peta, atau baris tabel untuk menyaring.'}
+
+(async()=>{try{
+  [s,r]=await Promise.all(['/api/stats','/api/recommendations'].map(u=>fetch(u).then(x=>{if(!x.ok)throw new Error(x.status);return x.json()})));
+  C={positif:css('--pos'),netral:css('--net'),negatif:css('--neg')};
+  Chart.defaults.color=css('--mut');Chart.defaults.borderColor=css('--line');Chart.defaults.font.family=getComputedStyle(document.body).fontFamily;
+  const legend={position:'bottom',labels:{usePointStyle:true,boxWidth:8,padding:16}},base={responsive:true,maintainAspectRatio:false,plugins:{legend}};
+  const hov=(e,els)=>{e.native.target.style.cursor=els.length?'pointer':'default'};
+  const objs=[...new Set(s.per_objek.map(d=>d.objek))];ch.bl=[...new Set(s.tren.map(d=>d.bulan))];
+  objs.forEach(o=>{const op=el('option','',o);op.value=o;$('fo').append(op)});
+  const dim=(k,i,ok)=>c=>ok(c)?C[k]+'44':C[k];
+  ch.c1=new Chart($('c1'),{type:'bar',data:{labels:objs,datasets:S.map(k=>({label:cap(k),backgroundColor:c=>F.objek&&objs[c.dataIndex]!==F.objek?C[k]+'44':C[k],borderRadius:4,data:objs.map(o=>sum(s.per_objek,d=>d.objek===o&&d.sentimen===k))}))},
+    options:{...base,onClick:(e,els)=>{if(els.length)setObjek(objs[els[0].index])},onHover:hov,scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,beginAtZero:true}}}});
+  ch.c2=new Chart($('c2'),{type:'line',data:{labels:ch.bl,datasets:S.map(k=>({label:cap(k),borderColor:C[k],backgroundColor:C[k],tension:.3,pointRadius:3,pointHoverRadius:6,data:trenData(k)}))},
+    options:{...base,interaction:{mode:'index',intersect:false},scales:{x:{grid:{display:false}},y:{beginAtZero:true,ticks:{callback:v=>tmode==='p'?v+'%':v}}}}});
+  const as=aspekData();
+  ch.c3=new Chart($('c3'),{type:'bar',data:{labels:as.map(x=>x[0]),datasets:[{label:'Keluhan',backgroundColor:C.negatif,borderRadius:4,data:as.map(x=>x[1])}]},options:{...base,indexAxis:'y',plugins:{legend:{display:false}},scales:{y:{grid:{display:false}},x:{beginAtZero:true}}}});
+  const center={id:'center',afterDraw(c){const a=c.chartArea;if(!a)return;const x=(a.left+a.right)/2,y=(a.top+a.bottom)/2,x2=c.ctx;x2.save();x2.textAlign='center';x2.fillStyle=css('--ink');x2.font='700 30px Fraunces,Georgia,serif';x2.fillText(fmt(c.$tot||0),x,y+6);x2.fillStyle=css('--mut');x2.font='600 12px sans-serif';x2.fillText('ulasan',x,y+26);x2.restore()}};
+  ch.c4=new Chart($('c4'),{type:'doughnut',plugins:[center],data:{labels:S.map(cap),datasets:[{data:S.map(k=>sum(s.per_objek,d=>d.sentimen===k)),backgroundColor:c=>F.sent&&S[c.dataIndex]!==F.sent?C[S[c.dataIndex]]+'44':C[S[c.dataIndex]],borderWidth:2,borderColor:css('--surface'),hoverOffset:8}]},
+    options:{...base,cutout:'62%',onClick:(e,els)=>{if(els.length)setSent(S[els[0].index])},onHover:hov}});
+  ch.c4.$tot=sum(s.per_objek,()=>1);
+  buildMap();renderCloud();
+  document.querySelectorAll('#fs button').forEach(b=>b.onclick=()=>{F.sent=b.dataset.s;updateAll()});
+  $('fo').onchange=e=>{F.objek=e.target.value;updateAll()};
+  $('reset').onclick=()=>{F.objek='';F.sent='';pf='';document.querySelectorAll('#pf button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.p==='')));updateAll()};
+  document.querySelectorAll('#pf button').forEach(b=>b.onclick=()=>{pf=b.dataset.p;document.querySelectorAll('#pf button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));renderTable()});
+  document.querySelectorAll('#tm button').forEach(b=>b.onclick=()=>{tmode=b.dataset.m;document.querySelectorAll('#tm button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));ch.c2.data.datasets.forEach((d,i)=>d.data=trenData(S[i]));ch.c2.update()});
+  $('wn').oninput=e=>{nW=+e.target.value;$('wnv').textContent=nW;renderCloud()};
+  document.querySelectorAll('#rg button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#rg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));loadRec(+b.dataset.h)});
+  updateAll();
+}catch(e){console.error(e);
   const er=$('err');er.hidden=false;er.textContent='Data belum bisa dimuat. Pastikan MongoDB terhubung dan python seed.py sudah dijalankan.';
   ['tot','neg','pos','pri'].forEach(id=>{const x=$(id);x.classList.remove('sk');x.textContent='-'});
   $('rek').replaceChildren(Object.assign(document.createElement('tbody'),{innerHTML:'<tr><td class="empty">Belum ada data.</td></tr>'}));
-  $('cloud').replaceChildren(el('p','empty','Belum ada data.'));
-  document.querySelectorAll('.chart').forEach(c=>c.replaceWith(el('p','empty','Belum ada data.')));
- }
-})();
+  $('cloud').replaceChildren(el('p','empty','Belum ada data.'));document.querySelectorAll('.chart').forEach(c=>c.replaceWith(el('p','empty','Belum ada data.')))}})();
 </script>
+<script>/* sorotan cahaya mengikuti kursor pada kartu */
+if(matchMedia("(hover:hover)").matches)document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")},{passive:true});</script>
 <script src="hero.js" defer></script>
 </body>
 </html>

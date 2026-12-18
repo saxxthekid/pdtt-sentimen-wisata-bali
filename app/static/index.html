@@ -6,14 +6,16 @@
 <title>Prediksi Sentimen Ulasan Wisata Bali</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="img/logo/favicon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="interaktif.css">
 </head>
 <body>
 <header class="band">
   <div class="band-in">
     <div class="bar-row">
       <a class="brand" href="/">
-        <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#fff"/><circle cx="26" cy="14" r="5" fill="#e0a93c"/><path d="M4 27c4-4 7-4 10 0s6 4 10 0 7-4 12 0v9H4z" fill="#0f6b61"/><path d="M4 31c4-3 7-3 10 0s6 3 10 0 7-3 12 0v5H4z" fill="#14806f"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" aria-hidden="true"><rect x="6" y="6" width="108" height="108" rx="26" fill="#235347"/><circle cx="60" cy="66" r="11" fill="#e0a93c"/><polygon points="24,100 24,70 30,70 30,58 36,58 36,46 42,46 42,34 48,34 48,100" fill="#daf1de"/><polygon points="96,100 96,70 90,70 90,58 84,58 84,46 78,46 78,34 72,34 72,100" fill="#daf1de"/><rect x="18" y="100" width="84" height="6" rx="3" fill="#daf1de"/></svg>
         <span>Sentimen Wisata Bali<small>Analisis ulasan wisatawan</small></span>
       </a>
       <nav aria-label="Menu utama"><a href="/">Prediksi ulasan</a><a href="/dashboard.html">Dashboard</a></nav>
@@ -77,6 +79,7 @@
       </div>
     </section>
   </div>
+  <section class="card hist" id="histcard" hidden><h2>Riwayat prediksi sesi ini</h2><div id="hist"></div></section>
 </main>
 <footer>Proyek PDTT Kasus 1: Analisis Sentimen Ulasan Objek Wisata Bali</footer>
 
@@ -139,6 +142,29 @@ function show(d){
   const sv=el('div','saved');sv.insertAdjacentHTML('beforeend',OK);sv.append(el('span','','Tersimpan di database dan masuk ke dashboard.'));h.append(sv);
 }
 </script>
+<script>
+/* interaktif: sorot kata keluhan, riwayat sesi, pintasan Ctrl+Enter */
+(function(){
+  const KW={kebersihan:'kotor sampah bau jorok toilet wc berserakan',harga:'mahal harga tiket biaya tarif pungli',akses:'jalan macet rusak jauh sempit petunjuk tangga akses',parkir:'parkir parkiran penuh'};
+  const MAP={};Object.keys(KW).forEach(a=>KW[a].split(' ').forEach(w=>MAP[w]=a));
+  const hist=[],box=$('hist'),card=$('histcard');
+  function renderHist(){box.replaceChildren();hist.forEach(x=>{const b=document.createElement('button');b.type='button';b.className='hitem';
+    const t=document.createElement('span');t.className='tag '+x.s;t.textContent=x.s;const tx=document.createElement('span');tx.className='t';tx.textContent=x.text;
+    const sm=document.createElement('small');sm.textContent=x.objek;b.append(t,tx,sm);
+    b.onclick=()=>{o.value=x.objek;o.onchange();u.value=x.text;count();u.focus();window.scrollTo({top:0,behavior:'smooth'})};box.append(b)});card.hidden=!hist.length}
+  const _show=window.show;
+  window.show=function(d){_show(d);
+    const text=u.value;
+    if(d.aspek&&d.aspek.length){const w=document.createElement('div');w.className='said';const h3=document.createElement('h3');h3.textContent='Kata keluhan yang terdeteksi';w.append(h3);
+      text.split(/(\p{L}+)/u).forEach(tok=>{const a=MAP[tok.toLowerCase()];if(a){const m=document.createElement('mark');m.className='k';m.textContent=tok;m.title='Aspek: '+a;w.append(m)}else w.append(document.createTextNode(tok))});
+      const sv=h.querySelector('.saved');sv?sv.before(w):h.append(w)}
+    hist.unshift({s:d.sentimen,objek:o.value,text:text.length>140?text.slice(0,140)+'...':text});hist.length=Math.min(hist.length,6);renderHist()};
+  u.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter'){e.preventDefault();$('f').requestSubmit()}});
+  $('hint').title='Tekan Ctrl+Enter untuk mengirim';
+})();
+</script>
+<script>/* sorotan cahaya mengikuti kursor pada kartu */
+if(matchMedia("(hover:hover)").matches)document.addEventListener("pointermove",e=>{const c=e.target.closest&&e.target.closest(".card");if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty("--mx",e.clientX-r.left+"px");c.style.setProperty("--my",e.clientY-r.top+"px")},{passive:true});</script>
 <script src="hero.js" defer></script>
 </body>
 </html>
